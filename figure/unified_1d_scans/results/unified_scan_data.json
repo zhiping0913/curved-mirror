@@ -1,0 +1,1378 @@
+[
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.05,
+    "Sx_peak_over_a0sq_ScM": 0.12960280988008274,
+    "HH_efficiency_percent": 0.012727109230376064,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.05/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.1,
+    "Sx_peak_over_a0sq_ScM": 0.2629722869620533,
+    "HH_efficiency_percent": 0.01826203569373147,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.10/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.15,
+    "Sx_peak_over_a0sq_ScM": 1.9162089995433291,
+    "HH_efficiency_percent": 0.3827962232016322,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.15/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.2,
+    "Sx_peak_over_a0sq_ScM": 2.13824789731349,
+    "HH_efficiency_percent": 0.5876888100085231,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.20/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.25,
+    "Sx_peak_over_a0sq_ScM": 5.911680079567252,
+    "HH_efficiency_percent": 1.1697960969028236,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.25/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.3,
+    "Sx_peak_over_a0sq_ScM": 7.788573956362308,
+    "HH_efficiency_percent": 1.7353701779174118,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.30/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.35,
+    "Sx_peak_over_a0sq_ScM": 5.420803600141043,
+    "HH_efficiency_percent": 1.3094489869011785,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.35/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.4,
+    "Sx_peak_over_a0sq_ScM": 6.537302100298009,
+    "HH_efficiency_percent": 1.5159646461827023,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.40/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.45,
+    "Sx_peak_over_a0sq_ScM": 4.386458576591694,
+    "HH_efficiency_percent": 1.3046350938514142,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.45/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.5,
+    "Sx_peak_over_a0sq_ScM": 4.980290815817323,
+    "HH_efficiency_percent": 0.9681409942216471,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.50/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.55,
+    "Sx_peak_over_a0sq_ScM": 3.57027918910208,
+    "HH_efficiency_percent": 0.6322194467836119,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.55/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.6,
+    "Sx_peak_over_a0sq_ScM": 2.902329105451165,
+    "HH_efficiency_percent": 0.4554473723052999,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.60/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.65,
+    "Sx_peak_over_a0sq_ScM": 2.7780279317818515,
+    "HH_efficiency_percent": 0.42512549787094506,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.65/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.7,
+    "Sx_peak_over_a0sq_ScM": 2.4151678354750215,
+    "HH_efficiency_percent": 0.33481437605289394,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.70/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.75,
+    "Sx_peak_over_a0sq_ScM": 2.495131473097646,
+    "HH_efficiency_percent": 0.36458859711863084,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.75/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.8,
+    "Sx_peak_over_a0sq_ScM": 2.4945921494634082,
+    "HH_efficiency_percent": 0.3266053247862385,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.80/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.85,
+    "Sx_peak_over_a0sq_ScM": 2.4945524769004224,
+    "HH_efficiency_percent": 0.33873658609975654,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.85/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.9,
+    "Sx_peak_over_a0sq_ScM": 2.5027090896433304,
+    "HH_efficiency_percent": 0.3278524527124461,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.90/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 0.95,
+    "Sx_peak_over_a0sq_ScM": 2.622936529581045,
+    "HH_efficiency_percent": 0.3688423441994865,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.95/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.0,
+    "Sx_peak_over_a0sq_ScM": 2.5989440354623037,
+    "HH_efficiency_percent": 0.3474744340767806,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.00/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.05,
+    "Sx_peak_over_a0sq_ScM": 2.555512234811053,
+    "HH_efficiency_percent": 0.39218295081008286,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.05/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.1,
+    "Sx_peak_over_a0sq_ScM": 2.4418042867447713,
+    "HH_efficiency_percent": 0.3693087408565298,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.10/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.15,
+    "Sx_peak_over_a0sq_ScM": 2.4326795529572527,
+    "HH_efficiency_percent": 0.3784726298514485,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.15/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.2,
+    "Sx_peak_over_a0sq_ScM": 2.5784405610464383,
+    "HH_efficiency_percent": 0.3801134279270442,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.20/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.25,
+    "Sx_peak_over_a0sq_ScM": 2.458250065895574,
+    "HH_efficiency_percent": 0.3681736218056541,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.25/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.3,
+    "Sx_peak_over_a0sq_ScM": 2.452598967776065,
+    "HH_efficiency_percent": 0.3441897113278936,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.30/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.35,
+    "Sx_peak_over_a0sq_ScM": 2.66734645546325,
+    "HH_efficiency_percent": 0.40147060223182357,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.35/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.4,
+    "Sx_peak_over_a0sq_ScM": 2.7175375415949548,
+    "HH_efficiency_percent": 0.40637468588493647,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.40/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.45,
+    "Sx_peak_over_a0sq_ScM": 2.7859304688602538,
+    "HH_efficiency_percent": 0.4110692737779306,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.45/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 20,
+    "coordinate": 1.5,
+    "Sx_peak_over_a0sq_ScM": 2.7060968061430946,
+    "HH_efficiency_percent": 0.4044661143128366,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=1.50/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.05,
+    "Sx_peak_over_a0sq_ScM": 0.10082118964448572,
+    "HH_efficiency_percent": 0.007469117655076128,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.05/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.1,
+    "Sx_peak_over_a0sq_ScM": 0.44325217685928836,
+    "HH_efficiency_percent": 0.03547044932752676,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.10/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.15,
+    "Sx_peak_over_a0sq_ScM": 1.8436477246202385,
+    "HH_efficiency_percent": 0.3856314002247234,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.15/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.2,
+    "Sx_peak_over_a0sq_ScM": 4.176483828663733,
+    "HH_efficiency_percent": 0.5865425765648893,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.20/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.25,
+    "Sx_peak_over_a0sq_ScM": 5.142734723696373,
+    "HH_efficiency_percent": 1.5549170604887559,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.25/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.3,
+    "Sx_peak_over_a0sq_ScM": 12.85432492368387,
+    "HH_efficiency_percent": 3.3191651071546424,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.30/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.35,
+    "Sx_peak_over_a0sq_ScM": 13.32407610318757,
+    "HH_efficiency_percent": 4.08465468621263,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.35/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.4,
+    "Sx_peak_over_a0sq_ScM": 7.901266880020879,
+    "HH_efficiency_percent": 3.1096100242860416,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.40/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.45,
+    "Sx_peak_over_a0sq_ScM": 9.236948919428475,
+    "HH_efficiency_percent": 3.7602744798342775,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.45/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.5,
+    "Sx_peak_over_a0sq_ScM": 8.578756294927956,
+    "HH_efficiency_percent": 2.7422348130268217,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.50/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.55,
+    "Sx_peak_over_a0sq_ScM": 5.801526840821795,
+    "HH_efficiency_percent": 1.999766649110293,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.55/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.6,
+    "Sx_peak_over_a0sq_ScM": 5.392075251319626,
+    "HH_efficiency_percent": 1.6128946800616963,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.60/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.65,
+    "Sx_peak_over_a0sq_ScM": 4.7780393015924485,
+    "HH_efficiency_percent": 1.464150470907925,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.65/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.7,
+    "Sx_peak_over_a0sq_ScM": 5.010015856489264,
+    "HH_efficiency_percent": 1.5051247320333365,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.70/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.75,
+    "Sx_peak_over_a0sq_ScM": 4.9676948864530495,
+    "HH_efficiency_percent": 1.4265577466853265,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.75/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.8,
+    "Sx_peak_over_a0sq_ScM": 4.825212347961861,
+    "HH_efficiency_percent": 1.3508171385330694,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.80/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.85,
+    "Sx_peak_over_a0sq_ScM": 4.939712774052853,
+    "HH_efficiency_percent": 1.2625840679209477,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.85/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.9,
+    "Sx_peak_over_a0sq_ScM": 4.870780844345194,
+    "HH_efficiency_percent": 1.2971232834713082,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.90/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 0.95,
+    "Sx_peak_over_a0sq_ScM": 4.791334304859375,
+    "HH_efficiency_percent": 1.2692665816085589,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.95/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.0,
+    "Sx_peak_over_a0sq_ScM": 5.295436774247736,
+    "HH_efficiency_percent": 1.383710564737534,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.00/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.05,
+    "Sx_peak_over_a0sq_ScM": 5.685683727131271,
+    "HH_efficiency_percent": 1.4595813058788942,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.05/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.1,
+    "Sx_peak_over_a0sq_ScM": 5.511886707029335,
+    "HH_efficiency_percent": 1.3544171068382547,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.10/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.15,
+    "Sx_peak_over_a0sq_ScM": 5.3768854132132455,
+    "HH_efficiency_percent": 1.2426928249731028,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.15/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.2,
+    "Sx_peak_over_a0sq_ScM": 5.26977246624002,
+    "HH_efficiency_percent": 1.2341618493528308,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.20/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.25,
+    "Sx_peak_over_a0sq_ScM": 5.26476303323902,
+    "HH_efficiency_percent": 1.21462397767563,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.25/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.3,
+    "Sx_peak_over_a0sq_ScM": 5.452679490058145,
+    "HH_efficiency_percent": 1.28116430950791,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.30/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.35,
+    "Sx_peak_over_a0sq_ScM": 5.064265802154171,
+    "HH_efficiency_percent": 1.2052750062799145,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.35/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.4,
+    "Sx_peak_over_a0sq_ScM": 4.872220766974574,
+    "HH_efficiency_percent": 1.174930110848037,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.40/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.45,
+    "Sx_peak_over_a0sq_ScM": 4.854154663499547,
+    "HH_efficiency_percent": 1.1903107706205558,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.45/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 50,
+    "coordinate": 1.5,
+    "Sx_peak_over_a0sq_ScM": 4.837314605139211,
+    "HH_efficiency_percent": 1.158522273844915,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=1.50/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.05,
+    "Sx_peak_over_a0sq_ScM": 0.16147606516927743,
+    "HH_efficiency_percent": 0.01282087599817199,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.05/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.1,
+    "Sx_peak_over_a0sq_ScM": 0.7631359405435763,
+    "HH_efficiency_percent": 0.08556596818826782,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.10/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.15,
+    "Sx_peak_over_a0sq_ScM": 1.9049465431545933,
+    "HH_efficiency_percent": 0.37565814565667965,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.15/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.2,
+    "Sx_peak_over_a0sq_ScM": 6.09698891055342,
+    "HH_efficiency_percent": 0.8029800320785991,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.20/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.25,
+    "Sx_peak_over_a0sq_ScM": 5.52379231379782,
+    "HH_efficiency_percent": 1.9614712847947635,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.25/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.3,
+    "Sx_peak_over_a0sq_ScM": 13.216085801035367,
+    "HH_efficiency_percent": 3.3548095469104555,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.30/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.35,
+    "Sx_peak_over_a0sq_ScM": 12.135633920131035,
+    "HH_efficiency_percent": 4.318948692512803,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.35/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.4,
+    "Sx_peak_over_a0sq_ScM": 9.99472749976924,
+    "HH_efficiency_percent": 3.2318810097544346,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.40/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.45,
+    "Sx_peak_over_a0sq_ScM": 7.801179022834516,
+    "HH_efficiency_percent": 4.323838193064219,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.45/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.5,
+    "Sx_peak_over_a0sq_ScM": 9.564786047793133,
+    "HH_efficiency_percent": 4.34894451645674,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.50/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.55,
+    "Sx_peak_over_a0sq_ScM": 8.19673986409084,
+    "HH_efficiency_percent": 3.5213371154183397,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.55/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.6,
+    "Sx_peak_over_a0sq_ScM": 8.877864602341516,
+    "HH_efficiency_percent": 3.320985482110671,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.60/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.65,
+    "Sx_peak_over_a0sq_ScM": 9.048835353550555,
+    "HH_efficiency_percent": 3.639532599016687,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.65/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.7,
+    "Sx_peak_over_a0sq_ScM": 9.089708590298027,
+    "HH_efficiency_percent": 3.218403422926829,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.70/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.75,
+    "Sx_peak_over_a0sq_ScM": 8.822789733066953,
+    "HH_efficiency_percent": 2.894740639770931,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.75/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.8,
+    "Sx_peak_over_a0sq_ScM": 8.401990318313537,
+    "HH_efficiency_percent": 2.994622181795387,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.80/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.85,
+    "Sx_peak_over_a0sq_ScM": 9.754955151507616,
+    "HH_efficiency_percent": 3.565112160529144,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.85/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.9,
+    "Sx_peak_over_a0sq_ScM": 7.521981893554801,
+    "HH_efficiency_percent": 3.024440139566622,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.90/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 0.95,
+    "Sx_peak_over_a0sq_ScM": 8.393717395789013,
+    "HH_efficiency_percent": 3.168887231598388,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.95/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.0,
+    "Sx_peak_over_a0sq_ScM": 8.889298100125506,
+    "HH_efficiency_percent": 3.2833510622640087,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.00/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.05,
+    "Sx_peak_over_a0sq_ScM": 8.523974297103976,
+    "HH_efficiency_percent": 3.0789575728367127,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.05/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.1,
+    "Sx_peak_over_a0sq_ScM": 8.657749041400075,
+    "HH_efficiency_percent": 3.015186486804007,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.10/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.15,
+    "Sx_peak_over_a0sq_ScM": 9.190059550365241,
+    "HH_efficiency_percent": 3.233529670723699,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.15/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.2,
+    "Sx_peak_over_a0sq_ScM": 9.474274169513572,
+    "HH_efficiency_percent": 3.283670143029962,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.20/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.25,
+    "Sx_peak_over_a0sq_ScM": 9.339416214747454,
+    "HH_efficiency_percent": 3.6877584915861426,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.25/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.3,
+    "Sx_peak_over_a0sq_ScM": 9.25957159031916,
+    "HH_efficiency_percent": 3.564113343801403,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.30/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.35,
+    "Sx_peak_over_a0sq_ScM": 9.352307952634415,
+    "HH_efficiency_percent": 3.622770913586078,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.35/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.4,
+    "Sx_peak_over_a0sq_ScM": 9.278456932776074,
+    "HH_efficiency_percent": 3.6007441883430453,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.40/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.45,
+    "Sx_peak_over_a0sq_ScM": 9.276479514545112,
+    "HH_efficiency_percent": 3.5997859848430624,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.45/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 100,
+    "coordinate": 1.5,
+    "Sx_peak_over_a0sq_ScM": 9.457922847728845,
+    "HH_efficiency_percent": 3.618969781244604,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=1.50/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.05,
+    "Sx_peak_over_a0sq_ScM": 0.17151686078156003,
+    "HH_efficiency_percent": 0.015135140301600531,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.05/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.1,
+    "Sx_peak_over_a0sq_ScM": 1.6155392998499456,
+    "HH_efficiency_percent": 0.22132197249024207,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.10/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.15,
+    "Sx_peak_over_a0sq_ScM": 1.853492833857579,
+    "HH_efficiency_percent": 0.5138253369899989,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.15/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.2,
+    "Sx_peak_over_a0sq_ScM": 8.099562726062882,
+    "HH_efficiency_percent": 1.7379537290054696,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.20/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.25,
+    "Sx_peak_over_a0sq_ScM": 8.451745930723524,
+    "HH_efficiency_percent": 3.1178884274445475,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.25/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.3,
+    "Sx_peak_over_a0sq_ScM": 9.437246981617928,
+    "HH_efficiency_percent": 3.0874128014807543,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.30/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.35,
+    "Sx_peak_over_a0sq_ScM": 11.341939568804126,
+    "HH_efficiency_percent": 3.9807456442075657,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.35/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.4,
+    "Sx_peak_over_a0sq_ScM": 10.377628578867741,
+    "HH_efficiency_percent": 4.96856766461826,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.40/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.45,
+    "Sx_peak_over_a0sq_ScM": 9.440904875100122,
+    "HH_efficiency_percent": 4.835664183999462,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.45/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.5,
+    "Sx_peak_over_a0sq_ScM": 8.65889448107947,
+    "HH_efficiency_percent": 5.018291372596415,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.50/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.55,
+    "Sx_peak_over_a0sq_ScM": 11.067965302548442,
+    "HH_efficiency_percent": 5.12897258592975,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.55/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.6,
+    "Sx_peak_over_a0sq_ScM": 10.080987277873385,
+    "HH_efficiency_percent": 4.693289897652195,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.60/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.65,
+    "Sx_peak_over_a0sq_ScM": 11.383770356104986,
+    "HH_efficiency_percent": 5.011395401455779,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.65/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.7,
+    "Sx_peak_over_a0sq_ScM": 10.007099362427027,
+    "HH_efficiency_percent": 5.3403109001643365,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.70/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.75,
+    "Sx_peak_over_a0sq_ScM": 10.64779343642717,
+    "HH_efficiency_percent": 4.807387633897075,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.75/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.8,
+    "Sx_peak_over_a0sq_ScM": 10.733644118032156,
+    "HH_efficiency_percent": 4.904971109882542,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.80/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.85,
+    "Sx_peak_over_a0sq_ScM": 10.954690314566312,
+    "HH_efficiency_percent": 5.571678586456617,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.85/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.9,
+    "Sx_peak_over_a0sq_ScM": 11.50628861789544,
+    "HH_efficiency_percent": 5.3705874180831925,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.90/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 0.95,
+    "Sx_peak_over_a0sq_ScM": 11.36406941634476,
+    "HH_efficiency_percent": 5.402812319682677,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.95/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.0,
+    "Sx_peak_over_a0sq_ScM": 13.583143174046548,
+    "HH_efficiency_percent": 6.142268621762372,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.00/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.05,
+    "Sx_peak_over_a0sq_ScM": 12.892744725994794,
+    "HH_efficiency_percent": 5.313599985518763,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.05/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.1,
+    "Sx_peak_over_a0sq_ScM": 13.173538786759035,
+    "HH_efficiency_percent": 5.715284073195608,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.10/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.15,
+    "Sx_peak_over_a0sq_ScM": 12.038416877585107,
+    "HH_efficiency_percent": 5.317084540535067,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.15/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.2,
+    "Sx_peak_over_a0sq_ScM": 11.471782326812995,
+    "HH_efficiency_percent": 6.1614326954122545,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.20/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.25,
+    "Sx_peak_over_a0sq_ScM": 11.55510636432632,
+    "HH_efficiency_percent": 6.033675735938727,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.25/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.3,
+    "Sx_peak_over_a0sq_ScM": 12.061698457519713,
+    "HH_efficiency_percent": 5.645935224710877,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.30/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.35,
+    "Sx_peak_over_a0sq_ScM": 12.171971607760653,
+    "HH_efficiency_percent": 6.821511108641917,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.35/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.4,
+    "Sx_peak_over_a0sq_ScM": 11.677814380806081,
+    "HH_efficiency_percent": 5.516769046328938,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.40/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.45,
+    "Sx_peak_over_a0sq_ScM": 11.817371484665092,
+    "HH_efficiency_percent": 5.550993460659278,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.45/reflection.nc"
+  },
+  {
+    "scan": "ND/a0",
+    "a0": 250,
+    "coordinate": 1.5,
+    "Sx_peak_over_a0sq_ScM": 11.60360390616265,
+    "HH_efficiency_percent": 5.357706842139877,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=1.50/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 1.4285714285714302,
+    "Sx_peak_over_a0sq_ScM": 22.227209475334117,
+    "HH_efficiency_percent": 10.232609547792803,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=28.5714285714286,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 1.5384615384615399,
+    "Sx_peak_over_a0sq_ScM": 23.652984424355335,
+    "HH_efficiency_percent": 7.5911825555564985,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=30.7692307692308,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 1.666666666666665,
+    "Sx_peak_over_a0sq_ScM": 22.768970259610295,
+    "HH_efficiency_percent": 7.553249346123894,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=33.3333333333333,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 1.8181818181818201,
+    "Sx_peak_over_a0sq_ScM": 18.04912631894781,
+    "HH_efficiency_percent": 6.9415254340504,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=36.3636363636364,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 2.0,
+    "Sx_peak_over_a0sq_ScM": 16.68815361255012,
+    "HH_efficiency_percent": 6.7334785282114575,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=40,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 2.22222222222,
+    "Sx_peak_over_a0sq_ScM": 16.285193378031703,
+    "HH_efficiency_percent": 7.220687991383361,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=44.4444444444,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 2.5,
+    "Sx_peak_over_a0sq_ScM": 14.338986754638894,
+    "HH_efficiency_percent": 5.973228341256727,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=50,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 2.857142857145,
+    "Sx_peak_over_a0sq_ScM": 13.180941304302602,
+    "HH_efficiency_percent": 6.676910768152686,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=57.1428571429,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 3.3333333333349997,
+    "Sx_peak_over_a0sq_ScM": 17.01146180319738,
+    "HH_efficiency_percent": 7.419371649508816,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=66.6666666667,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 4.0,
+    "Sx_peak_over_a0sq_ScM": 15.877678621676601,
+    "HH_efficiency_percent": 6.451330191507107,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=80,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 5.0,
+    "Sx_peak_over_a0sq_ScM": 13.18713984000756,
+    "HH_efficiency_percent": 4.49111309547687,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=100,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 6.66666666665,
+    "Sx_peak_over_a0sq_ScM": 9.732939319251154,
+    "HH_efficiency_percent": 2.3519217704187945,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=133.333333333,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 20,
+    "coordinate": 10.0,
+    "Sx_peak_over_a0sq_ScM": 5.316678265825771,
+    "HH_efficiency_percent": 0.7129838026526444,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=200,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 1.428571428571428,
+    "Sx_peak_over_a0sq_ScM": 13.231292417616208,
+    "HH_efficiency_percent": 8.976615392904993,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=71.4285714285714,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 1.538461538461538,
+    "Sx_peak_over_a0sq_ScM": 20.618610515209816,
+    "HH_efficiency_percent": 11.666641686953087,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=76.9230769230769,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 1.666666666666666,
+    "Sx_peak_over_a0sq_ScM": 23.79756963093288,
+    "HH_efficiency_percent": 14.451899947993102,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=83.3333333333333,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 1.8181818181818181,
+    "Sx_peak_over_a0sq_ScM": 23.403622000711348,
+    "HH_efficiency_percent": 13.89893557566338,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=90.9090909090909,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 2.0,
+    "Sx_peak_over_a0sq_ScM": 22.57446250782903,
+    "HH_efficiency_percent": 11.856067193690318,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=100,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 2.22222222222,
+    "Sx_peak_over_a0sq_ScM": 18.163144663753314,
+    "HH_efficiency_percent": 9.615844185947608,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=111.111111111,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 2.5,
+    "Sx_peak_over_a0sq_ScM": 28.980599672662223,
+    "HH_efficiency_percent": 13.199192098458528,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=125,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 2.8571428571400004,
+    "Sx_peak_over_a0sq_ScM": 24.243707212572193,
+    "HH_efficiency_percent": 12.81637778782142,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=142.857142857,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 3.3333333333399997,
+    "Sx_peak_over_a0sq_ScM": 21.197349271708923,
+    "HH_efficiency_percent": 9.979656904505957,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=166.666666667,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 4.0,
+    "Sx_peak_over_a0sq_ScM": 17.70498149168681,
+    "HH_efficiency_percent": 7.4636668519433735,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=200,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 5.0,
+    "Sx_peak_over_a0sq_ScM": 16.004109602652488,
+    "HH_efficiency_percent": 5.197039151054129,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=250,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 6.666666666659999,
+    "Sx_peak_over_a0sq_ScM": 12.243357835086197,
+    "HH_efficiency_percent": 2.7791177333065917,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=333.333333333,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 50,
+    "coordinate": 10.0,
+    "Sx_peak_over_a0sq_ScM": 6.698254438257776,
+    "HH_efficiency_percent": 0.9009364758780138,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=500,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 1.42857142857143,
+    "Sx_peak_over_a0sq_ScM": 28.043743253994585,
+    "HH_efficiency_percent": 10.974720326541382,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=142.857142857143,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 1.53846153846154,
+    "Sx_peak_over_a0sq_ScM": 25.91349551174511,
+    "HH_efficiency_percent": 11.78544090627948,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=153.846153846154,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 1.66666666666667,
+    "Sx_peak_over_a0sq_ScM": 24.787641334724146,
+    "HH_efficiency_percent": 14.148615773047817,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=166.666666666667,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 1.8181818181818201,
+    "Sx_peak_over_a0sq_ScM": 23.338775577419327,
+    "HH_efficiency_percent": 14.726815487020307,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=181.818181818182,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 2.0,
+    "Sx_peak_over_a0sq_ScM": 34.9438144961888,
+    "HH_efficiency_percent": 15.946318760765854,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=200,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 2.22222222222,
+    "Sx_peak_over_a0sq_ScM": 29.921538135192495,
+    "HH_efficiency_percent": 15.931567761432872,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=222.222222222,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 2.5,
+    "Sx_peak_over_a0sq_ScM": 27.072083280748604,
+    "HH_efficiency_percent": 14.08378985714253,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=250,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 2.8571428571400004,
+    "Sx_peak_over_a0sq_ScM": 29.86657469347948,
+    "HH_efficiency_percent": 13.83245718876111,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=285.714285714,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 3.3333333333299997,
+    "Sx_peak_over_a0sq_ScM": 24.463919858534545,
+    "HH_efficiency_percent": 10.472598036228437,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=333.333333333,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 4.0,
+    "Sx_peak_over_a0sq_ScM": 21.288670774058414,
+    "HH_efficiency_percent": 8.259184871740771,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=400,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 5.0,
+    "Sx_peak_over_a0sq_ScM": 17.078653040327907,
+    "HH_efficiency_percent": 5.495685301533014,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=500,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 6.666666666669999,
+    "Sx_peak_over_a0sq_ScM": 13.827538363805957,
+    "HH_efficiency_percent": 2.977857023494265,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=666.666666667,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 100,
+    "coordinate": 10.0,
+    "Sx_peak_over_a0sq_ScM": 7.569403719111826,
+    "HH_efficiency_percent": 0.9789456770867587,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=1000,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 1.428571428571428,
+    "Sx_peak_over_a0sq_ScM": 26.368825783482812,
+    "HH_efficiency_percent": 13.80670647545506,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=357.142857142857,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 1.5384615384615399,
+    "Sx_peak_over_a0sq_ScM": 24.155428589369308,
+    "HH_efficiency_percent": 15.780902071593287,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=384.615384615385,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 1.666666666666668,
+    "Sx_peak_over_a0sq_ScM": 17.268669951572118,
+    "HH_efficiency_percent": 14.210009155274946,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=416.666666666667,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 1.8181818181818201,
+    "Sx_peak_over_a0sq_ScM": 25.31936608664358,
+    "HH_efficiency_percent": 13.834175579435747,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=454.545454545455,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 2.0,
+    "Sx_peak_over_a0sq_ScM": 25.42984914061192,
+    "HH_efficiency_percent": 12.777098343118368,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=500,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 2.2222222222239996,
+    "Sx_peak_over_a0sq_ScM": 24.131642956030348,
+    "HH_efficiency_percent": 13.650021301463736,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=555.555555556,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 2.5,
+    "Sx_peak_over_a0sq_ScM": 24.93315227896526,
+    "HH_efficiency_percent": 15.233172583155241,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=625,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 2.8571428571440003,
+    "Sx_peak_over_a0sq_ScM": 24.569928988703843,
+    "HH_efficiency_percent": 13.12826159791625,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=714.285714286,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 3.3333333333320003,
+    "Sx_peak_over_a0sq_ScM": 32.05845373246393,
+    "HH_efficiency_percent": 11.542289641781757,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=833.333333333,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 4.0,
+    "Sx_peak_over_a0sq_ScM": 24.258126155738857,
+    "HH_efficiency_percent": 8.386244940300733,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=1000,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 5.0,
+    "Sx_peak_over_a0sq_ScM": 20.601422998910742,
+    "HH_efficiency_percent": 5.658468734609641,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=1250,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 6.66666666668,
+    "Sx_peak_over_a0sq_ScM": 14.94469134424539,
+    "HH_efficiency_percent": 3.0546436156444043,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=1666.66666667,L=0/reflection.nc"
+  },
+  {
+    "scan": "N/a0",
+    "a0": 250,
+    "coordinate": 10.0,
+    "Sx_peak_over_a0sq_ScM": 8.18197621244754,
+    "HH_efficiency_percent": 1.035035197469354,
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=2500,L=0/reflection.nc"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "rows": 172,
+  "primary_cells_2_3_4_unchanged": true,
+  "source_csv_json_byte_identical": true,
+  "all_four_panels_original_xy_colors_xlim_yscale_ylim_unchanged": true,
+  "column_order_reversed": true,
+  "legend": "only bottom-left panel lower-left",
+  "titles_and_footers_absent": true,
+  "visible_axis_checks": true,
+  "legend_data_no_overlap": true,
+  "diagnostic_final_png_byte_identical": true,
+  "execution_note": "Original first four cells completed primary extraction; cell5 failed only an overbroad tick-bbox assertion. Locator-generated off-view ticks 1e-5 and1.6 are not drawn. Corrected validation filters to in-range ticks. Corrected configuration/import/plot path passed three-cell Jupyter 3.53s using this run's extracted primary data. No science rerun; no claim of a fresh five-cell Run All pass.",
+  "original_source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/unified_ND_N_scans_20261125_v3_fraction/unified_1D_ND_N_scans_executed.ipynb",
+  "original_source_sha256": "0a7fac9bea79dc00c98b8b04e1ba20a95ab2009ee3fd30ceaff20c95f34571db",
+  "source_sha256": "413aff6980cf541f190093762ee6c7b3d56464bdd03b1bf833a893aeb39b75d0",
+  "visual": "call_09ffb0cc577240bf875baf576f791b70 PASS on byte-identical preview"
+}

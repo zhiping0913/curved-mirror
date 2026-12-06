@@ -1,0 +1,19 @@
+{
+  "code_cell_count": 3,
+  "elapsed_seconds": 3.531843900680542,
+  "errors": [],
+  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/unified_2x2_diagnostic_2156/plot_check.executed.ipynb",
+  "execution_counts": [
+    1,
+    2,
+    3
+  ],
+  "kernel": "a50cpu",
+  "output_counts": [
+    0,
+    3,
+    1
+  ],
+  "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/unified_1d_scans/plot_check.ipynb",
+  "status": "PASS"
+}
