@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "mean_definition": "Ibar=(IA+IB)/2; not intensity of mean field",
+  "independent_covariance_beta": 0.6329438966046418,
+  "reported_beta": 0.6329438966046378,
+  "original_three_csv_byte_identical": true,
+  "original_all_plotted_xy_color_linestyle_identical": true,
+  "primary_cells_2_3_byte_identical": true,
+  "log_secondary_axis_pixel_error": 0.0,
+  "legends": {
+    "amplitude": [
+      "1D peak",
+      "two method"
+    ],
+    "amplitude_location": "upper left",
+    "x_peak_location": "upper right"
+  },
+  "titles_removed_all_three": true,
+  "ordinary_Jupyter_5cells_pass": true,
+  "vision_amplitude": "call_16fbdd51c6c94cb284bb45f71e977754",
+  "vision_x_peak": "call_5cb2182dbde34e3590c335aa27eaa3ec",
+  "original_notebook_sha256": "7146893b1454fd7fefa496f7fd3f0152162c575a3b9e545b3c10e789cf4d14e4"
+}

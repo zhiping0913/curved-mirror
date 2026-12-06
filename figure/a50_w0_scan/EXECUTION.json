@@ -1,0 +1,23 @@
+{
+  "code_cell_count": 5,
+  "elapsed_seconds": 25.017818212509155,
+  "errors": [],
+  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a50_w0_scan/a50_w0_intensity_power_slope.executed.ipynb",
+  "execution_counts": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "kernel": "a50cpu",
+  "output_counts": [
+    2,
+    0,
+    113,
+    0,
+    2
+  ],
+  "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a50_w0_scan/a50_w0_intensity_power_slope.ipynb",
+  "status": "PASS"
+}
