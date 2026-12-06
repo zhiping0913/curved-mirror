@@ -1,23 +1,52 @@
 {
   "status": "PASS",
-  "mean_definition": "Ibar=(IA+IB)/2; not intensity of mean field",
-  "independent_covariance_beta": 0.6329438966046418,
-  "reported_beta": 0.6329438966046378,
-  "original_three_csv_byte_identical": true,
-  "original_all_plotted_xy_color_linestyle_identical": true,
-  "primary_cells_2_3_byte_identical": true,
-  "log_secondary_axis_pixel_error": 0.0,
-  "legends": {
-    "amplitude": [
-      "1D peak",
-      "two method"
+  "unchanged_csv": [
+    "intensity_power_fits.csv",
+    "intensity_power_segments.csv",
+    "mean_intensity_table.csv",
+    "paraxial_reference.csv",
+    "waist_metrics.csv",
+    "weighted_harmonic_table.csv"
+  ],
+  "unchanged_companion_pngs": true,
+  "unchanged_primary_code_cells": [
+    2,
+    3,
+    4
+  ],
+  "original_three_field_lines_unchanged": true,
+  "beta": 0.6329438966046418,
+  "fit_curve_points": 300,
+  "fit_I_to_E_mapping_pass": true,
+  "no_extrapolation": true,
+  "no_arrow": true,
+  "legend": [
+    "1D peak",
+    "two method",
+    "Fit: $\\beta=0.633$"
+  ],
+  "execution": {
+    "code_cell_count": 5,
+    "elapsed_seconds": 20.710349321365356,
+    "errors": [],
+    "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/a50_fit_line_20261206_2122/executed.ipynb",
+    "execution_counts": [
+      1,
+      2,
+      3,
+      4,
+      5
     ],
-    "amplitude_location": "upper left",
-    "x_peak_location": "upper right"
+    "kernel": "a50cpu",
+    "output_counts": [
+      2,
+      0,
+      113,
+      0,
+      2
+    ],
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a50_w0_scan/a50_w0_intensity_power_slope.ipynb",
+    "status": "PASS"
   },
-  "titles_removed_all_three": true,
-  "ordinary_Jupyter_5cells_pass": true,
-  "vision_amplitude": "call_16fbdd51c6c94cb284bb45f71e977754",
-  "vision_x_peak": "call_5cb2182dbde34e3590c335aa27eaa3ec",
-  "original_notebook_sha256": "7146893b1454fd7fefa496f7fd3f0152162c575a3b9e545b3c10e789cf4d14e4"
+  "visual_review": "call_429467a9a54d456498f16e253eeeab94: PASS; near coincidence with one method is physical, notation retained"
 }
