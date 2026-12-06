@@ -22,7 +22,7 @@ Open the notebook from its own directory and Run All with the documented Python 
 
 ## Git workflow
 
-Track manuscript source, clean editable notebook, required NetCDF inputs, published PNG/PDF, and provenance. Generated executed notebooks, Jupyter kernel files, ZIP archives, execution logs and TeX build products remain on disk but are ignored by Git. The copied `install_run.sh` is historical provenance containing its original absolute output path: do not run it from this repository; use the notebook directly.
+Track manuscript source, clean editable notebook, required NetCDF inputs, published PNG/PDF, and provenance. The compiled manuscript PDF `build/main.pdf` is tracked and may be pushed. The `build/` directory is not ignored as a whole. Only TeX intermediates, compiler logs and internal push receipts are ignored there; generated executed notebooks, Jupyter kernel files and ZIP archives also remain local and ignored. The copied `install_run.sh` is historical provenance containing its original absolute output path: do not run it from this repository; use the notebook directly.
 
 Before changing the notebook, check `git status` and preserve any collaborator edits. Review notebook/source and figure diffs, validate Run All and rendering, then commit the intended files explicitly. Remote publication (`git push`) is a separate action; the initial setup does not push.
 

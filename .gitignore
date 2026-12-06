@@ -1,5 +1,7 @@
-# TeX build products
-/build/
+# Track build/*.pdf; ignore only TeX intermediates and internal logs.
+/build/compile.stdout
+/build/compile.stderr
+/build/PUSH_INITIAL_RECEIPT.json
 *.aux
 *.fdb_latexmk
 *.fls
