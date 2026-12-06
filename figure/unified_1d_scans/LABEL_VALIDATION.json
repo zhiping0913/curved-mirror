@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "revision": "ylabel_only_20261206_2244",
+  "labels": [
+    "$G_{\\mathrm{1D}}^{2}$",
+    "$\\eta_{\\mathrm{HH}}$"
+  ],
+  "plot_payload_byte_identical": true,
+  "layout_contract_byte_identical": true,
+  "all_panel_pixels_right_of_left_axes_edge_identical": true,
+  "only_left_margin_pixels_changed": true,
+  "source_sha256": "1d52ac2e3077c5ad140e4923fb19017903f421b8b6ebecba6f44ec786d46092c",
+  "rows": 172,
+  "execution": "Configuration/import/final plot cells executed sequentially on existing verified172-row source table; primary physics cells unchanged and not rerun. User notebook remains self-contained from primary fields.",
+  "elapsed_seconds": 12.357537127099931,
+  "rendered_manuscript_vision": "call_154170df465341169a9928850e6fa5f7 PASS"
+}
