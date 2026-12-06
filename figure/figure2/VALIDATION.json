@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "checks": {
+    "display_identical": true,
+    "single_colorbar_five_axes": true,
+    "geometry_20": true,
+    "plotting_W0_20": true,
+    "20_incident_cache_identity": true,
+    "20_final_cache_identity": true,
+    "layout_20": true,
+    "geometry_50": true,
+    "plotting_W0_50": true,
+    "50_incident_cache_identity": true,
+    "50_final_cache_identity": true,
+    "layout_50": true,
+    "geometry_100": true,
+    "plotting_W0_100": true,
+    "100_incident_cache_identity": true,
+    "100_final_cache_identity": true,
+    "layout_100": true,
+    "geometry_250": true,
+    "plotting_W0_250": true,
+    "250_incident_cache_identity": true,
+    "250_final_cache_identity": true,
+    "layout_250": true,
+    "notebook_run_all": true,
+    "pdf_no_removed_text": true,
+    "pdf_four_parameters": true,
+    "raster_and_transfer": true,
+    "pdf_transfer": true
+  },
+  "execution": {
+    "ordinary_jupyter_code_cells": 1,
+    "wall_seconds": 12.81,
+    "maxrss_kb": 898296,
+    "exit_code": 0,
+    "host": "tiger-vis",
+    "cpu_only": true
+  },
+  "vision": {
+    "status": "PASS",
+    "tool_call_id": "call_e55b954194814b60ac3e5a74777c890c"
+  },
+  "original_notebook_sha256": "a1b36e15582d12efd6e271ef6fa53a9c85b43f6e1e6b9bbc04e9469048262b63",
+  "limitations": [
+    "Layout-only revision; no new simulation or new source-deck audit",
+    "Preserves live executed notebook settings, not older archived defaults",
+    "Input low-resolution NetCDF caches are byte-identical copies and included",
+    "Off-view focus marker clipped; physical focus coordinates unchanged"
+  ],
+  "preflight": "v3 center gutter collision preserved separately; v4 fixes it with tick-bbox regression"
+}

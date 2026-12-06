@@ -1,0 +1,398 @@
+{
+  "status": "PASS",
+  "display": {
+    "xlim": [
+      -40,
+      40
+    ],
+    "ylim": [
+      -40,
+      40
+    ],
+    "threshold_abs_Bz_over_Bc": 10.0,
+    "color_limit_abs_Bz_over_Bc": 200.0,
+    "equal_aspect": true
+  },
+  "cases": [
+    {
+      "a0": 20,
+      "source_deck_W0_lambda0": 12.5,
+      "plotting_W0_lambda0": 12.5,
+      "incident_cache_sha256": "94b469894c2b583703b2a143ff913ed952f63d622b07e6820c91dd50eeaece33",
+      "final_cache_sha256": "2e733ef442e69329e81ee863e23d4ad03a21ace495fa05a8273b8e5965f761d6",
+      "beam_geometry": {
+        "ref_stats": [
+          {
+            "kept": 2186,
+            "candidate": 2601,
+            "target_f_min": -43.926357302899135,
+            "target_f_max": -0.022700223014766152,
+            "lab_x_min": -55.91882632616979,
+            "lab_x_max": -0.6213134735374268,
+            "lab_y_min": 15.46155830040399,
+            "lab_y_max": 59.99664438544772
+          },
+          {
+            "kept": 2538,
+            "candidate": 2601,
+            "target_f_min": -49.24239746854846,
+            "target_f_max": -8.634600582897264,
+            "lab_x_min": -59.99664438544774,
+            "lab_x_max": -8.838834764831843,
+            "lab_y_min": -8.838834764831844,
+            "lab_y_max": 55.91882632616978
+          }
+        ],
+        "focus": [
+          -48.98356274055341,
+          48.983562740553396
+        ],
+        "Keff": -0.0070710678118654745,
+        "Ri": -70.71067811865476,
+        "zi": 490.8738521234052,
+        "zR": 9.97884945972616,
+        "sf": 69.27321876104403,
+        "Wr": 1.7822363579981795,
+        "zR_inc": 490.8738521234052
+      },
+      "incident_shape": [
+        566,
+        801
+      ],
+      "final_shape": [
+        1000,
+        1000
+      ]
+    },
+    {
+      "a0": 50,
+      "source_deck_W0_lambda0": 5.0,
+      "plotting_W0_lambda0": 5.0,
+      "incident_cache_sha256": "9f7e84ff8a2d12ff78a4d8857ec98778a6077a718798f862e1cf595b33acc305",
+      "final_cache_sha256": "7ddca42b615104abceac7b6b2d7bdb50c8ae1979c886975309f09665171ceb58",
+      "beam_geometry": {
+        "ref_stats": [
+          {
+            "kept": 2319,
+            "candidate": 2601,
+            "target_f_min": -41.00825329548954,
+            "target_f_max": -0.013127120562842265,
+            "lab_x_min": -52.76382545431369,
+            "lab_x_max": -0.12630435687974417,
+            "lab_y_min": 6.727192137697562,
+            "lab_y_max": 59.99903686979827
+          },
+          {
+            "kept": 2469,
+            "candidate": 2601,
+            "target_f_min": -50.386193972757354,
+            "target_f_max": -3.503724112575327,
+            "lab_x_min": -59.999036869798275,
+            "lab_x_max": -3.535533905932737,
+            "lab_y_min": -3.5355339059327373,
+            "lab_y_max": 52.76382545431368
+          }
+        ],
+        "focus": [
+          -27.61562085976479,
+          27.615620859764785
+        ],
+        "Keff": -0.0070710678118654745,
+        "Ri": -70.71067811865476,
+        "zi": 78.53981633974483,
+        "zR": 35.161300531065784,
+        "sf": 39.05438555323271,
+        "Wr": 3.3454729964711425,
+        "zR_inc": 78.53981633974483
+      },
+      "incident_shape": [
+        354,
+        501
+      ],
+      "final_shape": [
+        800,
+        800
+      ]
+    },
+    {
+      "a0": 100,
+      "source_deck_W0_lambda0": 2.5,
+      "plotting_W0_lambda0": 2.5,
+      "incident_cache_sha256": "e3b57be477e7b3a72dfa183b74dd59108b26254502897535636c0062521c7506",
+      "final_cache_sha256": "69ee74191d617584c5dbda9eb66ca3c625b8f29d41d6c66e10fa82b0da122f91",
+      "beam_geometry": {
+        "ref_stats": [
+          {
+            "kept": 2253,
+            "candidate": 2601,
+            "target_f_min": -35.13244991298316,
+            "target_f_max": -0.008579619623276358,
+            "lab_x_min": -46.43063409254723,
+            "lab_x_max": -0.03884670753438524,
+            "lab_y_min": 3.479281493015299,
+            "lab_y_max": 59.98132147992308
+          },
+          {
+            "kept": 2330,
+            "candidate": 2601,
+            "target_f_min": -52.48378354653798,
+            "target_f_max": -1.7598849404756436,
+            "lab_x_min": -59.98132147992309,
+            "lab_x_max": -1.7677669529663687,
+            "lab_y_min": -1.7677669529663689,
+            "lab_y_max": 46.43063409254722
+          }
+        ],
+        "focus": [
+          -3.5793257128586413,
+          3.579325712858641
+        ],
+        "Keff": -0.0070710678118654745,
+        "Ri": -70.71067811865476,
+        "zi": 19.634954084936208,
+        "zR": 18.229356164395988,
+        "sf": 5.061930967275437,
+        "Wr": 2.4088553891615554,
+        "zR_inc": 19.634954084936208
+      },
+      "incident_shape": [
+        354,
+        501
+      ],
+      "final_shape": [
+        700,
+        700
+      ]
+    },
+    {
+      "a0": 250,
+      "source_deck_W0_lambda0": 1.0,
+      "plotting_W0_lambda0": 1.0,
+      "incident_cache_sha256": "50a0715900f10a6761ff6d4f7e45076a72f5f46c5c36d973f911fd20404915a4",
+      "final_cache_sha256": "ebcd8b39f7e4cc262465da6684367ae4584cba1bddb7b9a3ebbf1a5d948ddcde",
+      "beam_geometry": {
+        "ref_stats": [
+          {
+            "kept": 1960,
+            "candidate": 2601,
+            "target_f_min": -20.687973318122346,
+            "target_f_max": -0.01170197095004255,
+            "lab_x_min": -31.021680400773146,
+            "lab_x_max": -0.017256443976240377,
+            "lab_y_min": 1.4905127848307673,
+            "lab_y_max": 59.9927530472135
+          },
+          {
+            "kept": 1993,
+            "candidate": 2601,
+            "target_f_min": -56.59716232170908,
+            "target_f_max": -0.7058523500366789,
+            "lab_x_min": -59.9927530472135,
+            "lab_x_max": -0.7071067811865475,
+            "lab_y_min": -0.7071067811865476,
+            "lab_y_max": 31.021680400773135
+          }
+        ],
+        "focus": [
+          -0.09850160962691595,
+          0.09850160962691594
+        ],
+        "Keff": -0.0070710678118654745,
+        "Ri": -70.71067811865476,
+        "zi": 3.141592653589793,
+        "zR": 3.1354036149263793,
+        "sf": 0.13930231224996475,
+        "Wr": 0.9990144982969276,
+        "zR_inc": 3.141592653589793
+      },
+      "incident_shape": [
+        354,
+        501
+      ],
+      "final_shape": [
+        700,
+        700
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "a0": 20,
+      "panel_bbox": [
+        90.0,
+        605.0,
+        546.0,
+        1061.0
+      ],
+      "parameter_bbox": [
+        402.76,
+        623.24,
+        527.76,
+        673.5912369791666
+      ],
+      "show_left": true,
+      "show_bottom": false,
+      "xlabel": "",
+      "ylabel": "$y/\\lambda_0$",
+      "title": "",
+      "legend_present": false,
+      "focus_xy": [
+        -48.98356274055341,
+        48.983562740553396
+      ],
+      "focus_in_view": false
+    },
+    {
+      "a0": 50,
+      "panel_bbox": [
+        588.0,
+        605.0,
+        1044.0,
+        1061.0
+      ],
+      "parameter_bbox": [
+        933.76,
+        623.24,
+        1025.76,
+        673.5912369791666
+      ],
+      "show_left": false,
+      "show_bottom": false,
+      "xlabel": "",
+      "ylabel": "",
+      "title": "",
+      "legend_present": false,
+      "focus_xy": [
+        -27.61562085976479,
+        27.615620859764785
+      ],
+      "focus_in_view": true
+    },
+    {
+      "a0": 100,
+      "panel_bbox": [
+        90.0,
+        115.50000000000006,
+        546.0,
+        571.5
+      ],
+      "parameter_bbox": [
+        415.76,
+        133.74000000000007,
+        527.76,
+        184.09123697916672
+      ],
+      "show_left": true,
+      "show_bottom": true,
+      "xlabel": "$x/\\lambda_0$",
+      "ylabel": "$y/\\lambda_0$",
+      "title": "",
+      "legend_present": false,
+      "focus_xy": [
+        -3.5793257128586413,
+        3.579325712858641
+      ],
+      "focus_in_view": true
+    },
+    {
+      "a0": 250,
+      "panel_bbox": [
+        588.0,
+        115.50000000000006,
+        1044.0,
+        571.5
+      ],
+      "parameter_bbox": [
+        933.76,
+        133.74000000000007,
+        1025.76,
+        184.09123697916672
+      ],
+      "show_left": false,
+      "show_bottom": true,
+      "xlabel": "$x/\\lambda_0$",
+      "ylabel": "",
+      "title": "",
+      "legend_present": false,
+      "focus_xy": [
+        -0.09850160962691595,
+        0.09850160962691594
+      ],
+      "focus_in_view": true
+    }
+  ],
+  "colorbar_count": 1,
+  "colorbar_label_bbox": [
+    1061.7,
+    167.32747395833334,
+    1124.7,
+    192.33333333333334
+  ],
+  "colorbar_bbox": [
+    1080.0,
+    209.0,
+    1106.4,
+    978.9999999999999
+  ],
+  "axes_count": 5,
+  "target_finite_sample_count": 14472,
+  "arrows": [
+    {
+      "label": "incident",
+      "tail": [
+        -34.0,
+        -23.0
+      ],
+      "head": [
+        -24.0,
+        -13.0
+      ],
+      "label_xy": [
+        -29.0,
+        -10.0
+      ],
+      "direction": [
+        1,
+        1
+      ]
+    },
+    {
+      "label": "transmitted",
+      "tail": [
+        17.0,
+        29.0
+      ],
+      "head": [
+        27.0,
+        39.0
+      ],
+      "label_xy": [
+        12.0,
+        34.0
+      ],
+      "direction": [
+        1,
+        1
+      ]
+    },
+    {
+      "label": "reflected",
+      "tail": [
+        -17.0,
+        29.0
+      ],
+      "head": [
+        -27.0,
+        39.0
+      ],
+      "label_xy": [
+        -12.0,
+        34.0
+      ],
+      "direction": [
+        -1,
+        1
+      ]
+    }
+  ]
+}
