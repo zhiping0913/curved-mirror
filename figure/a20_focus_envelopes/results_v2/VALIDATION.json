@@ -1,0 +1,39 @@
+{
+  "kernel_executable": "/scratch/gpfs/MIKHAILOVA/zl8336/.conda/envs/GPU_python/bin/python3",
+  "canonical_flux_relative_Linf_error": 7.355390408488183e-16,
+  "all_requested_profile_payloads_exact": true,
+  "width_envelopes_exact": true,
+  "one_Bz_colorbar_label_below": true,
+  "no_legends": true,
+  "profile_headroom": [
+    {
+      "name": "Sx transverse",
+      "data_min": 191.7029720665259,
+      "data_max": 25050.2923263104,
+      "limits": [
+        -1753.520462841728,
+        26803.812789152125
+      ]
+    },
+    {
+      "name": "$S_x/S_c$",
+      "data_min": 42.74869305450293,
+      "data_max": 25051.822881736098,
+      "limits": [
+        -1753.627601721527,
+        26805.450483457626
+      ]
+    },
+    {
+      "name": "$B_z/B_c$",
+      "data_min": -149.46328335504356,
+      "data_max": 149.46328335504356,
+      "limits": [
+        -170.38814302474967,
+        170.38814302474967
+      ]
+    }
+  ],
+  "source_code_cells": 3,
+  "no_solver_propagation": true
+}

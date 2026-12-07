@@ -1,0 +1,14 @@
+{
+  "status": "ACCEPTED_WITH_DOCUMENTED_HARNESS_FAILURE",
+  "production_code_cells_completed": 3,
+  "internal_fourth_cell_status": "numerical/profile/colorbar checks passed; final tuple-vs-list comparison failed",
+  "failed_log": "run_validate_v3.log",
+  "corrected_check": "persisted JSON objects exactly equal",
+  "numerical_metadata_identical": true,
+  "compute_cell_source_identical": true,
+  "input_hashes_unchanged": true,
+  "canonical_relative_error": 7.355390408488183e-16,
+  "final_visual_check": "PASS: no material label overlap/clipping; one right colorbar with label below; no legends",
+  "final_executed_notebook_claimed": false,
+  "rendered_source": "a20_focus_field_envelopes_v2.ipynb"
+}
