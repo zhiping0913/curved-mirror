@@ -3,6 +3,7 @@
 \usepackage{graphicx}
 \usepackage{amsmath,amssymb}
 \usepackage[hidelinks]{hyperref}
+\newcommand{\figref}[1]{\hyperref[fig:figure#1]{Figure~\ref*{fig:figure#1}}}
 
 % TODO: Replace title, author list, affiliations and abstract.
 \title{Curved plasma mirror --- manuscript draft}
@@ -15,16 +16,44 @@
 \textit{Abstract to be added.}
 \end{abstract}
 
-\section{Introduction}
-% TODO: Add introduction.
+\section{Similarity parameter and saturated enhancement from temporal compression}
 
-\section{Methods}
-% TODO: Add physical model, simulation setup and analysis methods.
+Usually the interaction for intense laser solid-density plasma is at an over-dense region, where the ionized target offers an electron density much higher than the density corresponding to the critical frequency of the incident laser.
 
-\section{Results}
-% TODO: Add results and discuss Fig.~\ref{fig:figure2}.
+The interaction could be regarded as the electrons undergoing forced oscillation under the driven from laser field. Such forced oscillation has similarity parameter \(S=N/a_0\), which indicates the balance between the laser driven force and electro static restoring force. The similarity parameter means the laser-plasma dynamics remains similar under the same similarity parameter no matter what N or \(a_0\) is. \cite{ref1}.
 
-% Figure 1: unified one-dimensional parameter scans.
+Such oscillation of the electron can compress the laser field in the reflection direction in each driving laser cycle. The compression of the field can give a train of attosecond pulses with peak intensity much higher than the incident laser intensity.
+
+With 1D particle in cell simulations, we can obtain the factor of the intensity enhancement from temporal enhancement
+
+\begin{equation}
+G_{1D}^2=\frac{\frac{1}{2\mu_0}\operatorname{Re}{\left(\max\left|\widetilde{E}\times{\widetilde{B}}^*\right|\right)}}{a_0^2S_c}
+\end{equation}
+
+Where \(\widetilde{E}\) and \({\widetilde{B}}^*\) are the analytical signals of the reflected electric and magnetic field from the 1D PIC simulation and \(S_c=\frac{1}{2}c\varepsilon_0E_c^2=1.327\times10^{18}\,\mathrm{W/m^2}\). \(G_{1D}\) corresponds to the field amplitude enhancement from 1D temporal compression of the laser field.
+
+As shown in \figref{1}, the temporal compression enhancement \(G_{1D}^2\) and the high harmonic generation efficiency \(\eta_{HH}\) (harmonic order from 10-200) follow the similar trend over the similarity parameter \(N/a_0\) for different incident intensity, and we can see there is an optimized region with the highest \(G_{1D}^2\) and \(\eta_{HH}\) at \(N/a_0\) around 2.
+
+Typically the optimized region for HHG is at \(N/a_0\sim2\). \cite{ref2}
+
+Usually the material we use has N much higher than \(a_0\) and it is hard to find materials to satisfy this condition. 2 ways to “lower down” the density
+
+With pre-plasma \cite{ref3}, \cite{ref4}
+
+With ultrathin foil \cite{ref5}. When the thickness of the target goes down to the skin depth of the laser field in this overdense plasma target, the similarity parameters will become \(ND/a_0\) and has optimized value \(ND/a_0\sim0.3\). \cite{ref6}. As shown in \figref{1}, the hhg efficiency is scientive to \(ND/a_0\) at ultra-thin region, and then saturate at \(ND/a_0\sim0.3\).
+
+No matter how we optimize, there is still saturated region \cite{ref2}
+
+The factor of the temporal enhancement peaks at \(\sim20\). Under the optimized condition, the enhancement is almost the same for the laser under a very wide intensity region (\(a_0\) from 50 to 250).
+
+In this work, we will not look at the pre-plasma length L effect as previous coherent harmonic focusing studies. The reason is that,
+
+L itself will become inessential when under optimized N. Although L is important for the case where N is much larger than \(a_0\) (under such case, a pre-plasma with lower density can help the hhg process find its best position with the suitable density at the pre-plasma region), the HHG efficiency will not change significantly with the increase of L under the optimized N. L scan is appended in the supplemental material.
+
+Therefore, instead of using L as the only parameter for optimization, we separate the optimization for HHG efficiency (temporal compression) and the optimization for spatial focusing.
+
+For the incident light under different intensity, we first find the optimized material for HHG efficiency. material with optimized density N (for thick target) or D (for ultra-thin target) can be easily obtained from 1D PIC parameter scan.
+
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/unified_1d_scans/results/unified_Sx_efficiency_2x2.pdf}
@@ -49,6 +78,66 @@
     \label{fig:figure1}
 \end{figure}
 
+\section{Potential enhancement from spatial focusing}
+
+Besides the enhancement from temporal enhancement, there are also enhancements from the special focusing of the reflected harmonics.
+
+Intense laser press the surface of the plasma and the surface works as a curved mirror, which can focus the reflected compressed fields.\cite{ref7}
+
+Higher laser intensity can cause more significant curvature on the surface, leading to tighter focusing.\cite{ref8}
+
+Let’s consider a Gaussian beam with wave length \(\lambda_0\) (and wave vector \(k_0=\frac{2\pi}{\lambda_0}\))  injected from \(z=0\) plane. On \(z=0\) plane, the beam has a width \(w\left(z=0\right)=w_i\) and a radius of curvature \(R\left(z=0\right)=R_i\). Suppose \(R\left(z=0\right)=R_i<0\), and the beam will focus at a point \(z=z_0>0\).
+
+From the simplest Gaussian beam focusing under paraxial approximation, we can get the focal point
+
+\begin{equation}
+z_0=\frac{|R_i|}{1+\left(\frac{2R_i}{{k_0}{w_i}^2}\right)^2}
+\end{equation}
+
+With focal spot size
+
+\begin{equation}
+w_0=\frac{w_i}{\sqrt{1+\left(\frac{{k_0}{w_i}^2}{2R_i}\right)^2}}
+\end{equation}
+
+With the conservation of energy, the field enhancement from focusing will be
+
+\begin{equation}
+G_{paraxial}=\frac{w_i}{w_0}=\sqrt{1+\left[\frac{k_0{w_i}^2}{2\left|R_i\right|}\right]^2}
+\end{equation}
+
+This indicates that wider beam and bigger curvature can have more potential to boost the field intensity at the focus.
+
+Previous research mainly focuses on the curvature from laser denting and assumes the incident laser is tightly focused on the target (to achieve the highest intensity). They didn’t take the width of the incident beam into consideration (or usually assume it is around \(3\text{--}5\,\mu\mathrm{m}\) \cite{ref7}).
+
+In fact, beam width is a very important parameter when it contributes to the enhancement from focusing.
+
+From the results of the geometrical optics or the paraxial approximation of the propagation of gaussian beams, we can find that wider beams can offer the potential of higher focusing enhancement and more adjustability in the focal distance.
+
+Such an advantage is usually hidden under a flat target, while it will show its full capabilities under the interaction with a pre-designed curved target, where the target curvature is not dynamically created by the laser radiation pressure.
+
+In this work, we study how the target curvature affects the reflected harmonic focal characteristics. We in the first time demonstrate the phase-locked feature of the reflection focus, separate and analyze the field enhancement factor from temporal enhancement and special focusing, and propose that the curved plasma mirror can be used as the last stage focusing element for the next generation high power laser systems.
+
+\section{2D PIC simulation of the HHG from curved plasma mirrors}
+
+We first want to show under optimized target configuration, whether curved plasma mirrors can help beams with lower incident intensity (and wider size) compensate for its low incident intensity and get comparable intensity at the reflection focus.
+
+We keep incident angle \(\theta=45^\circ\) since such angle can offer high efficiency in harmonics and is easy to configure in both experiment and simulation. Under such configuration, the induced reflection wavefront curvature will be \(R_{\mathrm{eff}}=(R\cos\theta)/2\)
+
+For this part, we keep the total peak incident power at 1.3PW (around Bella class \cite{ref9}).
+
+In order to save the computation load for the scan of \(a_0\) and curvature, we first use ultra-thin (curved) carbon foil as the target because we only need the smaller amount of macro-particles in the simulation.
+
+target is chosen with \(N=350\) and the optimized D for relevant \(a_0\) (\(ND/a_0=0.3\)). We scan the target curvature.
+
+We perform 16 2D simulations (thin-foil target) for different \(a_0\) (with corresponding beam width \(w_0\) and target thickness D) and target curvature.
+
+After finding the optimized curvature, we perform 4 2D simulations (thick target) for different \(a_0\) (with corresponding beam width \(w_0\) and target density N).
+
+\figref{2}. shows the Schematic diagrams of the 2D PIC simulations.
+
+After obtaining the reflected field from the plasma mirror, we propagate it to find the focal position, the position with the highest intensity.
+
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/figure2/results/ultrathin_plasma_mirror_schematic_four_a0_contact_sheet.pdf}
@@ -56,7 +145,24 @@
     \label{fig:figure2}
 \end{figure}
 
-% Figure 3: two independent notebook outputs, vertically ordered (a)--(d).
+\section{phased locked focusing of the harmonics}
+
+We study the spectrum, and characterize the property. We study the phase of the harmonics. Results are shown in \figref{3}. A detailed focal profile is shown in \figref{4}. As shown in \figref{4}, the focal spot has a width less than the wavelength of the fundamental, which indicates that with the help of the frequency upshaft from the HHG process, the reflected harmonics can be focused in a much smaller spot.
+
+After studying the phase of each harmonic, we can find that
+
+2D integrated spectrum (efficiency) is not sensitive to curvature
+
+1D simulation can give reliable harmonic efficiency.
+
+orders 1-20 are phased locked. The harmonics generated at the surface of the plasma mirror are sine-waves (phase locked at \(\pi/2\)). Then the focusing effect (Gouy phase shift) will make the pulse at the focus be a combination of cos-waves of harmonics. (Here we perform the propagation in 2D geometry, so the Gouy phase shift will be half of that in 3D).
+
+In order to estimate the field intensity at the reflection focus in real 3D geometry from our 2D simulation, we need to figure out the factor of field enhancement from 2D focusing.
+
+Since orders 1-20 are phased locked, we can easily estimate the total field amplitude enhancement from 2D harmonic focusing. We take the weighted averaged 2D enhancement of each order as the total \(G_{\mathrm{2D}}\).
+
+The harmonic with order larger than 20 becomes out of phase. This might be because we only use the spatial resolution \(\lambda_0/\Delta x=200\) during the analysis of the 2D results.  While in reality they might still be phase locked and share the same phase with these in order 20, we will not consider their contribution in the estimation of 2D focusing enhancement since we cannot ensure the phase (so we cannot directly add them) and actually the harmonic with order below 20 takes most of the energy and the harmonic over 20 can be ignorable.
+
 \begin{figure}[p]
     \centering
     \includegraphics[width=0.82\linewidth]{figure/a20_reflection_spectrum/results/reflection_spectrum_a20_target_R.pdf}\par
@@ -66,7 +172,6 @@
     \label{fig:figure3}
 \end{figure}
 
-% Figure 4: t=0 focus fields and saved propagation envelopes (attached-panel v3).
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/a20_focus_envelopes/results_v3/a20_focus_field_envelopes.pdf}
@@ -74,7 +179,36 @@
     \label{fig:figure4}
 \end{figure}
 
-% Figure 5: shared-y thick/ultrathin comparison with R200 gain decomposition.
+\section{estimated 3D focusing intensity}
+
+\figref{5}. shows Field amplitude enhancement at the reflection focus under different target curvature.
+
+1D temporal enhancement (obtained from 1D PIC simulation) almost keeps the same (around 3) under a very large range of \(a_0\).
+
+2D focusing enhancement (obtained from 2D PIC simulation and the comparison with 1D temporal enhancement) indicates that
+
+For small \(w_0\) (e.g. \(1\lambda_0\)), there is little enhancement from focusing (both paraxial approximation result and 2D PIC simulation result show this). The \(w_0\) is so small that the incident beam cannot feel the curvature of the target and the target can be regarded as flat in the small region of interaction.
+
+For large \(w_0\), there is significant enhancement from focusing. The larger the target curvature (smaller target radius of curvature), the larger the enhancement. The enhancement from PIC simulation with HHG is also much larger than the result from paraxial approximation where only the reflection and propagation of a gaussian beam is considered.
+
+The cases with small \(a_0\) and large \(w_0\) win from the enhancement from focusing, at the same time they also have further focal distance and lower divergent angle.
+
+With the enhancement from 2D focusing, we can estimate the 3D focus intensity.
+
+The focal intensity significantly increases with incident strength under flat targets without focusing (blue). Under such cases the 1D temporal enhancement dominates and high \(a_0\) wins.
+
+Curved targets can focus the reflected harmonics and make the focus intensity from medium \(a_0\) (20-50) comparable with that from high \(a_0\) since lasers with small \(a_0\) and wide \(w_0\) can benefit more from the focusing of a curved mirror.
+
+We can also find that larger curvature can focus the reflected HHG more tightly,giving higher focal intensity,  especially for beams with large incident width. For beams with smaller incident width, the effect of target curvature will be not significant. The effect of target curvature also has saturation. As we can see, \(|R|/\lambda_0=200\) is enough to help the \(w_0=12.5\lambda_0\) beam to get the seminar focal intensity. That is why we choose this curvature to study the cases for curved thick plasma mirrors.
+
+The position of the reflection intensity peak (focal distance) obtained from 2D PIC simulations.
+
+Paraxial approximation can be used to estimate the focal distance of a curved foil target.
+
+The denting of the target by laser pressure might make the curved foil more curved and might cause the actual focal position nearer than paraxial approximation.
+
+Although the absolute intensity at the focus still increases with the incident laser intensity, the pre-designed curvature can help the cases with lower \(a_0\) catch up with the cases of high \(a_0\), with a further focal distance.
+
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/thick_ultrathin_comparison/results/thick_ultrathin_six_panel.pdf}
@@ -82,7 +216,12 @@
     \label{fig:figure5}
 \end{figure}
 
-% Figure 6 now follows Figures 1--5 without a counter override.
+\section{outlook for the potential of curved plasma mirror as the last focusing element for the future high power laser}
+
+We can also find on \figref{1} that the max temporal compression enhancement for \(a_0=20\) is still quite below the enhancement for higher \(a_0\), while the enhancement for \(a_0=50\) is almost no different with that of even higher \(a_0\) like 250. Therefore, we propose, instead of directly focusing high power laser on target, we should use a curved plasma mirror as the last focusing element. keep the on intensity on the curved plasma mirror at \(a_0=50\) and then make the beam as wide as possible to make best use of the enhancement from focusing. Then we perform a series of 2D simulations with fixed \(a_0=50\) and various \(w_0\) (various peak incident power) to see the potential of the field intensity at the reflection focus. All these targets are curved  with \(|R|/\lambda_0=200\). These simulations cover the peak incident power from J-KAREN-P class (1PW) to SULF class (10PW). The results are shown in \figref{6}.
+
+We can find that with the increase of \(w_0\) (and the increase of the incident peak power), we can have significant increase at the focused intensity from the reflection of a curved plasma mirror.
+
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/a50_w0_scan/results/estimated_focus_amplitude.pdf}
@@ -112,11 +251,42 @@
     \label{fig:figure6}
 \end{figure}
 
-\section{Discussion}
-% TODO: Add discussion and limitations.
+\section{aberration}
 
-\section{Conclusions}
-% TODO: Add conclusions.
+3 kinds of aberrations are shown in our simulation.
 
-% TODO: Add acknowledgments and bibliography when ready.
+The peak position is not at the exact centerline. Especially for small \(w_0\) cases. The peak is at about \(1\lambda_0\) away from the centerline. While for large \(w_0\) cases, the peak is almost at the centerline.
+
+asymmetry of the intensity profile at the cross of the focus.
+
+The wavefront at the reflection focus is not flat. As shown in the \figref{4}, the reflected attosecond pulse coming from the upper and lower part of the curved plasma mirror might have different equiphase surfaces, resulting in the “X” shape of the intensity distribution.
+
+Real 3D aberration (tangential and sagittal focal difference) is not studied.
+
+In reality we need to design curvature, and higher order curvature is needed to reduce aberration.
+
+\section{Conclusion}
+
+We propose a method to engineer the focal distance of the reflected attosecond pulse from a plasma mirror.
+
+Usually we want to focus a high power laser into a spot as tiny as possible to ensure highest intensity on target. However, here we want to do the opposite.
+
+Under relativistic laser solid-density plasma HHG process, the efficiency and intensity enhancement from 1D temporal compression has a saturated point at around 4 when the incident laser intensity is around \(a_0\) in 50-250.
+
+Under this saturated region, lower intensity and wider spots on curved targets can give us similar reflection focal intensity while supporting further focal distance, which can make it easier for people to use the ultra-high intensity.
+
+The curved plasma mirror has the potential to be used as the last focusing element for the next generation of high power laser systems.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{ref1}\href{https://doi.org/10.1103/PhysRevE.74.046404}{\nolinkurl{10.1103/PhysRevE.74.046404}}
+\bibitem{ref2}\href{https://doi.org/10.1038/s41598-020-61255-0}{\nolinkurl{10.1038/s41598-020-61255-0}}
+\bibitem{ref3}\href{https://doi.org/10.1063/1.3353050}{\nolinkurl{10.1063/1.3353050}}
+\bibitem{ref4}\href{https://doi.org/10.1103/PhysRevLett.110.175002}{\nolinkurl{10.1103/PhysRevLett.110.175002}}
+\bibitem{ref5}\href{https://doi.org/10.1063/1.872961}{\nolinkurl{10.1063/1.872961}}
+\bibitem{ref6}\href{https://doi.org/10.1103/PhysRevLett.124.185004}{\nolinkurl{10.1103/PhysRevLett.124.185004}}
+\bibitem{ref7}\href{https://doi.org/10.1038/ncomms4403}{\nolinkurl{10.1038/ncomms4403}}
+\bibitem{ref8}\href{https://doi.org/10.1103/PhysRevLett.123.105001}{\nolinkurl{10.1103/PhysRevLett.123.105001}}
+\bibitem{ref9}\href{https://doi.org/10.1017/hpl.2019.36}{\nolinkurl{10.1017/hpl.2019.36}}
+\end{thebibliography}
 \end{document}
