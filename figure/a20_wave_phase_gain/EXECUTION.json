@@ -1,8 +1,8 @@
 {
   "code_cell_count": 4,
-  "elapsed_seconds": 18.00034785270691,
+  "elapsed_seconds": 13.984084606170654,
   "errors": [],
-  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_wave_phase_gain/a20_waveform_phase_gain.executed.ipynb",
+  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/figure3_abcd_20261207_0052/wave.executed.ipynb",
   "execution_counts": [
     1,
     2,
@@ -13,7 +13,7 @@
   "output_counts": [
     0,
     2,
-    58,
+    57,
     0
   ],
   "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_wave_phase_gain/a20_waveform_phase_gain.ipynb",

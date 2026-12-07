@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "spectrum_payload_csv_identical": true,
+  "waveform_harmonic_csv_provenance_identical": true,
+  "physics_cells_unchanged": true,
+  "notebooks_separate": true,
+  "vertical_panel_order": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "spectrum_legend": "upper right only",
+  "wave_legend_absent": true,
+  "phase_gain_touch": true,
+  "execution_spectrum": {
+    "code_cell_count": 1,
+    "elapsed_seconds": 3.700237989425659,
+    "errors": [],
+    "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/figure3_abcd_20261207_0052/spectrum_v2.executed.ipynb",
+    "execution_counts": [
+      1
+    ],
+    "kernel": "a50cpu",
+    "output_counts": [
+      2
+    ],
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_reflection_spectrum/reflection_spectrum_a20_target_R.ipynb",
+    "status": "PASS"
+  },
+  "execution_wave": {
+    "code_cell_count": 4,
+    "elapsed_seconds": 13.984084606170654,
+    "errors": [],
+    "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/figure3_abcd_20261207_0052/wave.executed.ipynb",
+    "execution_counts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "kernel": "a50cpu",
+    "output_counts": [
+      0,
+      2,
+      57,
+      0
+    ],
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_wave_phase_gain/a20_waveform_phase_gain.ipynb",
+    "status": "PASS"
+  },
+  "final_rendered_review": "call_eb7bb9a8bdd04478964083157fe104b6 PASS",
+  "draft_issue": "(a) annotation crowded first spectral peak; preserved first_layout/, moved x .02->.12 and added label/data-overlap check",
+  "caption": "placeholder intentionally retained; no caption prose requested",
+  "source_sha256": "aa6eb0a4bddea6c3a2ee539dadaacf464532cd642d604c5a67ee9b83f55d5ef5"
+}

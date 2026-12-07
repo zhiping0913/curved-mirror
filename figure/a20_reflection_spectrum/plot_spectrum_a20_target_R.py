@@ -17,7 +17,7 @@ import xarray as xr
 
 import matplotlib
 import matplotlib.pyplot as plt
-matplotlib.rcParams.update({'font.size':15,'axes.labelsize':18,'axes.titlesize':18,'xtick.labelsize':15,'ytick.labelsize':15,'legend.fontsize': 12,'pdf.fonttype':42,'ps.fonttype':42})
+matplotlib.rcParams.update({'font.size':13,'axes.labelsize':16,'axes.titlesize':16,'xtick.labelsize':12,'ytick.labelsize':12,'legend.fontsize': 11,'pdf.fonttype':42,'ps.fonttype':42})
 ROOT = Path(os.environ.get('ROOT','/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface'))
 OUT_DIR = Path(os.environ.get('OUT_DIR',str(Path.cwd()/'results')))
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -133,8 +133,8 @@ def main():
             label = '2D ' + path.parent.name
         curves.append((label, k, I, str(path), c, d))
 
-    fig, ax = plt.subplots(figsize=(8.5, 6.1))
-    fig.subplots_adjust(left=.12,right=.98,top=.97,bottom=.27)
+    fig, ax = plt.subplots(figsize=(9.5, 3.8))
+    fig.subplots_adjust(left=.12,right=.97,top=.97,bottom=.20)
     colors = ['black','#0072B2','#E69F00','#009E73','#CC79A7']  # 1D, flat, R500, R200, R125
     for idx, (label, k, I, path, c, d) in enumerate(curves):
         ax.semilogy(k, I, lw=2.0 if idx == 0 else 1.7, color=colors[idx % len(colors)], label=label)
@@ -145,12 +145,20 @@ def main():
     ax.grid(True, which='both', alpha=0.25)
     handles,labels=ax.get_legend_handles_labels()
     order=[1,2,3,4,0]
-    legend=fig.legend([handles[i] for i in order],[labels[i] for i in order],
-                      loc='lower center',bbox_to_anchor=(.55,.025),ncol=3,frameon=False)
+    legend=ax.legend([handles[i] for i in order],[labels[i] for i in order],
+                     loc='upper right',ncol=1,frameon=True,framealpha=.95)
+    panel_a=ax.text(.12,.96,'(a)',transform=ax.transAxes,ha='left',va='top',fontweight='bold')
     fig.canvas.draw();rr=fig.canvas.get_renderer();lb=legend.get_window_extent(rr)
-    assert lb.y1<ax.xaxis.label.get_window_extent(rr).y0-5
+    assert ax.bbox.contains(lb.x0,lb.y0) and ax.bbox.contains(lb.x1,lb.y1)
+    for line in ax.lines:
+        pts=ax.transData.transform(np.c_[line.get_xdata(),line.get_ydata()])
+        assert not np.any((pts[:,0]>=lb.x0)&(pts[:,0]<=lb.x1)&(pts[:,1]>=lb.y0)&(pts[:,1]<=lb.y1)),'Legend covers spectrum'
     assert fig.bbox.contains(lb.x0,lb.y0) and fig.bbox.contains(lb.x1,lb.y1)
     assert ax.get_title()=='' and fig._suptitle is None
+    pb=panel_a.get_window_extent(rr)
+    for line in ax.lines:
+        pts=ax.transData.transform(np.c_[line.get_xdata(),line.get_ydata()])
+        assert not np.any((pts[:,0]>=pb.x0)&(pts[:,0]<=pb.x1)&(pts[:,1]>=pb.y0)&(pts[:,1]<=pb.y1)),'Panel label covers spectrum'
     payload={'xlim':list(ax.get_xlim()),'ylim':list(ax.get_ylim()),'yscale':ax.get_yscale(),
              'xlabel':ax.get_xlabel(),'ylabel':ax.get_ylabel(),'title':'',
              'legend':[t.get_text() for t in legend.get_texts()],
