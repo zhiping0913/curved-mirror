@@ -1,0 +1,14 @@
+{
+  "wave": {
+    "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/a0_20_focus_at_y_aligned_Bz_20260819_v1_target_R_legend/a0_20_plot_focus_at_y_aligned_Bz_target_R_legend_executed.ipynb",
+    "sha256": "b28c63800c1527b8ec8e15041e9896b6bac0ea95e59e2e375a8ba3789f3ab828"
+  },
+  "spectrum": {
+    "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/a0_20_focus_at_y_spectrum1d_gain_3d_20260719/per_order_gain_phase_fourK_20260819_v2_concise_target_R_legend/plot_a0_20_fourK_per_order_gain_phase_20260819_v2_concise_target_R_executed.ipynb",
+    "sha256": "4bab480808ec4e179a0d0d630ebd6e7112d366e17d8d33e041090e9bc08bfe8f"
+  },
+  "style": {
+    "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/peak_slice16_20261118_v1/legacy_peak_slice_v3_executed.ipynb",
+    "sha256": "679ea5ad0d83af8934e60d5f61c9ad88409a830d631dfde05e4951e042e829e6"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "a0": 20.0,
+  "ND_a0": 0.3,
+  "HH_peak_band": [
+    4.5,
+    15.5
+  ],
+  "orders": [
+    1,
+    30
+  ],
+  "sources": [
+    {
+      "label": "1D reference",
+      "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.30/reflection.nc",
+      "sha256": "9498b7468f8063bfc76ccb56729946227cf66a95ead95f7d08d497abc5a1b259",
+      "samples": 76000,
+      "theta_deg": 45.0,
+      "lambda_frame_m": 1.131370849898476e-06,
+      "Bc_frame_T": 9466.167588867505,
+      "Ec_frame_V_m": 2837885649306.523,
+      "peak_index": 33706,
+      "peak_x_m": 7.5413e-06,
+      "peak_x_over_lambda_frame": 6.66563046120264,
+      "HH_peak_over_a0Ec": 0.7842516114014181,
+      "slice_y_m": null,
+      "Bz_long_name": "Magnetic field Bz in moving frame"
+    },
+    {
+      "label": "$|R|/\\lambda_0\\to+\\infty$ flat",
+      "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=+0.000,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc",
+      "sha256": "5df7771e64131763b89e1ab634d8c9088786e382c694bdce3dbaefb8d5e2d170",
+      "samples": 5000,
+      "theta_deg": 0.0,
+      "lambda_frame_m": 8e-07,
+      "Bc_frame_T": 13387.182587873047,
+      "Ec_frame_V_m": 4013376373713.2617,
+      "peak_index": 2085,
+      "peak_x_m": 0.0002258736,
+      "peak_x_over_lambda_frame": 282.34200000000004,
+      "HH_peak_over_a0Ec": 1.8269135104431373,
+      "slice_y_m": 4.464e-07,
+      "Bz_long_name": "Magnetic field z on slice y=4.464000e-07 m"
+    },
+    {
+      "label": "$|R|/\\lambda_0=500$",
+      "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.002,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc",
+      "sha256": "e1b907d44653a6d6cef8227bd63c648e1c1cefda822e470455b0bb9d250d015b",
+      "samples": 5000,
+      "theta_deg": 0.0,
+      "lambda_frame_m": 8e-07,
+      "Bc_frame_T": 13387.182587873047,
+      "Ec_frame_V_m": 4013376373713.2617,
+      "peak_index": 2083,
+      "peak_x_m": 9.46672e-05,
+      "peak_x_over_lambda_frame": 118.334,
+      "HH_peak_over_a0Ec": 2.8804180298310644,
+      "slice_y_m": 1.584e-07,
+      "Bz_long_name": "Magnetic field z on slice y=1.584000e-07 m"
+    },
+    {
+      "label": "$|R|/\\lambda_0=200$",
+      "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.005,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc",
+      "sha256": "9c08ec84ae23cff2772272293d3229b0ce5c40297ba2ef3ca9e75f18457c4f90",
+      "samples": 5000,
+      "theta_deg": 0.0,
+      "lambda_frame_m": 8e-07,
+      "Bc_frame_T": 13387.182587873047,
+      "Ec_frame_V_m": 4013376373713.2617,
+      "peak_index": 2082,
+      "peak_x_m": 4.586399999999999e-05,
+      "peak_x_over_lambda_frame": 57.32999999999999,
+      "HH_peak_over_a0Ec": 3.8899292246520982,
+      "slice_y_m": 4.64e-08,
+      "Bz_long_name": "Magnetic field z on slice y=4.640000e-08 m"
+    },
+    {
+      "label": "$|R|/\\lambda_0=125$",
+      "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.008,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc",
+      "sha256": "b4d8691c54afe88afa26b1f5169575b1ab1bb7766e565939fb1f2e4d5ddaa8c5",
+      "samples": 5000,
+      "theta_deg": 0.0,
+      "lambda_frame_m": 8e-07,
+      "Bc_frame_T": 13387.182587873047,
+      "Ec_frame_V_m": 4013376373713.2617,
+      "peak_index": 2082,
+      "peak_x_m": 2.9863999999999997e-05,
+      "peak_x_over_lambda_frame": 37.33,
+      "HH_peak_over_a0Ec": 3.7559362610796763,
+      "slice_y_m": 3.68e-08,
+      "Bz_long_name": "Magnetic field z on slice y=3.680000e-08 m"
+    }
+  ],
+  "phase": "raw phase at native-coordinate shared HH peak, wrapped [0,2pi); no affine detrending or phase translation",
+  "wave_alignment": "fresh per-source HH envelope peak; x_frame/lambda_frame minus peak; 1D theta45,2D theta0; x/lambda0 is the requested display shorthand"
+}
