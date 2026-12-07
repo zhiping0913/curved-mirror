@@ -30,7 +30,7 @@ With 1D particle in cell simulations, we can obtain the factor of the intensity 
 G_{1D}^2=\frac{\frac{1}{2\mu_0}\operatorname{Re}{\left(\max\left|\widetilde{E}\times{\widetilde{B}}^*\right|\right)}}{a_0^2S_c}
 \end{equation}
 
-Where \(\widetilde{E}\) and \({\widetilde{B}}^*\) are the analytical signals of the reflected electric and magnetic field from the 1D PIC simulation and \(S_c=\frac{1}{2}c\varepsilon_0E_c^2=1.327\times10^{18}\,\mathrm{W/m^2}\). \(G_{1D}\) corresponds to the field amplitude enhancement from 1D temporal compression of the laser field.
+Where \(\widetilde{E}\) and \({\widetilde{B}}^*\) are the analytical signals of the reflected electric and magnetic field from the 1D PIC simulation and \(S_c=\frac{1}{2}c\varepsilon_0E_c^2=2.1378\times10^{18}\,\mathrm{W/cm^2}\). \(G_{1D}\) corresponds to the field amplitude enhancement from 1D temporal compression of the laser field.
 
 As shown in \figref{1}, the temporal compression enhancement \(G_{1D}^2\) and the high harmonic generation efficiency \(\eta_{HH}\) (harmonic order from 10-200) follow the similar trend over the similarity parameter \(N/a_0\) for different incident intensity, and we can see there is an optimized region with the highest \(G_{1D}^2\) and \(\eta_{HH}\) at \(N/a_0\) around 2.
 
@@ -119,6 +119,19 @@ Such an advantage is usually hidden under a flat target, while it will show its 
 In this work, we study how the target curvature affects the reflected harmonic focal characteristics. We in the first time demonstrate the phase-locked feature of the reflection focus, separate and analyze the field enhancement factor from temporal enhancement and special focusing, and propose that the curved plasma mirror can be used as the last stage focusing element for the next generation high power laser systems.
 
 \section{2D PIC simulation of the HHG from curved plasma mirrors}
+
+The incident laser wavelength is $\lambda_0=800\,\mathrm{nm}$, with angular frequency $\omega_0=2\pi c/\lambda_0$. We define the laser-frequency normalization fields and energy-flux scale as
+\[
+\begin{aligned}
+B_c &= \frac{m_e\omega_0}{e}
+     = 1.3387\times10^4\,\mathrm{T},\\
+E_c &= cB_c
+     = 4.0134\times10^{12}\,\mathrm{V/m},\\
+S_c &= \frac{\varepsilon_0cE_c^2}{2}
+     = 2.1378\times10^{18}\,\mathrm{W/cm^2}.
+\end{aligned}
+\]
+These parameters are used to normalize the magnetic field, electric field, and energy flux, respectively.
 
 We first want to show under optimized target configuration, whether curved plasma mirrors can help beams with lower incident intensity (and wider size) compensate for its low incident intensity and get comparable intensity at the reflection focus.
 
