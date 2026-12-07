@@ -1,0 +1,19 @@
+{
+  "code_cell_count": 3,
+  "elapsed_seconds": 46.25875282287598,
+  "errors": [],
+  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_focus_envelopes/a20_focus_field_envelopes_v3.executed.ipynb",
+  "execution_counts": [
+    1,
+    2,
+    3
+  ],
+  "kernel": "a50cpu",
+  "output_counts": [
+    0,
+    6,
+    0
+  ],
+  "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_focus_envelopes/a20_focus_field_envelopes_v3.ipynb",
+  "status": "PASS"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "production_code_cells": 3,
+  "execution_seconds": 46.25875282287598,
+  "compute_cell_identical": true,
+  "numerical_metadata_identical": true,
+  "source_and_executed_identical": true,
+  "touching_rectangles": true,
+  "only_Sx_Bz_corner_text": true,
+  "Sx_label_only_below_left_profile": true,
+  "vision": "PASS no material defects",
+  "source_sha256": "e66bb7322b29543859d98d21c1c9eb910f91b87daf3ac6f6f85aceb5a9fb527f"
+}

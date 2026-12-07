@@ -1,3 +1,9 @@
+# Latest release: attached-panel v3 (Dec07 16:20 UTC)
+
+Use **a20_focus_field_envelopes_v3.ipynb**, **results_v3/** and **README_v3.md**. All three final v3 code cells passed in 46.259 s. v2 and its documented internal harness issue below are retained historical evidence, not the current release.
+
+---
+
 # a0=20 focus snapshot with propagation envelopes
 
 ## Open and run

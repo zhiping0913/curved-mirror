@@ -10,3 +10,13 @@ results_v2/*
 !results_v2/a20_focus_field_envelopes_metadata.json
 !results_v2/VALIDATION.json
 !results_v2/INPUT_PROVENANCE.json
+
+!a20_focus_field_envelopes_v3.ipynb
+!README_v3.md
+!EXECUTION_touching_v3.json
+!VALIDATION_touching_v3.json
+!results_v3/
+results_v3/*
+!results_v3/a20_focus_field_envelopes.png
+!results_v3/a20_focus_field_envelopes.pdf
+!results_v3/a20_focus_field_envelopes_metadata.json
