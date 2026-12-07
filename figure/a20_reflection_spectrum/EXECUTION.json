@@ -1,0 +1,15 @@
+{
+  "code_cell_count": 1,
+  "elapsed_seconds": 4.672205209732056,
+  "errors": [],
+  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_reflection_spectrum/reflection_spectrum_a20_target_R.executed.ipynb",
+  "execution_counts": [
+    1
+  ],
+  "kernel": "a50cpu",
+  "output_counts": [
+    2
+  ],
+  "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_reflection_spectrum/reflection_spectrum_a20_target_R.ipynb",
+  "status": "PASS"
+}

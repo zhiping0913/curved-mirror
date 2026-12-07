@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "original_script": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot_reflection_spectrum_compare_a0_20_target_R_legend_20260819_v2_visible_legend.py",
+  "original_script_sha256": "385dc86a4feac408279ba34c63d382b69be34a73d50f0b09ac7ee4144417af2b",
+  "source_nc_count": 5,
+  "curve_point_counts": [
+    152016,
+    600,
+    600,
+    600,
+    600
+  ],
+  "original_infer_curve_exact_array_match": true,
+  "input_nc_sha_unchanged": true,
+  "palette_exact": true,
+  "axes_scales_limits_unchanged": true,
+  "title_absent": true,
+  "csv_comma_containing_paths_roundtrip": true,
+  "rendered_review": "call_0dbb9efdea034e6fb38ea1b965f1b22d PASS",
+  "source_definition_preserved": "existing1Dreflection_spectrum.nc and2Dreflection_spectrum_kr.nc; not recomputed from latest focus slices",
+  "execution": {
+    "code_cell_count": 1,
+    "elapsed_seconds": 4.672205209732056,
+    "errors": [],
+    "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_reflection_spectrum/reflection_spectrum_a20_target_R.executed.ipynb",
+    "execution_counts": [
+      1
+    ],
+    "kernel": "a50cpu",
+    "output_counts": [
+      2
+    ],
+    "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/a20_reflection_spectrum/reflection_spectrum_a20_target_R.ipynb",
+    "status": "PASS"
+  }
+}
