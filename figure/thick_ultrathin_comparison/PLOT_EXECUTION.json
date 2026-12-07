@@ -1,8 +1,8 @@
 {
   "code_cell_count": 2,
-  "elapsed_seconds": 3.4031434059143066,
+  "elapsed_seconds": 3.2073183059692383,
   "errors": [],
-  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/thick_ultrathin_layout_20261207_0233/plot_check_v2.executed.ipynb",
+  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/six_panel_shared_y_20261207_0255/R200_plot_check.executed.ipynb",
   "execution_counts": [
     1,
     2
@@ -12,6 +12,6 @@
     0,
     0
   ],
-  "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/thick_ultrathin_comparison/plot_check_v2.ipynb",
+  "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/thick_ultrathin_comparison/R200_plot_check.ipynb",
   "status": "PASS"
 }

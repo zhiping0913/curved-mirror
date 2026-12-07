@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "shared_y_rows": true,
+  "right_left_axes_hidden": true,
+  "top_gain_scale": "log for both",
+  "other_rows_scale": "linear",
+  "row_ylims": [
+    [
+      0.666565689119302,
+      231.09561751948706
+    ],
+    [
+      0.0,
+      3702.6821723885528
+    ],
+    [
+      -11.29368,
+      338.81039999999996
+    ]
+  ],
+  "shared_ticks": [
+    [
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    [
+      0.0,
+      800.0,
+      1600.0,
+      2400.0,
+      3200.0
+    ],
+    [
+      0.0,
+      80.0,
+      160.0,
+      240.0,
+      320.0
+    ]
+  ],
+  "R200_reference_notebook": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/peak_slice16_20261118_v1/combined_peak_slice_executed.ipynb",
+  "R200_reference_sha256": "090b1b2e4bcfc8bb605d61569aa9243a0b813e398515913fdda4f7893e8547f2",
+  "R200_discrete_comparisons": [
+    {
+      "new": "G_1D",
+      "reference": "G_1D_line112",
+      "max_relative_error": 0.0
+    },
+    {
+      "new": "G_2D_foc",
+      "reference": "G_2D_focusing_locked",
+      "max_relative_error": 1.7449344168950203e-15
+    },
+    {
+      "new": "G_3D_foc_est",
+      "reference": "G_3D_focusing_estimate",
+      "max_relative_error": 1.3586204906770755e-15
+    },
+    {
+      "new": "G_3D_total_est",
+      "reference": "G_total_factorized",
+      "max_relative_error": 8.370192196626336e-16
+    }
+  ],
+  "R200_continuous_paraxial_points": 1601,
+  "other_five_panels_line_payload_exactly_unchanged": true,
+  "underlying_metrics_and_physics_source_unchanged": true,
+  "secondary_axes": {
+    "top_0": {
+      "labels": [
+        "$8.55\\times10^{20}$",
+        "$5.34\\times10^{21}$",
+        "$2.14\\times10^{22}$",
+        "$1.34\\times10^{23}$"
+      ],
+      "pixel_error": 0.0
+    },
+    "top_1": {
+      "labels": [
+        "$8.55\\times10^{20}$",
+        "$5.34\\times10^{21}$",
+        "$2.14\\times10^{22}$",
+        "$1.34\\times10^{23}$"
+      ],
+      "pixel_error": 0.0
+    },
+    "intensity": {
+      "left": [
+        0.0,
+        800.0,
+        1600.0,
+        2400.0,
+        3200.0
+      ],
+      "right": [
+        0.0,
+        1.3681672512066828e+24,
+        5.472669004826731e+24,
+        1.2313505260860145e+25,
+        2.1890676019306925e+25
+      ],
+      "labels": [
+        "$0$",
+        "$1.37\\times10^{24}$",
+        "$5.47\\times10^{24}$",
+        "$1.23\\times10^{25}$",
+        "$2.19\\times10^{25}$"
+      ],
+      "pixel_error": 0.0
+    },
+    "micron": {
+      "left": [
+        0.0,
+        80.0,
+        160.0,
+        240.0,
+        320.0
+      ],
+      "right": [
+        0.0,
+        64.0,
+        128.0,
+        192.0,
+        256.0
+      ],
+      "labels": [
+        "0",
+        "64",
+        "128",
+        "192",
+        "256"
+      ],
+      "pixel_error": 5.684341886080802e-14
+    }
+  },
+  "execution": "Display-only two-cell Jupyter check3.2073183s PASS using the verified current task tables; no primary recomputation, production notebook remains self-contained.",
+  "rendered_review": "call_fdd68eb8a5914e528f28a178f6b3534d PASS",
+  "source_sha256": "5d3d0289a3364d010cf52715f783e6ce72c6f20d6086046f53c1410e8d1ae0a0"
+}

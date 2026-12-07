@@ -6,5 +6,9 @@
   "thick": {
     "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/amp_xpeak_sync_20261117_v1/thick_axes_20261118_v2/thick_gain_amp_xpeak_weighted_executed.ipynb",
     "sha256": "193358ff4ef335b8673bc3d5b00e40632901087ffcec62340a5a299d2aac5acd"
+  },
+  "combined_R200": {
+    "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/peak_slice16_20261118_v1/combined_peak_slice_executed.ipynb",
+    "sha256": "090b1b2e4bcfc8bb605d61569aa9243a0b813e398515913fdda4f7893e8547f2"
   }
 }
