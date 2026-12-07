@@ -52,21 +52,17 @@
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/figure2/results/ultrathin_plasma_mirror_schematic_four_a0_contact_sheet.pdf}
-    \caption{%
-        % ===== FIGURE 2 CAPTION: replace the placeholder below =====
-        \textit{Caption to be added.}%
-        % ===== END FIGURE 2 CAPTION =====
-    }
+    \caption{Schematic views of the two-dimensional particle-in-cell (PIC) simulations of a thin curved foil. The incident laser is focused at the foil apex at an incidence angle $\theta=45^\circ$. The target electron density is $N=n_e/n_c=350$, and the target radius is $|R|/\lambda_0=200$. The foil thickness is exaggerated to make its position and curvature visible. The four panels show $a_0=20$, $50$, $100$, and $250$, with corresponding beam waists $w_0/\lambda_0=12.5$, $5$, $2.5$, and $1$. Thus $a_0w_0$ is constant, corresponding to the same nominal incident power for a circular Gaussian beam, $P_0\propto a_0^2w_0^2$. Colors show $B_z/B_c$. Dashed curves indicate the paraxial fundamental-frequency beam envelopes before and after reflection from the curved foil.}
     \label{fig:figure2}
 \end{figure}
 
 % Figure 3: two independent notebook outputs, vertically ordered (a)--(d).
 \begin{figure}[p]
     \centering
-    \includegraphics[width=0.95\linewidth]{figure/a20_reflection_spectrum/results/reflection_spectrum_a20_target_R.pdf}\par
+    \includegraphics[width=0.82\linewidth]{figure/a20_reflection_spectrum/results/reflection_spectrum_a20_target_R.pdf}\par
     \nointerlineskip
-    \includegraphics[width=0.95\linewidth]{figure/a20_wave_phase_gain/results/a20_waveform_phase_gain.pdf}
-    \caption{\textit{Caption to be added.}}
+    \includegraphics[width=0.82\linewidth]{figure/a20_wave_phase_gain/results/a20_waveform_phase_gain.pdf}
+    \caption{Curvature dependence of the reflected radiation for $a_0=20$ and $ND/a_0=0.30$, compared with the one-dimensional reference. The two-dimensional cases have $|R|/\lambda_0=\infty$ (flat), $500$, $200$, and $125$; colors are consistent across panels. (a) Reflected spectral intensity, integrated over propagation directions in the simulation plane and normalized to the incident spectral peak, showing the relative harmonic yield. (b) Longitudinal focal-field slices $B_z/B_c$, aligned at the analytic-envelope peak of the harmonics $4.5\leq |k|/k_0\leq15.5$, to compare waveform shape and spatial-focusing enhancement. (c) Harmonic carrier phases evaluated at that common pulse-envelope peak, shown modulo $2\pi$ without removing an affine phase trend. (d) Per-order spatial-focusing amplitude gain $G_{\mathrm{2D}}(n)=A_n^{\mathrm{2D}}/A_n^{\mathrm{1D}}$, using the corresponding normalized harmonic amplitudes at the same envelope reference within each pulse. The one-dimensional reference retains its native moving-frame normalization.}
     \label{fig:figure3}
 \end{figure}
 
@@ -74,7 +70,7 @@
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/a20_focus_envelopes/results_v3/a20_focus_field_envelopes.pdf}
-    \caption{\textit{Caption to be added.}}
+    \caption{Focal fields and propagation-dependent beam envelopes for the curved-foil case $a_0=20$, $ND/a_0=0.30$, and $|R|/\lambda_0=200$. The focal snapshot is designated $t=0$; the focus is selected by the maximum analytic-signal longitudinal energy flux $S_x$ in the sampled propagation scan. The main panels show $S_x/S_c$ (left) and $B_z/B_c$ (right), where $S_c=\epsilon_0cE_c^2/2$ and $B_c=E_c/c$. The left profile is taken at the focal $x$ position, and the bottom profiles are longitudinal cuts at the grid row nearest $y=0$. Green dashed curves on both images show the transverse width boundaries extracted from $S_x$ during propagation. Blue dashed curves below show the scan peak of $S_x/S_c$ and the positive and negative bounds of the scan peak $|B_z|/B_c$, respectively. These curves combine different propagation times; they are not envelopes extracted from a single snapshot. The colorbar applies only to $B_z/B_c$.}
     \label{fig:figure4}
 \end{figure}
 
@@ -82,7 +78,7 @@
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/thick_ultrathin_comparison/results/thick_ultrathin_six_panel.pdf}
-    \caption{\textit{Caption to be added.}}
+    \caption{Reflection and focusing enhancement for thick targets (left column) and ultrathin foils (right column) as the incident amplitude $a_0$ and beam waist $w_0$ are varied. Top row: amplitude-gain decomposition at $|R|/\lambda_0=200$, showing the one-dimensional reflection gain $G_{\mathrm{1D}}$, the harmonic-amplitude-weighted two-dimensional focusing gain $G_{\mathrm{2D,foc}}$ (orders $1$--$20$), its squared estimate for focusing in two transverse dimensions, and the combined estimate $G_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$. The purple dashed curve is the fundamental-frequency paraxial reference. Middle row: estimated three-dimensional focal field amplitude, using $E_{\mathrm{2D,peak}}G_{\mathrm{2D,foc}}$ and $a_0E_cG_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$; the shaded region spans these two estimates, and the black dashed line is the one-dimensional peak reference. The right axis gives the corresponding plane-wave-equivalent intensity, $I_{\mathrm{eq}}=S_c(E/E_c)^2$, not a directly simulated three-dimensional intensity. Bottom row: peak position $x_{\mathrm{peak}}$ along the reflected propagation axis, with dashed paraxial focal-position references. The middle and bottom right panels compare a flat foil and $|R|/\lambda_0=500$, $200$, and $125$. Peak positions retain the respective full-field and centerline extraction conventions for thick and ultrathin targets. The shaded range is a model bracket, not a statistical confidence interval.}
     \label{fig:figure5}
 \end{figure}
 
