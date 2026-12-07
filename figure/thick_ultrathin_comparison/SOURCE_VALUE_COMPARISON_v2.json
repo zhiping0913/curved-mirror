@@ -1,0 +1,131 @@
+{
+  "checks": [
+    {
+      "group": "thick_gain",
+      "old": "G_1D_total",
+      "new": "G_1D_total",
+      "max_relative_difference": 2.1534232454020474e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_gain",
+      "old": "G_2D_total",
+      "new": "G_2D_total",
+      "max_relative_difference": 1.7736385009985802e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_gain",
+      "old": "G_2D_foc",
+      "new": "G_2D_foc",
+      "max_relative_difference": 2.0821809042096404e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_gain",
+      "old": "G_3D_foc_est",
+      "new": "G_3D_foc_est",
+      "max_relative_difference": 2.853328881016706e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_gain",
+      "old": "G_3D_total_est",
+      "new": "G_3D_total_est",
+      "max_relative_difference": 2.7585548397102856e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_amp_position",
+      "old": "method_A_Ec",
+      "new": "method_A_Ec",
+      "max_relative_difference": 4.2936509168695643e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_amp_position",
+      "old": "method_B_Ec",
+      "new": "method_B_Ec",
+      "max_relative_difference": 4.4275246345087627e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_amp_position",
+      "old": "lower_Ec",
+      "new": "lower_Ec",
+      "max_relative_difference": 4.2936509168695643e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_amp_position",
+      "old": "upper_Ec",
+      "new": "upper_Ec",
+      "max_relative_difference": 4.4275246345087627e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_amp_position",
+      "old": "E1D_lab_equiv_Ec",
+      "new": "E1D_lab_equiv_Ec",
+      "max_relative_difference": 2.1118180365331628e-16,
+      "pass_": true
+    },
+    {
+      "group": "thick_amp_position",
+      "old": "x_peak_lambda",
+      "new": "x_peak_lambda",
+      "max_relative_difference": 0.0,
+      "pass_": true
+    },
+    {
+      "group": "thin_gain_position",
+      "old": "G_locked",
+      "new": "G_2D_foc",
+      "max_relative_difference": 0.0,
+      "pass_": true
+    },
+    {
+      "group": "thin_gain_position",
+      "old": "E2D_peak_Ec",
+      "new": "E2D_peak_Ec",
+      "max_relative_difference": 0.0,
+      "pass_": true
+    },
+    {
+      "group": "thin_gain_position",
+      "old": "x_at_peak_lambda0",
+      "new": "x_at_peak_lambda0",
+      "max_relative_difference": 0.0,
+      "pass_": true
+    },
+    {
+      "group": "thin_amp",
+      "old": "estimated_spectral_Ec",
+      "new": "estimated_spectral_Ec",
+      "max_relative_difference": 0.0,
+      "pass_": true
+    },
+    {
+      "group": "thin_amp",
+      "old": "estimated_factorized_Ec",
+      "new": "estimated_factorized_Ec",
+      "max_relative_difference": 1.9582243734380995e-16,
+      "pass_": true
+    },
+    {
+      "group": "thin_amp",
+      "old": "estimated_lower_Ec",
+      "new": "estimated_lower_Ec",
+      "max_relative_difference": 0.0,
+      "pass_": true
+    },
+    {
+      "group": "thin_amp",
+      "old": "estimated_upper_Ec",
+      "new": "estimated_upper_Ec",
+      "max_relative_difference": 1.9582243734380995e-16,
+      "pass_": true
+    }
+  ],
+  "all_pass": true
+}

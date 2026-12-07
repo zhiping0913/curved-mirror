@@ -1,0 +1,17 @@
+{
+  "code_cell_count": 2,
+  "elapsed_seconds": 3.4031434059143066,
+  "errors": [],
+  "executed": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/thick_ultrathin_layout_20261207_0233/plot_check_v2.executed.ipynb",
+  "execution_counts": [
+    1,
+    2
+  ],
+  "kernel": "a50cpu",
+  "output_counts": [
+    0,
+    0
+  ],
+  "source": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/writing/curved-mirror/figure/thick_ultrathin_comparison/plot_check_v2.ipynb",
+  "status": "PASS"
+}

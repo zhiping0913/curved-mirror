@@ -1,0 +1,10 @@
+{
+  "thin": {
+    "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/peak_slice16_20261118_v1/legacy_peak_slice_v3_executed.ipynb",
+    "sha256": "679ea5ad0d83af8934e60d5f61c9ad88409a830d631dfde05e4951e042e829e6"
+  },
+  "thick": {
+    "path": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/amp_xpeak_sync_20261117_v1/thick_axes_20261118_v2/thick_gain_amp_xpeak_weighted_executed.ipynb",
+    "sha256": "193358ff4ef335b8673bc3d5b00e40632901087ffcec62340a5a299d2aac5acd"
+  }
+}

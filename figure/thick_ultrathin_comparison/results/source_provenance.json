@@ -1,0 +1,246 @@
+{
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan/N=66.6666666667,L=0/reflection.nc": {
+    "sha256": "910b4b82a31c283d2f96faf4caf9b0944d298e08226fecaffe5445c15eb14af3",
+    "theta": 45.0,
+    "a0": 20,
+    "samples": 92000,
+    "HH_index": 51586,
+    "HH_x": 1.1917299999999999e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.005,N=66.6666666667,D=1.2,L=0/reflection_focus_at_y.nc": {
+    "sha256": "1e4ff8d17a4e2b65e88d20c01ff1f5f0308d715449e7e6fd8969ad0401f13d4c",
+    "theta": 0.0,
+    "a0": 20,
+    "samples": 4000,
+    "HH_index": 2036,
+    "HH_x": 5.134599999999999e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.005,N=66.6666666667,D=1.2,L=0/reflection_time_scan_m30_p30_dt1_20261116/reflection_peak_by_t_partial.csv": {
+    "sha256": "73b783ad2d8fe36cb4f6cf2bd8c54d71ff186aee30720fd57783f815a36a2364",
+    "kind": "primary full-2D time-scan CSV"
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan/N=125,L=0/reflection.nc": {
+    "sha256": "1426591dcbc1c5cbd381bd082a3ab6173c1f23223ef0642b3e5660d41ab2a04b",
+    "theta": 45.0,
+    "a0": 50,
+    "samples": 92000,
+    "HH_index": 51358,
+    "HH_x": 1.1871699999999999e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.005,N=125,D=1.6,L=0/reflection_focus_at_y.nc": {
+    "sha256": "99eac0066b76cdb3eec7e57265d09bad53434cc85519ca91d81062feb890ce19",
+    "theta": 0.0,
+    "a0": 50,
+    "samples": 4000,
+    "HH_index": 2337,
+    "HH_x": 3.255e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.005,N=125,D=1.6,L=0/reflection_time_scan_m30_p30_dt1_20261116/reflection_peak_by_t_partial.csv": {
+    "sha256": "af067720577a33a07def6d71521bd45860cf8ae99a993e0d39d732b3dd27f46b",
+    "kind": "primary full-2D time-scan CSV"
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan/N=200,L=0/reflection.nc": {
+    "sha256": "9c03e4a495488bbe3218dd8359d134aa05673363e372d5446066076ec11fd8f6",
+    "theta": 45.0,
+    "a0": 100,
+    "samples": 92000,
+    "HH_index": 51177,
+    "HH_x": 1.1835499999999999e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.005,N=200,D=2,L=0/reflection_focus_at_y.nc": {
+    "sha256": "0a048ace870a8c1ae001a8a66debc07e614f757dcf71a2850c110e769afce1c2",
+    "theta": 0.0,
+    "a0": 100,
+    "samples": 4000,
+    "HH_index": 1887,
+    "HH_x": 1.2349999999999999e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.005,N=200,D=2,L=0/reflection_time_scan_m50_m31_dt1_20261117/reflection_peak_by_t_partial.csv": {
+    "sha256": "af8d06ee46ca8aae78adb4604d7ec6c28e07a0bd372f930a050b943a6c74f3de",
+    "kind": "primary full-2D time-scan CSV"
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.005,N=200,D=2,L=0/reflection_time_scan_m30_p30_dt1_20261116/reflection_peak_by_t_partial.csv": {
+    "sha256": "9aed4ea8241d1ec1103daa5c24a7c6e5293457c07fb1b59e23414cfbb122c163",
+    "kind": "primary full-2D time-scan CSV"
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan/N=833.333333333,L=0/reflection.nc": {
+    "sha256": "5750078eda4a709089865d0b496a418098fa2e15ad7d34329c7796825adc46d1",
+    "theta": 45.0,
+    "a0": 250,
+    "samples": 92000,
+    "HH_index": 51706,
+    "HH_x": 1.1941299999999997e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.005,N=833.333333333,D=3,L=0/reflection_focus_at_y.nc": {
+    "sha256": "68b28be457e3b0d0155a25116884f217fe271041063f53c1868b1fec448fe34c",
+    "theta": 0.0,
+    "a0": 250,
+    "samples": 4000,
+    "HH_index": 2537,
+    "HH_x": 2.1500000000000014e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.005,N=833.333333333,D=3,L=0/reflection_time_scan_m30_p30_dt1_20261116/reflection_peak_by_t_partial.csv": {
+    "sha256": "23593e04b04835e9abf92ded79c6114fed47068a2c2905211c8170c3748183de",
+    "kind": "primary full-2D time-scan CSV"
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45/ND_a0=0.30/reflection.nc": {
+    "sha256": "9498b7468f8063bfc76ccb56729946227cf66a95ead95f7d08d497abc5a1b259",
+    "theta": 45.0,
+    "a0": 20.0,
+    "samples": 76000,
+    "HH_index": 33706,
+    "HH_x": 7.5413e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=+0.000,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "5df7771e64131763b89e1ab634d8c9088786e382c694bdce3dbaefb8d5e2d170",
+    "theta": 0.0,
+    "a0": 20.0,
+    "samples": 5000,
+    "HH_index": 2085,
+    "HH_x": 0.0002258736
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.002,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "e1b907d44653a6d6cef8227bd63c648e1c1cefda822e470455b0bb9d250d015b",
+    "theta": 0.0,
+    "a0": 20.0,
+    "samples": 5000,
+    "HH_index": 2083,
+    "HH_x": 9.46672e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.005,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "9c08ec84ae23cff2772272293d3229b0ce5c40297ba2ef3ca9e75f18457c4f90",
+    "theta": 0.0,
+    "a0": 20.0,
+    "samples": 5000,
+    "HH_index": 2082,
+    "HH_x": 4.586399999999999e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.008,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "b4d8691c54afe88afa26b1f5169575b1ab1bb7766e565939fb1f2e4d5ddaa8c5",
+    "theta": 0.0,
+    "a0": 20.0,
+    "samples": 5000,
+    "HH_index": 2082,
+    "HH_x": 2.9863999999999997e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45/ND_a0=0.30/reflection.nc": {
+    "sha256": "f55887630935d1491f4b013bfebe87880f8a5c1c6cfbd674632861a9ca8cf5bc",
+    "theta": 45.0,
+    "a0": 50.0,
+    "samples": 76000,
+    "HH_index": 33454,
+    "HH_x": 7.4909e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=+0.000,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "64cb5c531a17872319ebcc5571fb3a69bfebccb09f3ff6389e3b2aa884809763",
+    "theta": 0.0,
+    "a0": 50.0,
+    "samples": 4000,
+    "HH_index": 1709,
+    "HH_x": 2.8437999999999994e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.002,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "814d55c8fb694ccdd0b3c013bd913d655ae0ee7c43bc42609542240a86ee9068",
+    "theta": 0.0,
+    "a0": 50.0,
+    "samples": 4000,
+    "HH_index": 1708,
+    "HH_x": 2.8434e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.005,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "0f70a4e85dcfb54e98983dedf1dfffb045350070a393ef912db3f6eab5e3157b",
+    "theta": 0.0,
+    "a0": 50.0,
+    "samples": 4000,
+    "HH_index": 1708,
+    "HH_x": 2.1234e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.008,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "ea4c5c1e7c845b040ff5c4f4b86579794f6b657f4ecd0d0c4b685c4f924682d5",
+    "theta": 0.0,
+    "a0": 50.0,
+    "samples": 4000,
+    "HH_index": 1708,
+    "HH_x": 1.8033999999999997e-05
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45/ND_a0=0.30/reflection.nc": {
+    "sha256": "9a853b870779d2df2fa599490c48b0769cf88b19130421ad215929f5a257141e",
+    "theta": 45.0,
+    "a0": 100.0,
+    "samples": 76000,
+    "HH_index": 39450,
+    "HH_x": 8.6901e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=+0.000,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "fffc128c1b677ac24e50f730b1efddbc5c7f5829a79d235c0f2ca0737bdf11e0",
+    "theta": 0.0,
+    "a0": 100.0,
+    "samples": 3000,
+    "HH_index": 1319,
+    "HH_x": 6.551999999999994e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.002,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "9c22102c73c18803282477297aa4a9105e265debabc2599f33cda3afd87f1387",
+    "theta": 0.0,
+    "a0": 100.0,
+    "samples": 3000,
+    "HH_index": 1319,
+    "HH_x": 6.151999999999998e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.005,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "8b2e26e66694e815d5b36542e6673d949392cb078b0cb2e6374d13e315b99b85",
+    "theta": 0.0,
+    "a0": 100.0,
+    "samples": 3000,
+    "HH_index": 1319,
+    "HH_x": 5.751999999999995e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.008,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "9336127615301288140bbe819e69a41527aa0f7a8eafb31c069ba039416ee2a7",
+    "theta": 0.0,
+    "a0": 100.0,
+    "samples": 3000,
+    "HH_index": 1319,
+    "HH_x": 5.755999999999997e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45/ND_a0=0.30/reflection.nc": {
+    "sha256": "34c62960d58d37cbfc1b7602becbec388f40a1a917358b4edaef2951a7f773db",
+    "theta": 45.0,
+    "a0": 250.0,
+    "samples": 76000,
+    "HH_index": 39063,
+    "HH_x": 8.6127e-06
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=+0.000,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "b3c39e91126abef86e896bbb2362913b9182aeaf850cbcc018937b4a30ec77e5",
+    "theta": 0.0,
+    "a0": 250.0,
+    "samples": 4000,
+    "HH_index": 2296,
+    "HH_x": 7.335003331678888e-07
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.002,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "9d677b274b9e1f404e4daeb19eb1ea04ede9b6f8b6d5cacfc140040b43628056",
+    "theta": 0.0,
+    "a0": 250.0,
+    "samples": 4000,
+    "HH_index": 2296,
+    "HH_x": 6.896212844798991e-07
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.005,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "f4bf3303abbf938fc609a6103a1a11ac5b4736b24a2b457d23e93fd27e3e35a3",
+    "theta": 0.0,
+    "a0": 250.0,
+    "samples": 4000,
+    "HH_index": 2295,
+    "HH_x": 7.128996215067754e-07
+  },
+  "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.008,ND_a0=0.30,L=0.00/reflection_focus_at_y.nc": {
+    "sha256": "b6c53fb2462be56ec7bae1d52d90a97b7fd0f9663130c6e3b5c70f4697e1fe6a",
+    "theta": 0.0,
+    "a0": 250.0,
+    "samples": 4000,
+    "HH_index": 2295,
+    "HH_x": 6.666136626396076e-07
+  }
+}
