@@ -18,37 +18,29 @@
 
 \section{Similarity parameter and saturated enhancement from temporal compression}
 
-Usually the interaction for intense laser solid-density plasma is at an over-dense region, where the ionized target offers an electron density much higher than the density corresponding to the critical frequency of the incident laser.
-
-The interaction could be regarded as the electrons undergoing forced oscillation under the driven from laser field. Such forced oscillation has similarity parameter \(S=N/a_0\), which indicates the balance between the laser driven force and electro static restoring force. The similarity parameter means the laser-plasma dynamics remains similar under the same similarity parameter no matter what N or \(a_0\) is. \cite{ref1}.
+The interaction could be regarded as the electrons undergoing forced oscillation under the driven from laser field. Such forced oscillation has similarity parameter \(N/a_0\), which indicates the balance between the laser driven force and electro static restoring force. The similarity parameter means the laser-plasma dynamics remains similar under the same similarity parameter no matter what N or \(a_0\) is. \cite{ref1}.
 
 Such oscillation of the electron can compress the laser field in the reflection direction in each driving laser cycle. The compression of the field can give a train of attosecond pulses with peak intensity much higher than the incident laser intensity.
 
-With 1D particle in cell simulations, we can obtain the factor of the intensity enhancement from temporal enhancement
+With 1D particle in cell simulations, we can obtain the factor of the intensity enhancement from temporal enhancement $G_{1D}^2=\frac{\max{\left|S_r\right|}}{S_i}$
 
-\begin{equation}
-G_{1D}^2=\frac{\frac{1}{2\mu_0}\operatorname{Re}{\left(\max\left|\widetilde{E}\times{\widetilde{B}}^*\right|\right)}}{a_0^2S_c}
-\end{equation}
+Where the reflection intensity \(\left|S_r\right| = \frac{1}{2\mu_0}\operatorname{Re}{\left(\widetilde{E}\times{\widetilde{B}}^*\right)}\), and \(\widetilde{E}\) and \({\widetilde{B}}^*\) are the analytical signals of the reflected electric and magnetic field from the 1D PIC simulation and $S_i=S_c a_0^2$ is the incident intensity, with \(S_c=\frac{1}{2}c\varepsilon_0E_c^2=2.1378\times10^{18}\,\mathrm{W/cm^2}\). \(G_{1D}\) corresponds to the field amplitude enhancement from 1D temporal compression of the laser field.
 
-Where \(\widetilde{E}\) and \({\widetilde{B}}^*\) are the analytical signals of the reflected electric and magnetic field from the 1D PIC simulation and \(S_c=\frac{1}{2}c\varepsilon_0E_c^2=2.1378\times10^{18}\,\mathrm{W/cm^2}\). \(G_{1D}\) corresponds to the field amplitude enhancement from 1D temporal compression of the laser field.
+As shown in \figref{1}, the temporal compression enhancement \(G_{1D}^2\) and the high harmonic generation efficiency \(\eta_{HH}\) (harmonic order from 10-200) follow the similar trend over the similarity parameter \(N/a_0\) for different incident intensity, and we can see there is an optimized region with the highest \(G_{1D}^2\) and \(\eta_{HH}\) at \(N/a_0\) around 2. \cite{ref2}
 
-As shown in \figref{1}, the temporal compression enhancement \(G_{1D}^2\) and the high harmonic generation efficiency \(\eta_{HH}\) (harmonic order from 10-200) follow the similar trend over the similarity parameter \(N/a_0\) for different incident intensity, and we can see there is an optimized region with the highest \(G_{1D}^2\) and \(\eta_{HH}\) at \(N/a_0\) around 2.
+Usually the interaction for intense laser solid-density plasma is at an over-dense region, where the ionized target offers an electron density much higher than the density corresponding to the critical frequency of the incident laser. In this case, the similarity parameter \(N/a_0\) is typically much larger than 1 and resulting in suboptimal temporal compression and HHG efficiency.
 
-Typically the optimized region for HHG is at \(N/a_0\sim2\). \cite{ref2}
-
-Usually the material we use has N much higher than \(a_0\) and it is hard to find materials to satisfy this condition. 2 ways to “lower down” the density
+Since it is hard to find materials with proper density to satisfy this $\frac{N}{a_0}\sim2$ condition, people have developed 2 ways to “lower down” the density
 
 With pre-plasma \cite{ref3}, \cite{ref4}
 
-With ultrathin foil \cite{ref5}. When the thickness of the target goes down to the skin depth of the laser field in this overdense plasma target, the similarity parameters will become \(ND/a_0\) and has optimized value \(ND/a_0\sim0.3\). \cite{ref6}. As shown in \figref{1}, the hhg efficiency is scientive to \(ND/a_0\) at ultra-thin region, and then saturate at \(ND/a_0\sim0.3\).
+With ultrathin foil \cite{ref5}. When the thickness of the target goes down to the skin depth of the laser field in this overdense plasma target, the similarity parameters will become \(ND/a_0\) (\(D=\frac{\text{thickness of the target}}{\lambda_0}\)) and has optimized value \(ND/a_0\sim0.3\). \cite{ref6}. As shown in \figref{1}, the hhg efficiency is sensitive to \(ND/a_0\) at ultra-thin region, and then saturate at \(ND/a_0\sim0.3\).
 
-No matter how we optimize, there is still saturated region \cite{ref2}
-
-The factor of the temporal enhancement peaks at \(\sim20\). Under the optimized condition, the enhancement is almost the same for the laser under a very wide intensity region (\(a_0\) from 50 to 250).
+No matter how we optimize, there is still saturated region \cite{ref2}. The factor of the temporal enhancement peaks at \(\sim20\). Under the optimized condition, the enhancement is almost the same for the laser under a very wide intensity region (\(a_0\) from 50 to 250).
 
 In this work, we will not look at the pre-plasma length L effect as previous coherent harmonic focusing studies. The reason is that,
 
-L itself will become inessential when under optimized N. Although L is important for the case where N is much larger than \(a_0\) (under such case, a pre-plasma with lower density can help the hhg process find its best position with the suitable density at the pre-plasma region), the HHG efficiency will not change significantly with the increase of L under the optimized N. L scan is appended in the supplemental material.
+L itself will become inessential when under optimized N. Although L is important for the case where N is much larger than \(a_0\) (under such case, a pre-plasma with lower density can help the hhg process find its best position with the suitable density in the pre-plasma region), the HHG efficiency will not change significantly with the increase of L under the optimized N. L scan is appended in the supplemental material.
 
 Therefore, instead of using L as the only parameter for optimization, we separate the optimization for HHG efficiency (temporal compression) and the optimization for spatial focusing.
 
@@ -86,6 +78,10 @@ Intense laser press the surface of the plasma and the surface works as a curved 
 
 Higher laser intensity can cause more significant curvature on the surface, leading to tighter focusing.\cite{ref8}
 
+Previous research mainly focuses on the curvature from laser denting and assumes the incident laser is tightly focused on the target (to achieve the highest intensity). They didn’t take the width of the incident beam into consideration (or usually assume it is around \(3\text{--}5\,\mu\mathrm{m}\) \cite{ref7}).
+
+In fact, beam width is a very important parameter when it contributes to the enhancement from focusing.
+
 Let’s consider a Gaussian beam with wave length \(\lambda_0\) (and wave vector \(k_0=\frac{2\pi}{\lambda_0}\))  injected from \(z=0\) plane. On \(z=0\) plane, the beam has a width \(w\left(z=0\right)=w_i\) and a radius of curvature \(R\left(z=0\right)=R_i\). Suppose \(R\left(z=0\right)=R_i<0\), and the beam will focus at a point \(z=z_0>0\).
 
 From the simplest Gaussian beam focusing under paraxial approximation, we can get the focal point
@@ -106,32 +102,19 @@ With the conservation of energy, the field enhancement from focusing will be
 G_{paraxial}=\frac{w_i}{w_0}=\sqrt{1+\left[\frac{k_0{w_i}^2}{2\left|R_i\right|}\right]^2}
 \end{equation}
 
-This indicates that wider beam and bigger curvature can have more potential to boost the field intensity at the focus.
+This indicates that wider beams can offer the potential of higher focusing enhancement and more adjustability in the focal distance.
 
-Previous research mainly focuses on the curvature from laser denting and assumes the incident laser is tightly focused on the target (to achieve the highest intensity). They didn’t take the width of the incident beam into consideration (or usually assume it is around \(3\text{--}5\,\mu\mathrm{m}\) \cite{ref7}).
-
-In fact, beam width is a very important parameter when it contributes to the enhancement from focusing.
-
-From the results of the geometrical optics or the paraxial approximation of the propagation of gaussian beams, we can find that wider beams can offer the potential of higher focusing enhancement and more adjustability in the focal distance.
-
-Such an advantage is usually hidden under a flat target, while it will show its full capabilities under the interaction with a pre-designed curved target, where the target curvature is not dynamically created by the laser radiation pressure.
+Such an advantage is usually hidden under a flat target, where the focusing effect is minimal especially for beams with low intensity. However, it will show its full capabilities under the interaction with a pre-designed curved target, where the target curvature is not dynamically created by the laser radiation pressure.
 
 In this work, we study how the target curvature affects the reflected harmonic focal characteristics. We in the first time demonstrate the phase-locked feature of the reflection focus, separate and analyze the field enhancement factor from temporal enhancement and special focusing, and propose that the curved plasma mirror can be used as the last stage focusing element for the next generation high power laser systems.
 
 \section{2D PIC simulation of the HHG from curved plasma mirrors}
 
-The incident laser wavelength is $\lambda_0=800\,\mathrm{nm}$, with angular frequency $\omega_0=2\pi c/\lambda_0$. We define the laser-frequency normalization fields and energy-flux scale as
-\[
-\begin{aligned}
-B_c &= \frac{m_e\omega_0}{e}
-     = 1.3387\times10^4\,\mathrm{T},\\
-E_c &= cB_c
-     = 4.0134\times10^{12}\,\mathrm{V/m},\\
-S_c &= \frac{\varepsilon_0cE_c^2}{2}
-     = 2.1378\times10^{18}\,\mathrm{W/cm^2}.
-\end{aligned}
-\]
-These parameters are used to normalize the magnetic field, electric field, and energy flux, respectively.
+The incident laser wavelength is $\lambda_0=800\,\mathrm{nm}$, with angular frequency $\omega_0=2\pi c/\lambda_0$. The relativistic normalized vector potential is defined as \(a_0=E_0/E_c\). We will use the following normalization fields and energy-flux scale:
+
+$B_c = \frac{m_e\omega_0}{e}= 1.3387\times10^4\,\mathrm{T}$, $E_c = cB_c = 4.0134\times10^{12}\,\mathrm{V/m}$, $S_c = \frac{\varepsilon_0cE_c^2}{2} = 2.1378\times10^{18}\,\mathrm{W/cm^2}$.
+
+These parameters are used to normalize the magnetic field, electric field, and energy flux in the visualization, respectively.
 
 We first want to show under optimized target configuration, whether curved plasma mirrors can help beams with lower incident intensity (and wider size) compensate for its low incident intensity and get comparable intensity at the reflection focus.
 
@@ -179,7 +162,9 @@ The harmonic with order larger than 20 becomes out of phase. This might be becau
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/a20_focus_envelopes/results_v3/a20_focus_field_envelopes.pdf}
-    \caption{Focal fields and propagation-dependent beam envelopes for the curved-foil case $a_0=20$, $ND/a_0=0.30$, and $|R|/\lambda_0=200$. The focal snapshot is designated $t=0$; the focus is selected by the maximum analytic-signal longitudinal energy flux $S_x$ in the sampled propagation scan. The main panels show $S_x/S_c$ (left) and $B_z/B_c$ (right), where $S_c=\epsilon_0cE_c^2/2$ and $B_c=E_c/c$. The left profile is taken at the focal $x$ position, and the bottom profiles are longitudinal cuts at the grid row nearest $y=0$. Green dashed curves on both images show the transverse width boundaries extracted from $S_x$ during propagation. Blue dashed curves below show the scan peak of $S_x/S_c$ and the positive and negative bounds of the scan peak $|B_z|/B_c$, respectively. These curves combine different propagation times; they are not envelopes extracted from a single snapshot. The colorbar applies only to $B_z/B_c$.}
+    \caption{
+        Focal fields shape and propagation-dependent beam envelopes for the curved-foil case $a_0=20$, $ND/a_0=0.30$, and $|R|/\lambda_0=200$. The focus is selected by the maximum analytic-signal longitudinal energy flux $S_x$ in the propagation scan. The main panels show the energy flux intensity $S_x/S_c$ (left) and field amplitude $B_z/B_c$ (right). The left shows the transversal profile of the energy flux, and the bottom profiles are longitudinal cuts at the propagation axis $y=0$. Green dashed curves on both images show the transverse width boundaries extracted from $S_x$ during propagation. Blue dashed curves below show the scan peak of $S_x/S_c$ and the bounds of the scan peak $|B_z|/B_c$, respectively. 
+        }
     \label{fig:figure3}
 \end{figure}
 
