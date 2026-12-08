@@ -1,0 +1,36 @@
+{
+  "sources": [
+    {
+      "a0": 20,
+      "notebook": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/thick_target_stage2_L_scan_a0_20_N66p6667_v5.ipynb",
+      "notebook_sha256": "78de11549beeecba14fd2698d7e3743a02e1762661a9df506c8debe8f61be74a",
+      "rows": 14
+    },
+    {
+      "a0": 50,
+      "notebook": "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/utility/plot/thick_target_stage2_L_scan_a0_50_N125_v3.ipynb",
+      "notebook_sha256": "d15e3b8bbdd35411807014f9f3525cb63419d28ed474645285ba25e2349d06b4",
+      "rows": 14
+    }
+  ],
+  "style_notebook": "figure/unified_1d_scans/unified_1D_scans_2x2.ipynb",
+  "style_sha256": "1d52ac2e3077c5ad140e4923fb19017903f421b8b6ebecba6f44ec786d46092c",
+  "source_mode": "frozen metrics embedded in the two explicitly requested source notebooks; no primary-field re-extraction",
+  "display_counts": {
+    "20": 11,
+    "50": 11
+  },
+  "definition": {
+    "G1D_squared": "Sx_peak_over_a0sq_ScM",
+    "eta_HH": "HH_9p5_200p5_energy_fraction (not percent)",
+    "band": [
+      9.5,
+      200.5
+    ],
+    "reflection_window": "x <= -2 lambda0, as documented in source notebooks",
+    "theta_degrees": 45,
+    "D_plus_L": 3,
+    "normalization": "native moving-frame a0^2 ScM"
+  },
+  "limitations": "Different densities N=66.6666666667 and 125; not a fixed-density intensity-only comparison. All in-range samples shown, no reflection-efficiency threshold selection, no fitting or peak annotation."
+}

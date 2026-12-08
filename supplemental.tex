@@ -3,6 +3,7 @@
 \usepackage{graphicx}
 \usepackage{amsmath,amssymb}
 \usepackage[hidelinks]{hyperref}
+\renewcommand{\thefigure}{S\arabic{figure}}
 
 \title{Supplemental Material}
 \author{}
@@ -11,6 +12,11 @@
 \begin{document}
 \maketitle
 
-% Add supplemental content here.
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.76\linewidth]{figure/supplemental_L_scan/results/thick_target_L_scan_S1.pdf}
+    \caption{Preplasma scale-length dependence of one-dimensional thick-target reflection for $a_0=20$ ($N=n_e/n_c=66.6667$, blue circles) and $a_0=50$ ($N=125$, orange squares). The upper panel shows $G_{\mathrm{1D}}^2=\max S_x/(a_0^2S_{c,M})$ in the native moving frame. The lower panel shows the high-harmonic energy efficiency $\eta_{\mathrm{HH}}$ as a fraction on a logarithmic scale, using the harmonic band $9.5\leq |k|/k_{0,M}\leq200.5$. The original scans use $\theta=45^\circ$ and $(D+L)/\lambda_0=3$. Symbols show discrete samples in $0\leq L/\lambda_0\leq0.3$; lines are guides to the eye.}
+    \label{fig:S1}
+\end{figure}
 
 \end{document}
