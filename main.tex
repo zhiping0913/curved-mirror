@@ -160,7 +160,7 @@ After obtaining the reflected field from the plasma mirror, we propagate it to f
 
 \section{phased locked focusing of the harmonics}
 
-We study the spectrum, and characterize the property. We study the phase of the harmonics. Results are shown in \figref{3}. A detailed focal profile is shown in \figref{4}. As shown in \figref{4}, the focal spot has a width less than the wavelength of the fundamental, which indicates that with the help of the frequency upshaft from the HHG process, the reflected harmonics can be focused in a much smaller spot.
+We study the spectrum, and characterize the property. We study the phase of the harmonics. Results are shown in \figref{4}. A detailed focal profile is shown in \figref{3}. As shown in \figref{3}, the focal spot has a width less than the wavelength of the fundamental, which indicates that with the help of the frequency upshaft from the HHG process, the reflected harmonics can be focused in a much smaller spot.
 
 After studying the phase of each harmonic, we can find that
 
@@ -176,19 +176,19 @@ Since orders 1-20 are phased locked, we can easily estimate the total field ampl
 
 The harmonic with order larger than 20 becomes out of phase. This might be because we only use the spatial resolution \(\lambda_0/\Delta x=200\) during the analysis of the 2D results.  While in reality they might still be phase locked and share the same phase with these in order 20, we will not consider their contribution in the estimation of 2D focusing enhancement since we cannot ensure the phase (so we cannot directly add them) and actually the harmonic with order below 20 takes most of the energy and the harmonic over 20 can be ignorable.
 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figure/a20_focus_envelopes/results_v3/a20_focus_field_envelopes.pdf}
+    \caption{Focal fields and propagation-dependent beam envelopes for the curved-foil case $a_0=20$, $ND/a_0=0.30$, and $|R|/\lambda_0=200$. The focal snapshot is designated $t=0$; the focus is selected by the maximum analytic-signal longitudinal energy flux $S_x$ in the sampled propagation scan. The main panels show $S_x/S_c$ (left) and $B_z/B_c$ (right), where $S_c=\epsilon_0cE_c^2/2$ and $B_c=E_c/c$. The left profile is taken at the focal $x$ position, and the bottom profiles are longitudinal cuts at the grid row nearest $y=0$. Green dashed curves on both images show the transverse width boundaries extracted from $S_x$ during propagation. Blue dashed curves below show the scan peak of $S_x/S_c$ and the positive and negative bounds of the scan peak $|B_z|/B_c$, respectively. These curves combine different propagation times; they are not envelopes extracted from a single snapshot. The colorbar applies only to $B_z/B_c$.}
+    \label{fig:figure3}
+\end{figure}
+
 \begin{figure}[p]
     \centering
     \includegraphics[width=0.82\linewidth]{figure/a20_reflection_spectrum/results/reflection_spectrum_a20_target_R.pdf}\par
     \nointerlineskip
     \includegraphics[width=0.82\linewidth]{figure/a20_wave_phase_gain/results/a20_waveform_phase_gain.pdf}
     \caption{Curvature dependence of the reflected radiation for $a_0=20$ and $ND/a_0=0.30$, compared with the one-dimensional reference. The two-dimensional cases have $|R|/\lambda_0=\infty$ (flat), $500$, $200$, and $125$; colors are consistent across panels. (a) Reflected spectral intensity, integrated over propagation directions in the simulation plane and normalized to the incident spectral peak, showing the relative harmonic yield. (b) Longitudinal focal-field slices $B_z/B_c$, aligned at the analytic-envelope peak of the harmonics $4.5\leq |k|/k_0\leq15.5$, to compare waveform shape and spatial-focusing enhancement. (c) Harmonic carrier phases evaluated at that common pulse-envelope peak, shown modulo $2\pi$ without removing an affine phase trend. (d) Per-order spatial-focusing amplitude gain $G_{\mathrm{2D}}(n)=A_n^{\mathrm{2D}}/A_n^{\mathrm{1D}}$, using the corresponding normalized harmonic amplitudes at the same envelope reference within each pulse. The one-dimensional reference retains its native moving-frame normalization.}
-    \label{fig:figure3}
-\end{figure}
-
-\begin{figure}[htbp]
-    \centering
-    \includegraphics[width=0.95\linewidth]{figure/a20_focus_envelopes/results_v3/a20_focus_field_envelopes.pdf}
-    \caption{Focal fields and propagation-dependent beam envelopes for the curved-foil case $a_0=20$, $ND/a_0=0.30$, and $|R|/\lambda_0=200$. The focal snapshot is designated $t=0$; the focus is selected by the maximum analytic-signal longitudinal energy flux $S_x$ in the sampled propagation scan. The main panels show $S_x/S_c$ (left) and $B_z/B_c$ (right), where $S_c=\epsilon_0cE_c^2/2$ and $B_c=E_c/c$. The left profile is taken at the focal $x$ position, and the bottom profiles are longitudinal cuts at the grid row nearest $y=0$. Green dashed curves on both images show the transverse width boundaries extracted from $S_x$ during propagation. Blue dashed curves below show the scan peak of $S_x/S_c$ and the positive and negative bounds of the scan peak $|B_z|/B_c$, respectively. These curves combine different propagation times; they are not envelopes extracted from a single snapshot. The colorbar applies only to $B_z/B_c$.}
     \label{fig:figure4}
 \end{figure}
 
@@ -272,7 +272,7 @@ The peak position is not at the exact centerline. Especially for small \(w_0\) c
 
 asymmetry of the intensity profile at the cross of the focus.
 
-The wavefront at the reflection focus is not flat. As shown in the \figref{4}, the reflected attosecond pulse coming from the upper and lower part of the curved plasma mirror might have different equiphase surfaces, resulting in the “X” shape of the intensity distribution.
+The wavefront at the reflection focus is not flat. As shown in the \figref{3}, the reflected attosecond pulse coming from the upper and lower part of the curved plasma mirror might have different equiphase surfaces, resulting in the “X” shape of the intensity distribution.
 
 Real 3D aberration (tangential and sagittal focal difference) is not studied.
 
