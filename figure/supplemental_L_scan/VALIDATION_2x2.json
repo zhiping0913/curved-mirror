@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "thick_rows_unchanged": 28,
+  "thin_rows_exact_original": 23,
+  "D_mapping_verified": true,
+  "visible_points": {
+    "thick20": 11,
+    "thick50": 11,
+    "thin20": 10,
+    "thin100": 7
+  },
+  "shared_y_rows": true,
+  "shared_x_columns": true,
+  "legends_correct": true,
+  "N350_highlights": 4,
+  "legend_overlap": false,
+  "labels_inside_canvas": true
+}

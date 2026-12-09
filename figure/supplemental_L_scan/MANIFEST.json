@@ -1,11 +1,15 @@
 {
-  "PROVENANCE.json": "8d28946a22e7cc53233997c9ec053fb71ab984f62df92c370f7b6f023c273378",
-  "VALIDATION.json": "37e3f3d8131a8f2af94f7f641d76ccf87a58056230e2e90af23bbe2d05b1e85b",
-  "README.md": "df67b6139fba450999c00ddb941223fc46e9829a8466a7c882c701876b9ea9d5",
-  "thick_target_L_scan_S1.ipynb": "01f24d9deb0402a2a291504052d6420d7bd0e66184fdd843c8f49163cfa3c545",
-  "EXECUTION.json": "bfa1e316878663012479bdc674ee819e0d2d00d92bbd00adcddc0c3eccabb337",
-  "results/thick_target_L_scan_S1.png": "2a78458006e869336e47cb4873afc63f7a095b5db2d3f2735fedf4bcf2994a21",
-  "results/displayed_metrics.csv": "61d1957ee9c2a7330a07bfb281092c745dac034ec304c605bd6d11f9ba395864",
-  "results/plot_payload.json": "ada042f6e85672105321b6b84f0e8ab21ccc3fbac55111702c44e7c6688bda9c",
-  "results/thick_target_L_scan_S1.pdf": "09893bb26cb96bcb5d1d08a01dfc84979f6b43fb70b398d3acf6ab2032a8495e"
+  "PROVENANCE.json": "a2256aafad4b45f1318b0831f04f4441fce3935d5ede8e3ce0589c58c6af0897",
+  "VALIDATION.json": "6d4f48313ecd206334a5b47c207a26cf43fa16a90be582ae88310a96f162725c",
+  "PROVENANCE_2x2.json": "a2256aafad4b45f1318b0831f04f4441fce3935d5ede8e3ce0589c58c6af0897",
+  "README.md": "7bd833fbc5f0d68a96eab25f0ad2cb87d99a19bd733a6f9a4ca6acb9bb489a93",
+  "EXECUTION_2x2.json": "e23f46fdb6901b803f7fb185f9a217603ba7e73bf353b74d32c384d02da31a88",
+  "thick_target_L_scan_S1.ipynb": "3935d268a22665c14b2937697a4667db51985d784d9220b0f52cd2e786ac9947",
+  "VALIDATION_2x2.json": "6d4f48313ecd206334a5b47c207a26cf43fa16a90be582ae88310a96f162725c",
+  "EXECUTION.json": "e23f46fdb6901b803f7fb185f9a217603ba7e73bf353b74d32c384d02da31a88",
+  "results/all_metrics_2x2.json": "e786d5a4a6b85aa903f1ea3cb59967aed3342f6a5aea4cc7670194c12c726166",
+  "results/thick_target_L_scan_S1.png": "d12053f1221467d4921108fd81b8418cedec391a06e5b93350c0084f0ba512f3",
+  "results/displayed_metrics.csv": "fe0aeeb1cab93df01e232e641ac5b3048586c8eebb3e0da40ef49a8db51c7e51",
+  "results/plot_payload.json": "643b7ea2f1a8d0b8be260ab7b42bf5116855f14e33653216475f6cb489627777",
+  "results/thick_target_L_scan_S1.pdf": "dba767aa5f724459c4a993e80f0cfa9861e2175ed1c573743a63b0464c96539c"
 }

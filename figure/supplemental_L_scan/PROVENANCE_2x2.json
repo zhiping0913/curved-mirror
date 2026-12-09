@@ -1,0 +1,50 @@
+{
+  "task": "S1 2x2 integration",
+  "input_hashes": {
+    "s1_before.ipynb": "01f24d9deb0402a2a291504052d6420d7bd0e66184fdd843c8f49163cfa3c545",
+    "rectangle.ipynb": "225a1ecdfae08b14734e918a2b38f358b51e5fc7de36f170f7bfdfd6e1c19ab8",
+    "style.ipynb": "1d52ac2e3077c5ad140e4923fb19017903f421b8b6ebecba6f44ec786d46092c",
+    "a0_20_rectangle_scan_metrics.tsv": "3466035730d27eaff773b3811f1f830630f05e72c11d2070cedc6ca754413407",
+    "a0_100_rectangle_scan_metrics.tsv": "9ed7469e0ea2dfd39fa15a737371c5216e7a663f4fbc9bb5fe49864d6826d4a6",
+    "n350_metrics.tsv": "dc3cee51f95918e6d8a7db190932d30f52ba927c6321f1876268fd0522df5dce"
+  },
+  "thin_D_from_N": {
+    "20": "6/N",
+    "100": "30/N"
+  },
+  "source_rows": {
+    "thick20": 14,
+    "thick50": 14,
+    "thin20": 12,
+    "thin100": 11
+  },
+  "display_rows": {
+    "thick20": 11,
+    "thick50": 11,
+    "thin20": 10,
+    "thin100": 7
+  },
+  "thin_N350": {
+    "20": {
+      "a0": 20,
+      "N": 350.0,
+      "D": 0.017142857142857144,
+      "L": 0.0,
+      "G1D_squared": 7.788573956362031,
+      "eta_HH": 0.017365715496926285,
+      "source_kind": "direct_N350"
+    },
+    "100": {
+      "a0": 100,
+      "N": 350.0,
+      "D": 0.08571428571428572,
+      "L": 0.0,
+      "G1D_squared": 13.216085801037364,
+      "eta_HH": 0.03357132033231925,
+      "source_kind": "direct_N350"
+    }
+  },
+  "original_operators_preserved": true,
+  "no_primary_extraction": true,
+  "no_thick100_or_thin50_data_invented": true
+}

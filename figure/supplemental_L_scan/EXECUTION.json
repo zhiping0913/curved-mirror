@@ -1,7 +1,6 @@
 {
   "status": "PASS",
   "code_cells": 3,
-  "seconds": 1.6541906639467925,
-  "environment": "local ordinary Python3 Jupyter kernel",
-  "revision": "wider right margin and markers above boundary spines"
+  "seconds": 5.232504423009232,
+  "environment": "local Python3 ordinary Jupyter kernel"
 }

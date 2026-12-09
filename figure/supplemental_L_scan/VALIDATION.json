@@ -1,30 +1,18 @@
 {
   "status": "PASS",
-  "points_per_curve": 11,
-  "curves_per_panel": 2,
-  "all_plot_values_exact_original": true,
-  "gain_scale": "linear",
-  "efficiency_scale": "log fraction",
-  "xlim": [
-    0,
-    0.3
-  ],
-  "xlabel_lower_only": true,
-  "no_peak_annotations": true,
-  "colors": {
-    "20": "#1f77b4",
-    "50": "#ff7f0e"
+  "thick_rows_unchanged": 28,
+  "thin_rows_exact_original": 23,
+  "D_mapping_verified": true,
+  "visible_points": {
+    "thick20": 11,
+    "thick50": 11,
+    "thin20": 10,
+    "thin100": 7
   },
-  "legend_no_overlap": true,
-  "visible_labels_inside_canvas": true,
-  "ylim": [
-    [
-      0.0,
-      32.45827163338169
-    ],
-    [
-      0.0007582963256034667,
-      0.20019379283919533
-    ]
-  ]
+  "shared_y_rows": true,
+  "shared_x_columns": true,
+  "legends_correct": true,
+  "N350_highlights": 4,
+  "legend_overlap": false,
+  "labels_inside_canvas": true
 }
