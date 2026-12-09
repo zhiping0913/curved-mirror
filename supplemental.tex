@@ -2,7 +2,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{graphicx}
 \usepackage{amsmath,amssymb}
-\usepackage{pdflscape,booktabs,array}
+\usepackage{pdflscape,booktabs,array,longtable}
 \usepackage[hidelinks]{hyperref}
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\thetable}{S\arabic{table}}
@@ -25,92 +25,151 @@
 % Nonuniform L set = {0.03,0.05,0.075,0.10,0.125,0.15,0.18,0.20,0.25,0.30,0.33,0.40,0.50}.
 % Paths and full-precision sequences are recorded below in comments only.
 \clearpage
+\newgeometry{margin=0.65in}
 \begin{landscape}
-\begin{table}[p]
-\centering
-\caption{Parameters and computational costs of the one-dimensional simulations. Parameters are read from the input decks; particle numbers are the mean initially loaded macroparticle counts recorded in the simulation output logs.}
-\label{tab:S1}
 \begingroup
 \fontsize{9}{11}\selectfont
-\setlength{\tabcolsep}{2.5pt}
-\renewcommand{\arraystretch}{1.1}
-\begin{tabular}{@{}lccccccccccccc@{}}
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}l*{14}{c}@{}}
+\caption{Parameters and computational costs of the one- and two-dimensional simulations. Particle numbers are mean initially loaded macroparticle counts from output logs.}\label{tab:S1}\\
 \toprule
-Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & \shortstack{$[x_{\min}/\lambda_0,$\\$x_{\max}/\lambda_0]$} & $\lambda_0/dx$ & Ion & \shortstack{Mean particles\\(electron, ion)} & \shortstack{Results\\shown in} & \shortstack{Mean\\CPU h} \\
+Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_0/\lambda_0$ & \shortstack{$[x_{\min},x_{\max}]$\\$\times[y_{\min},y_{\max}]$\\(in $\lambda_0$)} & \shortstack{$\lambda_0/dx$\\$\times\lambda_0/dy$} & Ion & \shortstack{Mean particles\\(electron, ion)} & \shortstack{Results\\shown in} & \shortstack{Mean\\CPU h} \\
 \midrule
+\endfirsthead
+\caption[]{Parameters and computational costs (continued).}\\
+\toprule
+Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_0/\lambda_0$ & \shortstack{$[x_{\min},x_{\max}]$\\$\times[y_{\min},y_{\max}]$\\(in $\lambda_0$)} & \shortstack{$\lambda_0/dx$\\$\times\lambda_0/dy$} & Ion & \shortstack{Mean particles\\(electron, ion)} & \shortstack{Results\\shown in} & \shortstack{Mean\\CPU h} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{15}{r}{\footnotesize Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{15}{l}{\textbf{One-dimensional simulations}}\\
+\addlinespace[2pt]
 % a0=20, ND/a0 scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45
 % Exact N: [350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350]
 % Exact D+L: [0.002857142857142857, 0.005714285714285714, 0.008571428571428572, 0.011428571428571429, 0.014285714285714285, 0.017142857142857144, 0.02, 0.022857142857142854, 0.025714285714285714, 0.028571428571428567, 0.031428571428571424, 0.03428571428571429, 0.037142857142857144, 0.04, 0.04285714285714286, 0.04571428571428571, 0.04857142857142857, 0.05142857142857143, 0.054285714285714284, 0.05714285714285714, 0.05999999999999999, 0.06285714285714285, 0.06571428571428571, 0.06857142857142857, 0.07142857142857142, 0.07428571428571429, 0.07714285714285714, 0.08, 0.08285714285714285, 0.08571428571428572]
 % Exact L: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-\shortstack{$a_0=20$\\$ND/a_0$ scan} & 30 & 1 & 20 & $350$ & \shortstack{$[2.9\times10^{-3}:$\\$8.6\times10^{-2}]$} & $0$ & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$8.9\times10^{4},$\\$1.5\times10^{4}$} & 1 & 4.1 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=20$\\$ND/a_0$ scan} & 30 & 1 & 20 & $350$ & \shortstack{$[2.9\times10^{-3}:$\\$8.6\times10^{-2}]$} & $0$ & -- & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$8.9\times10^{4},$\\$1.5\times10^{4}$} & 1 & 4.1 \\ \addlinespace[0pt]
 % a0=20, N scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan
 % Exact N: [200.0, 133.333333333, 100.0, 80.0, 66.6666666667, 57.1428571429, 50.0, 44.4444444444, 40.0, 36.3636363636364, 33.3333333333333, 30.7692307692308, 28.5714285714286]
 % Exact D+L: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 % Exact L: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
-\shortstack{$a_0=20$\\N scan} & 13 & 1 & 20 & \shortstack{$1/[0.005:$\\$0.035]$} & $3.0\times10^{0}$ & $0$ & -- & \shortstack{$[-25.0,$\\$+6.0]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & 1, S1 & 35.4 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=20$\\N scan} & 13 & 1 & 20 & \shortstack{$1/[0.005:$\\$0.035]$} & $3.0\times10^{0}$ & $0$ & -- & -- & \shortstack{$[-25.0,$\\$+6.0]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & 1, S1 & 35.4 \\ \addlinespace[0pt]
 % a0=20, L scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/1D/45,thick.scan
 % Exact N: [66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667, 66.6666666667]
 % Exact D+L: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 % Exact L: [0.03, 0.05, 0.075, 0.1, 0.125, 0.15, 0.18, 0.2, 0.25, 0.3, 0.33, 0.4, 0.5]
-\shortstack{$a_0=20$\\L scan} & 13 & 1 & 20 & $66.6667$ & $3.0\times10^{0}$ & various & -- & \shortstack{$[-25.0,$\\$+5.8]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & S1 & 93.2 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=20$\\L scan} & 13 & 1 & 20 & $66.6667$ & $3.0\times10^{0}$ & various & -- & -- & \shortstack{$[-25.0,$\\$+5.8]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & S1 & 93.2 \\ \addlinespace[0pt]
 % a0=50, ND/a0 scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45
 % Exact N: [350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350]
 % Exact D+L: [0.007142857142857143, 0.014285714285714285, 0.02142857142857143, 0.02857142857142857, 0.03571428571428571, 0.04285714285714286, 0.05, 0.05714285714285714, 0.06428571428571428, 0.07142857142857142, 0.07857142857142856, 0.08571428571428572, 0.09285714285714286, 0.1, 0.10714285714285714, 0.11428571428571428, 0.12142857142857143, 0.12857142857142856, 0.1357142857142857, 0.14285714285714285, 0.14999999999999997, 0.1571428571428571, 0.16428571428571426, 0.17142857142857143, 0.17857142857142858, 0.18571428571428572, 0.19285714285714287, 0.2, 0.20714285714285716, 0.21428571428571427]
 % Exact L: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-\shortstack{$a_0=50$\\$ND/a_0$ scan} & 30 & 1 & 50 & $350$ & \shortstack{$[7.1\times10^{-3}:$\\$2.1\times10^{-1}]$} & $0$ & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$8.9\times10^{4},$\\$1.5\times10^{4}$} & 1 & 1.8 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=50$\\$ND/a_0$ scan} & 30 & 1 & 50 & $350$ & \shortstack{$[7.1\times10^{-3}:$\\$2.1\times10^{-1}]$} & $0$ & -- & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$8.9\times10^{4},$\\$1.5\times10^{4}$} & 1 & 1.8 \\ \addlinespace[0pt]
 % a0=50, N scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan
 % Exact N: [500.0, 333.333333333, 250.0, 200.0, 166.666666667, 142.857142857, 125.0, 111.111111111, 100.0, 90.9090909090909, 83.3333333333333, 76.9230769230769, 71.4285714285714]
 % Exact D+L: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 % Exact L: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
-\shortstack{$a_0=50$\\N scan} & 13 & 1 & 50 & \shortstack{$1/[0.002:$\\$0.014]$} & $3.0\times10^{0}$ & $0$ & -- & \shortstack{$[-25.0,$\\$+6.0]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & 1, S1 & 35.9 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=50$\\N scan} & 13 & 1 & 50 & \shortstack{$1/[0.002:$\\$0.014]$} & $3.0\times10^{0}$ & $0$ & -- & -- & \shortstack{$[-25.0,$\\$+6.0]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & 1, S1 & 35.9 \\ \addlinespace[0pt]
 % a0=50, L scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/1D/45,thick.scan
 % Exact N: [125.0, 125.0, 125.0, 125.0, 125.0, 125.0, 125.0, 125.0, 125.0, 125.0, 125.0, 125.0, 125.0]
 % Exact D+L: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 % Exact L: [0.03, 0.05, 0.075, 0.1, 0.125, 0.15, 0.18, 0.2, 0.25, 0.3, 0.33, 0.4, 0.5]
-\shortstack{$a_0=50$\\L scan} & 13 & 1 & 50 & $125$ & $3.0\times10^{0}$ & various & -- & \shortstack{$[-25.0,$\\$+5.8]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & S1 & 88.2 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=50$\\L scan} & 13 & 1 & 50 & $125$ & $3.0\times10^{0}$ & various & -- & -- & \shortstack{$[-25.0,$\\$+5.8]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & S1 & 88.2 \\ \addlinespace[0pt]
 % a0=100, ND/a0 scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45
 % Exact N: [350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350]
 % Exact D+L: [0.014285714285714285, 0.02857142857142857, 0.04285714285714286, 0.05714285714285714, 0.07142857142857142, 0.08571428571428572, 0.1, 0.11428571428571428, 0.12857142857142856, 0.14285714285714285, 0.1571428571428571, 0.17142857142857143, 0.18571428571428572, 0.2, 0.21428571428571427, 0.22857142857142856, 0.24285714285714285, 0.2571428571428571, 0.2714285714285714, 0.2857142857142857, 0.29999999999999993, 0.3142857142857142, 0.3285714285714285, 0.34285714285714286, 0.35714285714285715, 0.37142857142857144, 0.38571428571428573, 0.4, 0.4142857142857143, 0.42857142857142855]
 % Exact L: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-\shortstack{$a_0=100$\\$ND/a_0$ scan} & 30 & 1 & 100 & $350$ & \shortstack{$[1.4\times10^{-2}:$\\$4.3\times10^{-1}]$} & $0$ & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$1.8\times10^{5},$\\$3.0\times10^{4}$} & 1 & 4.1 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=100$\\$ND/a_0$ scan} & 30 & 1 & 100 & $350$ & \shortstack{$[1.4\times10^{-2}:$\\$4.3\times10^{-1}]$} & $0$ & -- & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$1.8\times10^{5},$\\$3.0\times10^{4}$} & 1 & 4.1 \\ \addlinespace[0pt]
 % a0=100, N scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/1D/45,thick.scan
 % Exact N: [1000.0, 666.666666667, 500.0, 400.0, 333.333333333, 285.714285714, 250.0, 222.222222222, 200.0, 181.818181818182, 166.666666666667, 153.846153846154, 142.857142857143]
 % Exact D+L: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 % Exact L: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
-\shortstack{$a_0=100$\\N scan} & 13 & 1 & 100 & \shortstack{$1/[0.001:$\\$0.007]$} & $3.0\times10^{0}$ & $0$ & -- & \shortstack{$[-25.0,$\\$+6.0]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & 1 & 33.9 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=100$\\N scan} & 13 & 1 & 100 & \shortstack{$1/[0.001:$\\$0.007]$} & $3.0\times10^{0}$ & $0$ & -- & -- & \shortstack{$[-25.0,$\\$+6.0]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & 1 & 33.9 \\ \addlinespace[0pt]
 % a0=250, ND/a0 scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45
 % Exact N: [350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350, 350]
 % Exact D+L: [0.03571428571428571, 0.07142857142857142, 0.10714285714285714, 0.14285714285714285, 0.17857142857142858, 0.21428571428571427, 0.25, 0.2857142857142857, 0.3214285714285714, 0.3571428571428571, 0.3928571428571428, 0.42857142857142855, 0.4642857142857143, 0.5, 0.5357142857142857, 0.5714285714285714, 0.6071428571428571, 0.6428571428571429, 0.6785714285714286, 0.7142857142857143, 0.7499999999999999, 0.7857142857142856, 0.8214285714285714, 0.8571428571428571, 0.8928571428571429, 0.9285714285714286, 0.9642857142857141, 1.0, 1.0357142857142858, 1.0714285714285714]
 % Exact L: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-\shortstack{$a_0=250$\\$ND/a_0$ scan} & 30 & 1 & 250 & $350$ & \shortstack{$[3.6\times10^{-2}:$\\$1.1\times10^{0}]$} & $0$ & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$4.4\times10^{5},$\\$7.4\times10^{4}$} & 1 & 12.6 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=250$\\$ND/a_0$ scan} & 30 & 1 & 250 & $350$ & \shortstack{$[3.6\times10^{-2}:$\\$1.1\times10^{0}]$} & $0$ & -- & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$4.4\times10^{5},$\\$7.4\times10^{4}$} & 1 & 12.6 \\ \addlinespace[0pt]
 % a0=250, N scan | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/1D/45,thick.scan
 % Exact N: [2500.0, 1666.66666667, 1250.0, 1000.0, 833.333333333, 714.285714286, 625.0, 555.555555556, 500.0, 454.545454545455, 416.666666666667, 384.615384615385, 357.142857142857]
 % Exact D+L: [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
 % Exact L: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
-\shortstack{$a_0=250$\\N scan} & 13 & 1 & 250 & \shortstack{$1/[0.0004:$\\$0.0028]$} & $3.0\times10^{0}$ & $0$ & -- & \shortstack{$[-25.0,$\\$+6.0]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & 1 & 36.0 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=250$\\N scan} & 13 & 1 & 250 & \shortstack{$1/[0.0004:$\\$0.0028]$} & $3.0\times10^{0}$ & $0$ & -- & -- & \shortstack{$[-25.0,$\\$+6.0]$} & 4000 & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$2.4\times10^{6},$\\$2.4\times10^{6}$} & 1 & 36.0 \\ \addlinespace[0pt]
 % rectangle a0=20 | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/test_diffusion/a0=20,ND_a0=0.30,rectangle
 % Exact N: [1200.0, 757.1488133762319, 477.7286046641967, 301.4263717811496, 190.1871830953336, 120.0, 75.71488133762318, 47.77286046641967, 30.14263717811496, 19.018718309533362, 12.0]
 % Exact D+L: [0.005, 0.007924465962305567, 0.0125594321575479, 0.019905358527674864, 0.031547867224009665, 0.05, 0.07924465962305567, 0.125594321575479, 0.19905358527674863, 0.3154786722400966, 0.5]
 % L=0; N*D/a0=0.30; no added N=350 run (reused original ND/a0 case).
-\shortstack{$a_0=20$\\rectangle\\$D$ scan} & 11 & 1 & 20 & \shortstack{$1.2\times10^3$\\$\times e^{[0:-\ln100]}$} & \shortstack{$5.0\times10^{-3}$\\$\times e^{[0:\ln100]}$} & $0$ & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$9.8\times10^{4},$\\$1.6\times10^{4}$} & S1 & 2.0 \\ \addlinespace[1.5pt]
+\shortstack{$a_0=20$\\rectangle\\$D$ scan} & 11 & 1 & 20 & \shortstack{$1.2\times10^3$\\$\times e^{[0:-\ln100]}$} & \shortstack{$5.0\times10^{-3}$\\$\times e^{[0:\ln100]}$} & $0$ & -- & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$9.8\times10^{4},$\\$1.6\times10^{4}$} & S1 & 2.0 \\ \addlinespace[0pt]
 % rectangle a0=100 | path: /scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/test_diffusion/a0=100,ND_a0=0.30,rectangle
 % Exact N: [600.0, 300.0, 200.0, 150.0, 120.0, 100.0, 85.71428571428571, 75.0, 66.66666666666667, 60.0]
 % Exact D+L: [0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5]
 % L=0; N*D/a0=0.30; no added N=350 run (reused original ND/a0 case).
-\shortstack{$a_0=100$\\rectangle\\$D$ scan} & 10 & 1 & 100 & \shortstack{$1/[1/600:$\\$1/60]$} & \shortstack{$[5.0\times10^{-2}:$\\$5.0\times10^{-1}]$} & $0$ & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$2.2\times10^{5},$\\$3.7\times10^{4}$} & S1 & 6.7 \\ \addlinespace[1.5pt]
-\bottomrule
-\end{tabular}
+\shortstack{$a_0=100$\\rectangle\\$D$ scan} & 10 & 1 & 100 & \shortstack{$1/[1/600:$\\$1/60]$} & \shortstack{$[5.0\times10^{-2}:$\\$5.0\times10^{-1}]$} & $0$ & -- & -- & \shortstack{$[-20.0,$\\$+20.0]$} & 4000 & $\mathrm{C}^{6+}$ & \shortstack{$2.2\times10^{5},$\\$3.7\times10^{4}$} & S1 & 6.7 \\ \addlinespace[0pt]
+\newpage
+\multicolumn{15}{l}{\textbf{Two-dimensional simulations}}\\
+\addlinespace[2pt]
+% 2D group: 20 thin R scan
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=+0.000,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.002,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.005,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.008,ND_a0=0.30,L=0.00"]
+% Job IDs: ["2245398", "2558148", "2495433", "2535487"]
+\shortstack{$a_0=20$\\$ND/a_0=0.3$\\$R$ scan} & 4 & 2 & 20 & $350$ & $1.7\times10^{-2}$ & 0 & \shortstack{$\{-125,-200,$\\$-500,\infty\}$} & 12.5 & \shortstack{$[-50.0,+50.0]$\\$\times[-50.0,+50.0]$} & $1000\times500$ & $\mathrm{C}^{6+}$ & \shortstack{$7.7\times10^{7},$\\$1.3\times10^{7}$} & 2--5 & 15679.0 \\ \addlinespace[0pt]
+% 2D group: 20 thick R=-200
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=20/2D/K=-0.005,N=66.6666666667,D=1.2,L=0"]
+% Job IDs: ["4893758"]
+\shortstack{$a_0=20$\\thick target\\$R=-200$} & 1 & 2 & 20 & $66.6667$ & $1.2\times10^{0}$ & 0 & $-200$ & 12.5 & \shortstack{$[-50.0,+10.0]$\\$\times[-50.0,+50.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$6.7\times10^{8},$\\$6.7\times10^{8}$} & 5 & 6930.0 \\ \addlinespace[0pt]
+% 2D group: 50 thin R scan
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=+0.000,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.002,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.005,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.008,ND_a0=0.30,L=0.00"]
+% Job IDs: ["3511511", "3505378", "3505375", "3505374"]
+\shortstack{$a_0=50$\\$ND/a_0=0.3$\\$R$ scan} & 4 & 2 & 50 & $350$ & $4.3\times10^{-2}$ & 0 & \shortstack{$\{-125,-200,$\\$-500,\infty\}$} & 5 & \shortstack{$[-40.0,+40.0]$\\$\times[-40.0,+40.0]$} & $400\times400$ & $\mathrm{C}^{6+}$ & \shortstack{$9.9\times10^{7},$\\$1.6\times10^{7}$} & 2, 5 & 1719.1 \\ \addlinespace[0pt]
+% 2D group: 50 thick R=-200
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D/K=-0.005,N=125,D=1.6,L=0"]
+% Job IDs: ["4893772"]
+% Waist confirmed by Zhiping on 2026-12-09: actual injected w0/lambda0=5.0.
+% Human corrected the unused deck constant laser_W0 from2.5 to5; external initialization fields/results were not changed by this table task.
+\shortstack{$a_0=50$\\thick target\\$R=-200$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 5.0 & \shortstack{$[-40.0,+10.0]$\\$\times[-40.0,+40.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$6.4\times10^{8},$\\$6.4\times10^{8}$} & 5, 6 & 3917.0 \\ \addlinespace[0pt]
+% 2D group: 100 thin R scan
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=+0.000,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.002,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.005,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.008,ND_a0=0.30,L=0.00"]
+% Job IDs: ["3607732", "3607820", "3607824", "3607825"]
+\shortstack{$a_0=100$\\$ND/a_0=0.3$\\$R$ scan} & 4 & 2 & 100 & $350$ & $8.6\times10^{-2}$ & 0 & \shortstack{$\{-125,-200,$\\$-500,\infty\}$} & 2.5 & \shortstack{$[-35.0,+35.0]$\\$\times[-35.0,+35.0]$} & $400\times400$ & $\mathrm{C}^{6+}$ & \shortstack{$1.7\times10^{8},$\\$2.9\times10^{7}$} & 2, 5 & 1734.8 \\ \addlinespace[0pt]
+% 2D group: 100 thick R=-200
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=100/2D/K=-0.005,N=200,D=2,L=0"]
+% Job IDs: ["4875163"]
+\shortstack{$a_0=100$\\thick target\\$R=-200$} & 1 & 2 & 100 & $200$ & $2.0\times10^{0}$ & 0 & $-200$ & 2.5 & \shortstack{$[-35.0,+5.0]$\\$\times[-35.0,+35.0]$} & $500\times500$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$7.5\times10^{8},$\\$7.5\times10^{8}$} & 5 & 5185.3 \\ \addlinespace[0pt]
+% 2D group: 250 thin R scan
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=+0.000,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.002,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.005,ND_a0=0.30,L=0.00", "/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.008,ND_a0=0.30,L=0.00"]
+% Job IDs: ["3725611", "3725612", "3725613", "3725614"]
+\shortstack{$a_0=250$\\$ND/a_0=0.3$\\$R$ scan} & 4 & 2 & 250 & $350$ & $2.1\times10^{-1}$ & 0 & \shortstack{$\{-125,-200,$\\$-500,\infty\}$} & 1 & \shortstack{$[-35.0,+35.0]$\\$\times[-35.0,+35.0]$} & $400\times400$ & $\mathrm{C}^{6+}$ & \shortstack{$4.3\times10^{8},$\\$7.2\times10^{7}$} & 2, 5 & 3398.9 \\ \addlinespace[0pt]
+% 2D group: 250 thick R=-200
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=250/2D/K=-0.005,N=833.333333333,D=3,L=0"]
+% Job IDs: ["4911898"]
+\shortstack{$a_0=250$\\thick target\\$R=-200$} & 1 & 2 & 250 & $833.333$ & $3.0\times10^{0}$ & 0 & $-200$ & 1 & \shortstack{$[-30.0,+5.0]$\\$\times[-30.0,+30.0]$} & $500\times500$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$7.5\times10^{8},$\\$7.5\times10^{8}$} & 5 & 5072.4 \\ \addlinespace[0pt]
+% 2D group: 50 thick w0=1
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D_scan_w0/W0=1/K=-0.005,N=125,D=1.6,L=0"]
+% Job IDs: ["5148628"]
+\shortstack{$a_0=50$\\thick target\\$w_0=1$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 1 & \shortstack{$[-35.0,+5.0]$\\$\times[-35.0,+35.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$6.4\times10^{8},$\\$6.4\times10^{8}$} & 6 & 3399.8 \\ \addlinespace[0pt]
+% 2D group: 50 thick w0=2.5
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D_scan_w0/W0=2.5/K=-0.005,N=125,D=1.6,L=0"]
+% Job IDs: ["5148627"]
+\shortstack{$a_0=50$\\thick target\\$w_0=2.5$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 2.5 & \shortstack{$[-35.0,+5.0]$\\$\times[-35.0,+35.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$6.4\times10^{8},$\\$6.4\times10^{8}$} & 6 & 3439.7 \\ \addlinespace[0pt]
+% 2D group: 50 thick w0=12.5
+% Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D_scan_w0/W0=12.5/K=-0.005,N=125,D=1.6,L=0"]
+% Job IDs: ["5088668"]
+\shortstack{$a_0=50$\\thick target\\$w_0=12.5$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 12.5 & \shortstack{$[-50.0,+5.0]$\\$\times[-50.0,+50.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$9.0\times10^{8},$\\$9.0\times10^{8}$} & 6 & 8712.2 \\ \addlinespace[0pt]
+\end{longtable}
 \endgroup
-\par\medskip
-\begin{minipage}{\linewidth}
+\noindent\begin{minipage}{\linewidth}
 \footnotesize
 \textit{Notes.}
-$N=n_e/n_c$; $D$ and $L$ are dimensionless lengths normalized to $\lambda_0$.
-$[a:b]$ denotes an inclusive equally spaced sequence with the number of points in the Runs column; $1/[a:b]$ takes the reciprocal of each point. Displayed endpoints are rounded. For the rectangle scans, $ND/a_0=0.30$; $e^{[a:b]}$ exponentiates the equally spaced sequence, with any prefactor multiplying all values. The two $N=350$ points in the right column of Figure~\ref{fig:S1} are reused from the original $ND/a_0$ scans and are not counted again. Only rectangle cases within the displayed $D$ range appear in that figure.
-The $L=0$ cases belong to the $N$ scans and are not counted again in the $L$ scans, giving 219 unique simulations. The $N$-scan baselines for $a_0=20$ and $50$ also appear in Figure~\ref{fig:S1}; only ten of the thirteen nonzero-$L$ cases in each $L$ scan are displayed there.
-Domain bounds, particle counts, and CPU hours are averaged over the simulations in each row. CPU hours equal allocated CPU cores times elapsed hours, not CPU-utilization time. Heavy $\mathrm{H}^{+}$ has mass $1836\times10^4m_e$.
+$N=n_e/n_c$; $D,L$ are normalized to $\lambda_0$.
+$[a:b]$ is an inclusive equally spaced sequence with the listed number of runs; $1/[a:b]$ and $e^{[a:b]}$ apply the reciprocal and exponential elementwise. Endpoints are rounded. Rectangle scans keep $ND/a_0=0.30$.
+Counts are deduplicated (219 one-dimensional plus 23 two-dimensional simulations); $L=0$ and $N=350$ baselines are counted only in their original scans. Figure ranges may show subsets of each group; Figure~2 is a schematic.
+Domains and loaded macroparticle counts are row means. Mean CPU hours are allocated cores times elapsed hours. Heavy $\mathrm{H}^{+}$ has mass $1836\times10^4m_e$. Waist is not applicable to 1D.
 \end{minipage}
-\end{table}
 \end{landscape}
+\restoregeometry
+
 
 \end{document}
