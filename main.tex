@@ -87,7 +87,7 @@ w_0=\frac{w_i}{\sqrt{1+\left(\frac{k_0w_i^2}{2R_i}\right)^2}}.
 \end{equation}
 Here $w_i$ is the beam radius at the reference plane $z=0$, whereas $w_0$ denotes the minimum radius of the beam under consideration at $z=z_0$. For a circular Gaussian beam, conservation of power gives the field-amplitude enhancement
 \begin{equation}
-G_{\mathrm{paraxial}}=\frac{w_i}{w_0}=\sqrt{1+\left(\frac{k_0w_i^2}{2|R_i|}\right)^2}.
+G_{\mathrm{parax}}=\frac{w_i}{w_0}=\sqrt{1+\left(\frac{k_0w_i^2}{2|R_i|}\right)^2}.
 \label{eq:paraxial-gain}
 \end{equation}
 
@@ -115,9 +115,9 @@ In order to save the computation load for the scan of \(a_0\) and curvature, we 
 
 target is chosen with \(N=350\) and the optimized D for relevant \(a_0\) (\(ND/a_0=0.3\)). We scan the target curvature.
 
-We perform 16 2D simulations (thin-foil target) for different \(a_0\) (with corresponding beam width \(w_0\) and target thickness D) and target curvature.
+We perform 16 2D simulations (thin-foil target) for different \(a_0\) (with corresponding beam width \(w_i\) and target thickness D) and target curvature.
 
-After finding the optimized curvature, we perform 4 2D simulations (thick target) for different \(a_0\) (with corresponding beam width \(w_0\) and target density N).
+After finding the optimized curvature, we perform 4 2D simulations (thick target) for different \(a_0\) (with corresponding beam width \(w_i\) and target density N).
 
 \figref{2}. shows the Schematic diagrams of the 2D PIC simulations.
 
@@ -126,7 +126,7 @@ After obtaining the reflected field from the plasma mirror, we propagate it to f
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/figure2/results/ultrathin_plasma_mirror_schematic_four_a0_contact_sheet.pdf}
-    \caption{Schematic views of the two-dimensional particle-in-cell (PIC) simulations of a thin curved foil. The incident laser is focused at the foil apex at an incidence angle $\theta=45^\circ$. The target electron density is $N=n_e/n_c=350$, and the target radius is $|R|/\lambda_0=200$. The foil thickness is exaggerated to make its position and curvature visible. The four panels show $a_0=20$, $50$, $100$, and $250$, with corresponding beam waists $w_0/\lambda_0=12.5$, $5$, $2.5$, and $1$. Thus $a_0w_0$ is constant, corresponding to the same nominal incident power for a circular Gaussian beam, $P_0\propto a_0^2w_0^2$. Colors show $B_z/B_c$. Dashed curves show the paraxial fundamental-frequency beam envelopes from Eq.~\eqref{eq:gaussian-radius}. The incident envelope uses the specified incident waist $w_0$ and $z_0=0$ at the foil apex. For the reflected envelope, $R_i=R_{\mathrm{eff}}$ and $w_i$ equal to that incident waist are substituted into Eqs.~\eqref{eq:paraxial-focus} and \eqref{eq:paraxial-waist}; the resulting $z_0$, minimum radius, and Rayleigh range determine $w(z)$ in Eq.~\eqref{eq:gaussian-radius}.}
+    \caption{Schematic views of the two-dimensional particle-in-cell (PIC) simulations of a thin curved foil. The incident laser is focused at the foil apex at an incidence angle $\theta=45^\circ$. The target electron density is $N=n_e/n_c=350$, and the target radius is $|R|/\lambda_0=200$. The foil thickness is exaggerated to make its position and curvature visible. The four panels show $a_0=20$, $50$, $100$, and $250$, with corresponding beam waists $w_i/\lambda_0=12.5$, $5$, $2.5$, and $1$. Thus $a_0w_i$ is constant, corresponding to the same nominal incident power for a circular Gaussian beam, $P_0\propto a_0^2w_i^2$. Colors show $B_z/B_c$. Dashed curves show the paraxial fundamental-frequency beam envelopes from Eq.~\eqref{eq:gaussian-radius}. For the incident envelope, Eq.~\eqref{eq:gaussian-radius} is evaluated with $z_0=0$ at the foil apex and its minimum radius set to the incident width $w_i$. For the reflected envelope, $R_i=R_{\mathrm{eff}}$ and the incident width $w_i$ are substituted into Eqs.~\eqref{eq:paraxial-focus} and \eqref{eq:paraxial-waist}; the resulting $z_0$, minimum radius, and Rayleigh range determine $w(z)$ in Eq.~\eqref{eq:gaussian-radius}.}
     \label{fig:figure2}
 \end{figure}
 
@@ -174,19 +174,19 @@ The harmonic with order larger than 20 becomes out of phase. This might be becau
 
 2D focusing enhancement (obtained from 2D PIC simulation and the comparison with 1D temporal enhancement) indicates that
 
-For small \(w_0\) (e.g. \(1\lambda_0\)), there is little enhancement from focusing (both paraxial approximation result and 2D PIC simulation result show this). The \(w_0\) is so small that the incident beam cannot feel the curvature of the target and the target can be regarded as flat in the small region of interaction.
+For small \(w_i\) (e.g. \(1\lambda_0\)), there is little enhancement from focusing (both paraxial approximation result and 2D PIC simulation result show this). The \(w_i\) is so small that the incident beam cannot feel the curvature of the target and the target can be regarded as flat in the small region of interaction.
 
-For large \(w_0\), there is significant enhancement from focusing. The larger the target curvature (smaller target radius of curvature), the larger the enhancement. The enhancement from PIC simulation with HHG is also much larger than the result from paraxial approximation where only the reflection and propagation of a gaussian beam is considered.
+For large \(w_i\), there is significant enhancement from focusing. The larger the target curvature (smaller target radius of curvature), the larger the enhancement. The enhancement from PIC simulation with HHG is also much larger than the result from paraxial approximation where only the reflection and propagation of a gaussian beam is considered.
 
-The cases with small \(a_0\) and large \(w_0\) win from the enhancement from focusing, at the same time they also have further focal distance and lower divergent angle.
+The cases with small \(a_0\) and large \(w_i\) win from the enhancement from focusing, at the same time they also have further focal distance and lower divergent angle.
 
 With the enhancement from 2D focusing, we can estimate the 3D focus intensity.
 
 The focal intensity significantly increases with incident strength under flat targets without focusing (blue). Under such cases the 1D temporal enhancement dominates and high \(a_0\) wins.
 
-Curved targets can focus the reflected harmonics and make the focus intensity from medium \(a_0\) (20-50) comparable with that from high \(a_0\) since lasers with small \(a_0\) and wide \(w_0\) can benefit more from the focusing of a curved mirror.
+Curved targets can focus the reflected harmonics and make the focus intensity from medium \(a_0\) (20-50) comparable with that from high \(a_0\) since lasers with small \(a_0\) and wide \(w_i\) can benefit more from the focusing of a curved mirror.
 
-We can also find that larger curvature can focus the reflected HHG more tightly,giving higher focal intensity,  especially for beams with large incident width. For beams with smaller incident width, the effect of target curvature will be not significant. The effect of target curvature also has saturation. As we can see, \(|R|/\lambda_0=200\) is enough to help the \(w_0=12.5\lambda_0\) beam to get the similar focal intensity. That is why we choose this curvature to study the cases for curved thick plasma mirrors.
+We can also find that larger curvature can focus the reflected HHG more tightly,giving higher focal intensity,  especially for beams with large incident width. For beams with smaller incident width, the effect of target curvature will be not significant. The effect of target curvature also has saturation. As we can see, \(|R|/\lambda_0=200\) is enough to help the \(w_i=12.5\lambda_0\) beam to get the similar focal intensity. That is why we choose this curvature to study the cases for curved thick plasma mirrors.
 
 The position of the reflection intensity peak (focal distance) obtained from 2D PIC simulations.
 
@@ -199,15 +199,15 @@ Although the absolute intensity at the focus still increases with the incident l
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/thick_ultrathin_comparison/results/thick_ultrathin_six_panel.pdf}
-    \caption{Reflection and focusing enhancement for thick targets (left column) and ultrathin foils (right column) as the incident amplitude $a_0$ and beam waist $w_0$ are varied. Top row: amplitude-gain decomposition at $|R|/\lambda_0=200$, showing the one-dimensional reflection gain $G_{\mathrm{1D}}$, the harmonic-amplitude-weighted two-dimensional focusing gain $G_{\mathrm{2D,foc}}$ (orders $1$--$20$), its squared estimate for focusing in two transverse dimensions, and the combined estimate $G_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$. The purple dashed curve is the fundamental-frequency paraxial reference obtained from Eq.~\eqref{eq:paraxial-gain} with $R_i=R_{\mathrm{eff}}$ and $w_i$ set to the incident beam waist $w_0$. Middle row: estimated three-dimensional focal field amplitude, using $E_{\mathrm{2D,peak}}G_{\mathrm{2D,foc}}$ and $a_0E_cG_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$; the shaded region spans these two estimates, and the black dashed line is the one-dimensional peak reference. The right axis gives the corresponding plane-wave-equivalent intensity, $I_{\mathrm{eq}}=S_c(E/E_c)^2$, not a directly simulated three-dimensional intensity. Bottom row: peak position $x_{\mathrm{peak}}$ along the reflected propagation axis, with dashed paraxial focal-position references obtained by substituting the same $R_i=R_{\mathrm{eff}}$ and incident waist $w_i=w_0$ into Eq.~\eqref{eq:paraxial-focus}. The middle and bottom right panels compare a flat foil and $|R|/\lambda_0=500$, $200$, and $125$. Peak positions retain the respective full-field and centerline extraction conventions for thick and ultrathin targets. The shaded range is a model bracket, not a statistical confidence interval.}
+    \caption{Reflection and focusing enhancement for thick targets (left column) and ultrathin foils (right column) as the incident amplitude $a_0$ and beam waist $w_i$ are varied. Top row: amplitude-gain decomposition at $|R|/\lambda_0=200$, showing the one-dimensional reflection gain $G_{\mathrm{1D}}$, the harmonic-amplitude-weighted two-dimensional focusing gain $G_{\mathrm{2D,foc}}$ (orders $1$--$20$), its squared estimate for focusing in two transverse dimensions, and the combined estimate $G_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$. The purple dashed curve is the fundamental-frequency paraxial reference obtained from Eq.~\eqref{eq:paraxial-gain} with $R_i=R_{\mathrm{eff}}$ and the incident beam width $w_i$. Middle row: estimated three-dimensional focal field amplitude, using $E_{\mathrm{2D,peak}}G_{\mathrm{2D,foc}}$ and $a_0E_cG_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$; the shaded region spans these two estimates, and the black dashed line is the one-dimensional peak reference. The right axis gives the corresponding plane-wave-equivalent intensity, $I_{\mathrm{eq}}=S_c(E/E_c)^2$, not a directly simulated three-dimensional intensity. Bottom row: peak position $x_{\mathrm{peak}}$ along the reflected propagation axis, with dashed paraxial focal-position references obtained by substituting the same $R_i=R_{\mathrm{eff}}$ and incident width $w_i$ into Eq.~\eqref{eq:paraxial-focus}. The middle and bottom right panels compare a flat foil and $|R|/\lambda_0=500$, $200$, and $125$. Peak positions retain the respective full-field and centerline extraction conventions for thick and ultrathin targets. The shaded range is a model bracket, not a statistical confidence interval.}
     \label{fig:figure5}
 \end{figure}
 
 \section{outlook for the potential of curved plasma mirror as the last focusing element for the future high power laser}
 
-We can also find on \figref{1} that the max temporal compression enhancement for \(a_0=20\) is still quite below the enhancement for higher \(a_0\), while the enhancement for \(a_0=50\) is almost no different with that of even higher \(a_0\) like 250. Therefore, we propose, instead of directly focusing high power laser on target, we should use a curved plasma mirror as the last focusing element. keep the intensity on the curved plasma mirror at \(a_0=50\) and then make the beam as wide as possible to make best use of the enhancement from focusing. Then we perform a series of 2D simulations with fixed \(a_0=50\) and various \(w_0\) (various peak incident power) to see the potential of the field intensity at the reflection focus. All these targets are curved  with \(|R|/\lambda_0=200\). These simulations cover the peak incident power from J-KAREN-P class (1PW) to SULF class (10PW). The results are shown in \figref{6}.
+We can also find on \figref{1} that the max temporal compression enhancement for \(a_0=20\) is still quite below the enhancement for higher \(a_0\), while the enhancement for \(a_0=50\) is almost no different with that of even higher \(a_0\) like 250. Therefore, we propose, instead of directly focusing high power laser on target, we should use a curved plasma mirror as the last focusing element. keep the intensity on the curved plasma mirror at \(a_0=50\) and then make the beam as wide as possible to make best use of the enhancement from focusing. Then we perform a series of 2D simulations with fixed \(a_0=50\) and various \(w_i\) (various peak incident power) to see the potential of the field intensity at the reflection focus. All these targets are curved  with \(|R|/\lambda_0=200\). These simulations cover the peak incident power from J-KAREN-P class (1PW) to SULF class (10PW). The results are shown in \figref{6}.
 
-We can find that with the increase of \(w_0\) (and the increase of the incident peak power), we can have significant increase at the focused intensity from the reflection of a curved plasma mirror.
+We can find that with the increase of \(w_i\) (and the increase of the incident peak power), we can have significant increase at the focused intensity from the reflection of a curved plasma mirror.
 
 \begin{figure}[htbp]
     \centering
@@ -215,9 +215,9 @@ We can find that with the increase of \(w_0\) (and the increase of the incident 
     \caption{%
         % ===== FIGURE 6 CAPTION =====
         Estimated peak reflected focal field at fixed incident normalized
-        peak amplitude $a_0=50$, for different beam waists $w_0$ at the
+        peak amplitude $a_0=50$, for different beam waists $w_i$ at the
         target (bottom axis) and the corresponding incident peak powers
-        $P_0$ (top axis). Here $w_0$ is the $1/e$ field radius, and $P_0$
+        $P_0$ (top axis). Here $w_i$ is the $1/e$ field radius, and $P_0$
         assumes a circular Gaussian beam. The left axis gives the estimated
         peak field amplitude normalized to $E_c$; the right axis gives the
         corresponding plane-wave-equivalent peak intensity. The two green

@@ -1,0 +1,11 @@
+{
+  "notation": "incident width wi; focused minimum waist w0 retained; Figure5Gparax",
+  "rendering": {
+    "mode": "complete source code cell, original8 compact NC inputs",
+    "geometry_and_sources_exact": true,
+    "seconds": 24.38172460000351
+  },
+  "primary_compute_cells_unchanged": true,
+  "source_notebook": "ultrathin_plasma_mirror_schematic_four_a0.ipynb",
+  "legacy_data_fields_and_paths_unchanged": true
+}

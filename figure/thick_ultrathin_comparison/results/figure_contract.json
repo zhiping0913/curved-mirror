@@ -112,7 +112,7 @@
       "$G_{\\mathrm{2D,foc}}$",
       "$G_{\\mathrm{2D,foc}}^2$",
       "$G_{\\mathrm{1D}}G_{\\mathrm{2D,foc}}^2$",
-      "$G_{\\mathrm{3D,parax}}$"
+      "$G_{\\mathrm{parax}}$"
     ],
     "method": [
       "$E_{\\mathrm{2D,peak}}G_{\\mathrm{2D,foc}}$",

@@ -44,12 +44,12 @@
 \begin{longtable}{@{}l*{14}{c}@{}}
 \caption{Parameters and computational costs of the one- and two-dimensional simulations. Particle numbers are mean initially loaded macroparticle counts from output logs.}\label{tab:S1}\\
 \toprule
-Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_0/\lambda_0$ & \shortstack{$[x_{\min},x_{\max}]$\\$\times[y_{\min},y_{\max}]$\\(in $\lambda_0$)} & \shortstack{$\lambda_0/dx$\\$\times\lambda_0/dy$} & Ion & \shortstack{Mean particles\\(electron, ion)} & \shortstack{Results\\shown in} & \shortstack{Mean\\CPU h} \\
+Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_i/\lambda_0$ & \shortstack{$[x_{\min},x_{\max}]$\\$\times[y_{\min},y_{\max}]$\\(in $\lambda_0$)} & \shortstack{$\lambda_0/dx$\\$\times\lambda_0/dy$} & Ion & \shortstack{Mean particles\\(electron, ion)} & \shortstack{Results\\shown in} & \shortstack{Mean\\CPU h} \\
 \midrule
 \endfirsthead
 \caption[]{Parameters and computational costs (continued).}\\
 \toprule
-Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_0/\lambda_0$ & \shortstack{$[x_{\min},x_{\max}]$\\$\times[y_{\min},y_{\max}]$\\(in $\lambda_0$)} & \shortstack{$\lambda_0/dx$\\$\times\lambda_0/dy$} & Ion & \shortstack{Mean particles\\(electron, ion)} & \shortstack{Results\\shown in} & \shortstack{Mean\\CPU h} \\
+Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_i/\lambda_0$ & \shortstack{$[x_{\min},x_{\max}]$\\$\times[y_{\min},y_{\max}]$\\(in $\lambda_0$)} & \shortstack{$\lambda_0/dx$\\$\times\lambda_0/dy$} & Ion & \shortstack{Mean particles\\(electron, ion)} & \shortstack{Results\\shown in} & \shortstack{Mean\\CPU h} \\
 \midrule
 \endhead
 \midrule
@@ -159,15 +159,15 @@ Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_0/\lambda_0$
 % 2D group: 50 thick w0=1
 % Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D_scan_w0/W0=1/K=-0.005,N=125,D=1.6,L=0"]
 % Job IDs: ["5148628"]
-\shortstack{$a_0=50$\\thick target\\$w_0=1$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 1 & \shortstack{$[-35.0,+5.0]$\\$\times[-35.0,+35.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$6.4\times10^{8},$\\$6.4\times10^{8}$} & 6 & 3399.8 \\ \addlinespace[0pt]
+\shortstack{$a_0=50$\\thick target\\$w_i=1$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 1 & \shortstack{$[-35.0,+5.0]$\\$\times[-35.0,+35.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$6.4\times10^{8},$\\$6.4\times10^{8}$} & 6 & 3399.8 \\ \addlinespace[0pt]
 % 2D group: 50 thick w0=2.5
 % Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D_scan_w0/W0=2.5/K=-0.005,N=125,D=1.6,L=0"]
 % Job IDs: ["5148627"]
-\shortstack{$a_0=50$\\thick target\\$w_0=2.5$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 2.5 & \shortstack{$[-35.0,+5.0]$\\$\times[-35.0,+35.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$6.4\times10^{8},$\\$6.4\times10^{8}$} & 6 & 3439.7 \\ \addlinespace[0pt]
+\shortstack{$a_0=50$\\thick target\\$w_i=2.5$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 2.5 & \shortstack{$[-35.0,+5.0]$\\$\times[-35.0,+35.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$6.4\times10^{8},$\\$6.4\times10^{8}$} & 6 & 3439.7 \\ \addlinespace[0pt]
 % 2D group: 50 thick w0=12.5
 % Source cases: ["/scratch/gpfs/MIKHAILOVA/zl8336/Curved_surface/a0=50/2D_scan_w0/W0=12.5/K=-0.005,N=125,D=1.6,L=0"]
 % Job IDs: ["5088668"]
-\shortstack{$a_0=50$\\thick target\\$w_0=12.5$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 12.5 & \shortstack{$[-50.0,+5.0]$\\$\times[-50.0,+50.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$9.0\times10^{8},$\\$9.0\times10^{8}$} & 6 & 8712.2 \\ \addlinespace[0pt]
+\shortstack{$a_0=50$\\thick target\\$w_i=12.5$} & 1 & 2 & 50 & $125$ & $1.6\times10^{0}$ & 0 & $-200$ & 12.5 & \shortstack{$[-50.0,+5.0]$\\$\times[-50.0,+50.0]$} & $400\times400$ & \shortstack{Heavy\\$\mathrm{H}^{+}$} & \shortstack{$9.0\times10^{8},$\\$9.0\times10^{8}$} & 6 & 8712.2 \\ \addlinespace[0pt]
 \end{longtable}
 \endgroup
 \noindent\begin{minipage}{\linewidth}

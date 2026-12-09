@@ -1,0 +1,12 @@
+{
+  "notation": "incident width wi; focused minimum waist w0 retained; Figure5Gparax",
+  "rendering": {
+    "mode": "config,reference/frame and plot cells; original metric CSV, no primary extraction",
+    "max_relative_array_error": 1.0830911759240369e-14,
+    "beta": 0.6329438966046409,
+    "seconds": 14.837277897000604
+  },
+  "primary_compute_cells_unchanged": true,
+  "source_notebook": "a50_w0_intensity_power_slope.ipynb",
+  "legacy_data_fields_and_paths_unchanged": true
+}
