@@ -65,22 +65,30 @@ In fact, beam width is a very important parameter when it contributes to the enh
 
 Let’s consider a Gaussian beam with wave length \(\lambda_0\) (and wave vector \(k_0=\frac{2\pi}{\lambda_0}\))  injected from \(z=0\) plane. On \(z=0\) plane, the beam has a width \(w\left(z=0\right)=w_i\) and a radius of curvature \(R\left(z=0\right)=R_i\). Suppose \(R\left(z=0\right)=R_i<0\), and the beam will focus at a point \(z=z_0>0\).
 
-From the simplest Gaussian beam focusing under paraxial approximation, we can get the focal point
-
+Under the paraxial approximation, the Gaussian beam radius during propagation is
 \begin{equation}
-z_0=\frac{|R_i|}{1+\left(\frac{2R_i}{{k_0}{w_i}^2}\right)^2}
+w(z)=w_0\sqrt{1+\left(\frac{z-z_0}{z_R}\right)^2},
+\label{eq:gaussian-radius}
 \end{equation}
-
-With focal spot size
-
+where the Rayleigh range is
 \begin{equation}
-w_0=\frac{w_i}{\sqrt{1+\left(\frac{{k_0}{w_i}^2}{2R_i}\right)^2}}
+z_R=\frac{k_0w_0^2}{2}=\frac{\pi w_0^2}{\lambda_0}.
+\label{eq:rayleigh-range}
 \end{equation}
-
-With the conservation of energy, the field enhancement from focusing will be
-
+The beam focuses at
 \begin{equation}
-G_{paraxial}=\frac{w_i}{w_0}=\sqrt{1+\left[\frac{k_0{w_i}^2}{2\left|R_i\right|}\right]^2}
+z_0=\frac{|R_i|}{1+\left(\frac{2R_i}{k_0w_i^2}\right)^2},
+\label{eq:paraxial-focus}
+\end{equation}
+with a minimum beam radius
+\begin{equation}
+w_0=\frac{w_i}{\sqrt{1+\left(\frac{k_0w_i^2}{2R_i}\right)^2}}.
+\label{eq:paraxial-waist}
+\end{equation}
+Here $w_i$ is the beam radius at the reference plane $z=0$, whereas $w_0$ denotes the minimum radius of the beam under consideration at $z=z_0$. For a circular Gaussian beam, conservation of power gives the field-amplitude enhancement
+\begin{equation}
+G_{\mathrm{paraxial}}=\frac{w_i}{w_0}=\sqrt{1+\left(\frac{k_0w_i^2}{2|R_i|}\right)^2}.
+\label{eq:paraxial-gain}
 \end{equation}
 
 This indicates that wider beams can offer the potential of higher focusing enhancement and more adjustability in the focal distance.
@@ -118,7 +126,7 @@ After obtaining the reflected field from the plasma mirror, we propagate it to f
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/figure2/results/ultrathin_plasma_mirror_schematic_four_a0_contact_sheet.pdf}
-    \caption{Schematic views of the two-dimensional particle-in-cell (PIC) simulations of a thin curved foil. The incident laser is focused at the foil apex at an incidence angle $\theta=45^\circ$. The target electron density is $N=n_e/n_c=350$, and the target radius is $|R|/\lambda_0=200$. The foil thickness is exaggerated to make its position and curvature visible. The four panels show $a_0=20$, $50$, $100$, and $250$, with corresponding beam waists $w_0/\lambda_0=12.5$, $5$, $2.5$, and $1$. Thus $a_0w_0$ is constant, corresponding to the same nominal incident power for a circular Gaussian beam, $P_0\propto a_0^2w_0^2$. Colors show $B_z/B_c$. Dashed curves indicate the paraxial fundamental-frequency beam envelopes before and after reflection from the curved foil.}
+    \caption{Schematic views of the two-dimensional particle-in-cell (PIC) simulations of a thin curved foil. The incident laser is focused at the foil apex at an incidence angle $\theta=45^\circ$. The target electron density is $N=n_e/n_c=350$, and the target radius is $|R|/\lambda_0=200$. The foil thickness is exaggerated to make its position and curvature visible. The four panels show $a_0=20$, $50$, $100$, and $250$, with corresponding beam waists $w_0/\lambda_0=12.5$, $5$, $2.5$, and $1$. Thus $a_0w_0$ is constant, corresponding to the same nominal incident power for a circular Gaussian beam, $P_0\propto a_0^2w_0^2$. Colors show $B_z/B_c$. Dashed curves show the paraxial fundamental-frequency beam envelopes from Eq.~\eqref{eq:gaussian-radius}. The incident envelope uses the specified incident waist $w_0$ and $z_0=0$ at the foil apex. For the reflected envelope, $R_i=R_{\mathrm{eff}}$ and $w_i$ equal to that incident waist are substituted into Eqs.~\eqref{eq:paraxial-focus} and \eqref{eq:paraxial-waist}; the resulting $z_0$, minimum radius, and Rayleigh range determine $w(z)$ in Eq.~\eqref{eq:gaussian-radius}.}
     \label{fig:figure2}
 \end{figure}
 
@@ -191,7 +199,7 @@ Although the absolute intensity at the focus still increases with the incident l
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/thick_ultrathin_comparison/results/thick_ultrathin_six_panel.pdf}
-    \caption{Reflection and focusing enhancement for thick targets (left column) and ultrathin foils (right column) as the incident amplitude $a_0$ and beam waist $w_0$ are varied. Top row: amplitude-gain decomposition at $|R|/\lambda_0=200$, showing the one-dimensional reflection gain $G_{\mathrm{1D}}$, the harmonic-amplitude-weighted two-dimensional focusing gain $G_{\mathrm{2D,foc}}$ (orders $1$--$20$), its squared estimate for focusing in two transverse dimensions, and the combined estimate $G_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$. The purple dashed curve is the fundamental-frequency paraxial reference. Middle row: estimated three-dimensional focal field amplitude, using $E_{\mathrm{2D,peak}}G_{\mathrm{2D,foc}}$ and $a_0E_cG_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$; the shaded region spans these two estimates, and the black dashed line is the one-dimensional peak reference. The right axis gives the corresponding plane-wave-equivalent intensity, $I_{\mathrm{eq}}=S_c(E/E_c)^2$, not a directly simulated three-dimensional intensity. Bottom row: peak position $x_{\mathrm{peak}}$ along the reflected propagation axis, with dashed paraxial focal-position references. The middle and bottom right panels compare a flat foil and $|R|/\lambda_0=500$, $200$, and $125$. Peak positions retain the respective full-field and centerline extraction conventions for thick and ultrathin targets. The shaded range is a model bracket, not a statistical confidence interval.}
+    \caption{Reflection and focusing enhancement for thick targets (left column) and ultrathin foils (right column) as the incident amplitude $a_0$ and beam waist $w_0$ are varied. Top row: amplitude-gain decomposition at $|R|/\lambda_0=200$, showing the one-dimensional reflection gain $G_{\mathrm{1D}}$, the harmonic-amplitude-weighted two-dimensional focusing gain $G_{\mathrm{2D,foc}}$ (orders $1$--$20$), its squared estimate for focusing in two transverse dimensions, and the combined estimate $G_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$. The purple dashed curve is the fundamental-frequency paraxial reference obtained from Eq.~\eqref{eq:paraxial-gain} with $R_i=R_{\mathrm{eff}}$ and $w_i$ set to the incident beam waist $w_0$. Middle row: estimated three-dimensional focal field amplitude, using $E_{\mathrm{2D,peak}}G_{\mathrm{2D,foc}}$ and $a_0E_cG_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$; the shaded region spans these two estimates, and the black dashed line is the one-dimensional peak reference. The right axis gives the corresponding plane-wave-equivalent intensity, $I_{\mathrm{eq}}=S_c(E/E_c)^2$, not a directly simulated three-dimensional intensity. Bottom row: peak position $x_{\mathrm{peak}}$ along the reflected propagation axis, with dashed paraxial focal-position references obtained by substituting the same $R_i=R_{\mathrm{eff}}$ and incident waist $w_i=w_0$ into Eq.~\eqref{eq:paraxial-focus}. The middle and bottom right panels compare a flat foil and $|R|/\lambda_0=500$, $200$, and $125$. Peak positions retain the respective full-field and centerline extraction conventions for thick and ultrathin targets. The shaded range is a model bracket, not a statistical confidence interval.}
     \label{fig:figure5}
 \end{figure}
 
