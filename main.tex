@@ -20,51 +20,34 @@
 
 The interaction could be regarded as the electrons undergoing forced oscillation under the driven from laser field. Such forced oscillation has similarity parameter \(N/a_0\), which indicates the balance between the laser driven force and electro static restoring force. The similarity parameter means the laser-plasma dynamics remains similar under the same similarity parameter no matter what N or \(a_0\) is. \cite{doi:10.1103/PhysRevE.74.046404}.
 
-Such oscillation of the electron can compress the laser field in the reflection direction in each driving laser cycle. The compression of the field can give a train of attosecond pulses with peak intensity much higher than the incident laser intensity.
+Such oscillation of the electron can compress the laser field in the reflection direction in each driving laser cycle. The compression of the field can give a train of attosecond pulses with peak intensity \(\left|S_r\right| = \frac{1}{2\mu_0}\operatorname{Re}{\left(\widetilde{E}\times{\widetilde{B}}^*\right)}\) much higher than the incident laser intensity $S_i=S_c a_0^2$. Here $S_c=\frac{1}{2}c\varepsilon_0E_c^2$ is the characteristic intensity of the laser field, and \(\widetilde{E}\) and \({\widetilde{B}}^*\) are the analytical signals of the reflected electric and magnetic field.
 
-With 1D particle in cell simulations, we can obtain the factor of the intensity enhancement from temporal enhancement $G_{1D}^2=\frac{\max{\left|S_r\right|}}{S_i}$
-
-Where the reflection intensity \(\left|S_r\right| = \frac{1}{2\mu_0}\operatorname{Re}{\left(\widetilde{E}\times{\widetilde{B}}^*\right)}\), and \(\widetilde{E}\) and \({\widetilde{B}}^*\) are the analytical signals of the reflected electric and magnetic field from the 1D PIC simulation and $S_i=S_c a_0^2$ is the incident intensity, with \(S_c=\frac{1}{2}c\varepsilon_0E_c^2=2.1378\times10^{18}\,\mathrm{W/cm^2}\). \(G_{1D}\) corresponds to the field amplitude enhancement from 1D temporal compression of the laser field.
+With 1D particle in cell simulations, we can obtain the factor of the intensity enhancement from temporal enhancement $G_{1D}^2=\frac{\max{\left|S_r\right|}}{S_i}$. \(G_{1D}\) corresponds to the field amplitude enhancement from 1D temporal compression of the laser field.
 
 As shown in \figref{1}, the temporal compression enhancement \(G_{1D}^2\) and the high harmonic generation efficiency \(\eta_{HH}\) (harmonic order from 10-200) follow the similar trend over the similarity parameter \(N/a_0\) for different incident intensity, and we can see there is an optimized region with the highest \(G_{1D}^2\) and \(\eta_{HH}\) at \(N/a_0\) around 2. \cite{doi:10.1038/s41598-020-61255-0}
 
 Usually the interaction for intense laser solid-density plasma is at an over-dense region, where the ionized target offers an electron density much higher than the density corresponding to the critical frequency of the incident laser. In this case, the similarity parameter \(N/a_0\) is typically much larger than 1 and resulting in suboptimal temporal compression and HHG efficiency.
 
-Since it is hard to find materials with proper density to satisfy this $\frac{N}{a_0}\sim2$ condition, people have developed 2 ways to “lower down” the density
+Since it is hard to find materials with proper density to satisfy this $\frac{N}{a_0}\sim2$ condition, people have developed 2 ways to “lower down” the density: 
 
-With pre-plasma \cite{doi:10.1063/1.3353050}, \cite{doi:10.1103/PhysRevLett.110.175002}
+With pre-plasma \cite{doi:10.1063/1.3353050}, \cite{doi:10.1103/PhysRevLett.110.175002}, \cite{doi:10.1103/PhysRevLett.110.175002}. A low density pre-plasma with length \(L=scale length/\lambda_0\) can significantly boost the hhg efficiency for the case where N is much larger than \(a_0\) .Under such case, a pre-plasma with lower density can help the hhg process find its best position with the suitable density in the pre-plasma region.
 
-With ultrathin foil \cite{doi:10.1063/1.872961}. When the thickness of the target goes down to the skin depth of the laser field in this overdense plasma target, the similarity parameters will become \(ND/a_0\) (\(D=\frac{\text{thickness of the target}}{\lambda_0}\)) and has optimized value \(ND/a_0\sim0.3\). \cite{doi:10.1103/PhysRevLett.124.185004}. As shown in \figref{1}, the hhg efficiency is sensitive to \(ND/a_0\) at ultra-thin region, and then saturate at \(ND/a_0\sim0.3\).
+With ultrathin foil \cite{doi:10.1063/1.872961}. When the thickness of the target goes down to the skin depth of the laser field in this overdense plasma target, the similarity parameters will become \(ND/a_0\) (\(D=\frac{\text{thickness of the target}}{\lambda_0}\)), which corresponds to the total number of electrons in the target. As shown in \figref{1}, the hhg efficiency is sensitive to \(ND/a_0\) at ultra-thin region, and then saturate at \(ND/a_0\sim0.3\). \cite{doi:10.1103/PhysRevLett.124.185004}
 
 No matter how we optimize, there is still saturated region \cite{doi:10.1038/s41598-020-61255-0}. The factor of the temporal enhancement peaks at \(G_{1D}^2\sim20\). Under the optimized condition, the enhancement is almost the same for the laser under a very wide intensity region (\(a_0\) from 50 to 250).
 
-In this work, we will not look at the pre-plasma length L effect as previous coherent harmonic focusing studies. The reason is that,
-
-L itself will become inessential when under optimized N. Although L is important for the case where N is much larger than \(a_0\) (under such case, a pre-plasma with lower density can help the hhg process find its best position with the suitable density in the pre-plasma region), the HHG efficiency will not change significantly with the increase of L under the optimized N. L scan is appended in the supplemental material.
+In this work, we will not look at the pre-plasma length L effect as previous coherent harmonic focusing studies. The reason is that, L itself will become inessential under optimized N (or ND for ultrathin targets). That is, the HHG efficiency will not change significantly with the increase of L under the optimized N. L scan is appended in the supplemental material figure S1.
 
 Therefore, instead of using L as the only parameter for optimization, we separate the optimization for HHG efficiency (temporal compression) and the optimization for spatial focusing.
 
-For the incident light under different intensity, we first find the optimized material for HHG efficiency. material with optimized density N (for thick target) or D (for ultra-thin target) can be easily obtained from 1D PIC parameter scan.
+For the incident light under different intensity, we first find the optimized material for HHG efficiency. Material with optimized density N (for thick target) or D (for ultra-thin target) can be easily obtained from 1D PIC parameter scan.
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/unified_1d_scans/results/unified_Sx_efficiency_2x2.pdf}
     \caption{%
         % ===== FIGURE 1 CAPTION =====
-        One-dimensional parameter scans of the reflected peak intensity
-        enhancement factor (top row) and reflected harmonic efficiency
-        (bottom row) versus the similarity parameters $N/a_0$ for thick
-        targets (left column) and $ND/a_0$ for ultrathin targets (right
-        column). Four incident intensities, corresponding to normalized
-        field amplitudes $a_0=20$, $50$, $100$, and $250$, are compared.
-        The peak intensity enhancement is given by
-        $G_{\mathrm{1D}}^2=S_{x,\mathrm{peak}}/(a_0^2 S_{c,M})$ in the native moving frame.
-        The harmonic efficiency $\eta_{\mathrm{HH}}$ is the reflected energy
-        in the harmonic band $9.5\leq |k|/k_{0,M}\leq200.5$, normalized to
-        the incident Gaussian-pulse energy reference used in the scans,
-        and is shown as a fraction.
-        Markers denote simulated cases; connecting lines are guides to
-        the eye.%
+        One-dimensional parameter scans of the reflected peak intensity enhancement factor \(G_{1D}^2\) (top row) and reflected 10th to 200th harmonic efficiency \(\eta_{HH}\) (bottom row) versus the similarity parameters $N/a_0$ for thick targets (left column) and $ND/a_0$ for ultrathin targets (right column) under different incident  normalized field amplitudes $a_0=20$, $50$, $100$, and $250$.
         % ===== END FIGURE 1 CAPTION =====
     }
     \label{fig:figure1}
@@ -72,13 +55,9 @@ For the incident light under different intensity, we first find the optimized ma
 
 \section{Potential enhancement from spatial focusing}
 
-Besides the intensity enhancement from temporal compression, spatial focusing from the curved plasma mirror also contributes to the overall field enhancement.
+Besides the intensity enhancement from temporal compression, spatial focusing from the curved plasma mirror also contributes to the overall field enhancement. Unlike temporal compression, which has a saturation point, spatial focusing from the curved plasma mirror can support much more intensity boost without the same limitation.
 
-Unlike temporal compression, which has a saturation point, spatial focusing from the curved plasma mirror can support much more intensity boost without the same limitation.
-
-Intense laser press the surface of the plasma and the surface works as a curved mirror, which can focus the reflected compressed fields.\cite{doi:10.1038/ncomms4403}
-
-Higher laser intensity can cause more significant curvature on the surface, leading to tighter focusing.\cite{doi:10.1103/PhysRevLett.123.105001}
+Previous theoretical and experimental studies have shown that intense laser presses the surface of the plasma and the surface works as a curved mirror, which can focus the reflected compressed fields \cite{doi:10.1038/ncomms4403} \cite{doi:10.1038/s41586-026-10400-2}, and higher laser intensity can cause more significant curvature on the surface, leading to tighter focusing.\cite{doi:10.1103/PhysRevLett.123.105001}.
 
 Previous research mainly focuses on the curvature from laser denting and assumes the incident laser is tightly focused on the target (to achieve the highest intensity). They didn’t take the width of the incident beam into consideration (or usually assume it is around \(3\text{--}5\,\mu\mathrm{m}\) \cite{doi:10.1038/ncomms4403}).
 
@@ -276,6 +255,7 @@ Under such configuration, we can generate intensity larger than \(10^{25}\,\math
 \clearpage
 \begin{thebibliography}{99}
 \bibitem{doi:10.1103/PhysRevE.74.046404}\href{https://doi.org/10.1103/PhysRevE.74.046404}{\nolinkurl{10.1103/PhysRevE.74.046404}}
+\bibitem{doi:10.1103/PhysRevLett.110.175002}\href{https://doi.org/10.1103/PhysRevLett.110.175002}{\nolinkurl{10.1103/PhysRevLett.110.175002}}
 \bibitem{doi:10.1038/s41598-020-61255-0}\href{https://doi.org/10.1038/s41598-020-61255-0}{\nolinkurl{10.1038/s41598-020-61255-0}}
 \bibitem{doi:10.1063/1.3353050}\href{https://doi.org/10.1063/1.3353050}{\nolinkurl{10.1063/1.3353050}}
 \bibitem{doi:10.1103/PhysRevLett.110.175002}\href{https://doi.org/10.1103/PhysRevLett.110.175002}{\nolinkurl{10.1103/PhysRevLett.110.175002}}
@@ -284,5 +264,6 @@ Under such configuration, we can generate intensity larger than \(10^{25}\,\math
 \bibitem{doi:10.1038/ncomms4403}\href{https://doi.org/10.1038/ncomms4403}{\nolinkurl{10.1038/ncomms4403}}
 \bibitem{doi:10.1103/PhysRevLett.123.105001}\href{https://doi.org/10.1103/PhysRevLett.123.105001}{\nolinkurl{10.1103/PhysRevLett.123.105001}}
 \bibitem{doi:10.1017/hpl.2019.36}\href{https://doi.org/10.1017/hpl.2019.36}{\nolinkurl{10.1017/hpl.2019.36}}
+\bibitem{doi:10.1038/s41586-026-10400-2}\href{https://doi.org/10.1038/s41586-026-10400-2}{\nolinkurl{10.1038/s41586-026-10400-2}}
 \end{thebibliography}
 \end{document}
