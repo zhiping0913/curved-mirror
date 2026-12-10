@@ -126,7 +126,7 @@ After obtaining the reflected field from the plasma mirror, we propagate it to f
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/figure2/results/ultrathin_plasma_mirror_schematic_four_a0_contact_sheet.pdf}
-    \caption{Schematic views of the two-dimensional particle-in-cell (PIC) simulations of a thin curved foil. The incident laser is focused at the foil apex at an incidence angle $\theta=45^\circ$. The target electron density is $N=n_e/n_c=350$, and the target radius is $|R|/\lambda_0=200$. The foil thickness is exaggerated to make its position and curvature visible. The four panels show $a_0=20$, $50$, $100$, and $250$, with corresponding beam waists $w_i/\lambda_0=12.5$, $5$, $2.5$, and $1$. Thus $a_0w_i$ is constant, corresponding to the same nominal incident power for a circular Gaussian beam, $P_0\propto a_0^2w_i^2$. Colors show $B_z/B_c$. Dashed curves show the paraxial fundamental-frequency beam envelopes from Eq.~\eqref{eq:gaussian-radius}. For the incident envelope, Eq.~\eqref{eq:gaussian-radius} is evaluated with $z_0=0$ at the foil apex and its minimum radius set to the incident width $w_i$. For the reflected envelope, $R_i=R_{\mathrm{eff}}$ and the incident width $w_i$ are substituted into Eqs.~\eqref{eq:paraxial-focus} and \eqref{eq:paraxial-waist}; the resulting $z_0$, minimum radius, and Rayleigh range determine $w(z)$ in Eq.~\eqref{eq:gaussian-radius}.}
+    \caption{Schematic views of the two-dimensional particle-in-cell (PIC) simulations of a thin curved foil. The incident laser is focused at the foil apex at an incidence angle $\theta=45^\circ$. The target electron density is $N=n_e/n_c=350$, and the target radius is $|R|/\lambda_0=200$. The foil thickness is exaggerated to make its position and curvature visible. The four panels show $a_0=20$, $50$, $100$, and $250$, with corresponding beam waists $w_i/\lambda_0=12.5$, $5$, $2.5$, and $1$. Thus $a_0w_i$ is constant, corresponding to the same nominal incident power for a circular Gaussian beam, $P_i\propto a_0^2w_i^2$. Colors show $B_z/B_c$. Dashed curves show the paraxial fundamental-frequency beam envelopes from Eq.~\eqref{eq:gaussian-radius}. For the incident envelope, Eq.~\eqref{eq:gaussian-radius} is evaluated with $z_0=0$ at the foil apex and its minimum radius set to the incident width $w_i$. For the reflected envelope, $R_i=R_{\mathrm{eff}}$ and the incident width $w_i$ are substituted into Eqs.~\eqref{eq:paraxial-focus} and \eqref{eq:paraxial-waist}; the resulting $z_0$, minimum radius, and Rayleigh range determine $w(z)$ in Eq.~\eqref{eq:gaussian-radius}.}
     \label{fig:figure2}
 \end{figure}
 
@@ -205,34 +205,42 @@ Although the absolute intensity at the focus still increases with the incident l
 
 \section{outlook for the potential of curved plasma mirror as the last focusing element for the future high power laser}
 
-We can also find on \figref{1} that the max temporal compression enhancement for \(a_0=20\) is still quite below the enhancement for higher \(a_0\), while the enhancement for \(a_0=50\) is almost no different with that of even higher \(a_0\) like 250. Therefore, we propose, instead of directly focusing high power laser on target, we should use a curved plasma mirror as the last focusing element. keep the intensity on the curved plasma mirror at \(a_0=50\) and then make the beam as wide as possible to make best use of the enhancement from focusing. Then we perform a series of 2D simulations with fixed \(a_0=50\) and various \(w_i\) (various peak incident power) to see the potential of the field intensity at the reflection focus. All these targets are curved  with \(|R|/\lambda_0=200\). These simulations cover the peak incident power from J-KAREN-P class (1PW) to SULF class (10PW). The results are shown in \figref{6}.
+We can also find on \figref{1} that the max temporal compression enhancement for \(a_0=20\) is still quite below the enhancement for higher \(a_0\), while the enhancement for \(a_0=50\) is almost no different with that of even higher \(a_0\) like 250. Therefore, we propose, instead of directly focusing high power laser on target, we should use a curved plasma mirror as the last focusing element. keep the intensity on the curved plasma mirror at \(a_0=50\) and then make the beam as wide as possible to make best use of the enhancement from focusing. Then we perform a series of 2D simulations with fixed \(a_0=50\) and various \(w_i\) (various peak incident power \(P_i=\frac{\pi}{2}a_0^2w_i^2S_c\)) to see the potential of the field intensity at the reflection focus. All these targets are curved  with \(|R|/\lambda_0=200\). These simulations cover the peak incident power from J-KAREN-P class (1PW) to SULF class (10PW). The results are shown in \figref{6}.
 
 We can find that with the increase of \(w_i\) (and the increase of the incident peak power), we can have significant increase at the focused intensity from the reflection of a curved plasma mirror.
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.95\linewidth]{figure/a50_w0_scan/results/estimated_focus_amplitude.pdf}
+    \includegraphics[width=0.95\linewidth]{figure/a50_w0_scan/intensity_focus_width_20261210/a50_intensity_focus_width.pdf}
     \caption{%
         % ===== FIGURE 6 CAPTION =====
-        Estimated peak reflected focal field at fixed incident normalized
-        peak amplitude $a_0=50$, for different beam waists $w_i$ at the
-        target (bottom axis) and the corresponding incident peak powers
-        $P_0$ (top axis). Here $w_i$ is the $1/e$ field radius, and $P_0$
-        assumes a circular Gaussian beam. The left axis gives the estimated
-        peak field amplitude normalized to $E_c$; the right axis gives the
-        corresponding plane-wave-equivalent peak intensity. The two green
-        curves represent the two estimation methods, with their shaded
-        model bracket; the black dashed curve is the one-dimensional peak
-        reference. The orange solid curve shows the fitted mean intensity,
-        expressed in the corresponding field-amplitude units. The exponent
-        $\beta=0.633$ is obtained from an
-        equal-weight log--log fit of the arithmetic mean of the two
-        estimated peak intensities, $\overline{I}_{\mathrm{eq}}=(I_A+I_B)/2$,
-        against the incident peak power,
-        $\overline{I}_{\mathrm{eq}}\propto P_0^{\beta}$, using the four
-        waist cases shown ($P_0\simeq0.054$--$8.395\,\mathrm{PW}$).
-        The shaded range is not a statistical confidence interval, and the
-        focal-field estimates are not direct three-dimensional PIC results.%
+        Focal-field estimates and focal geometry at $a_0=50$ and
+        $|R|/\lambda_0=200$, versus incident radius $w_i$ (bottom axis)
+        and circular-Gaussian peak power $P_i$ (top axis).
+        Top: the two green curves give the two focal-field estimates,
+        with a shaded model bracket; the black dashed curve is the
+        one-dimensional reference. The left axis gives the field amplitude
+        in units of $E_c$, and the right axis its plane-wave-equivalent
+        intensity $I$. The orange curve is the equal-weight log--log fit
+        $\overline I=(I_A+I_B)/2\propto P_i^{\beta}$, with $\beta=0.881$,
+        using only $w_i/\lambda_0=2.5$, $5$, and $12.5$; the $w_i/\lambda_0=1$
+        point remains displayed but is excluded from the fit.
+        The purple dash-dotted curve is an ideal lossless off-axis parabolic
+        mirror reference at the same $P_i$, with prescribed Gaussian
+        $1/e^2$-intensity full width $\lambda_0$ and radius
+        $w_{\mathrm{OAP}}=\lambda_0/2$, so that
+        $a_{\mathrm{OAP}}w_{\mathrm{OAP}}=a_0w_i$.
+        Bottom: solid curves show the $S_x$ peak position $x_{\mathrm{peak}}$
+        (blue, left axis) and transverse full width (orange, right axis)
+        in the saved focal snapshots. The width is measured between the
+        nearest crossings of $S_{x,\mathrm{peak}}/e^2$ on either side of
+        the transverse peak at $x=x_{\mathrm{peak}}$.
+        Dashed curves show the fundamental-frequency paraxial references
+        $z_0$ from Eq.~\eqref{eq:paraxial-focus} and $2w_0$ from
+        Eq.~\eqref{eq:paraxial-waist}, using $R_i=R_{\mathrm{eff}}=R\cos45^\circ/2$
+        and the same $w_i$.
+        The green bracket is not a statistical confidence interval,
+        and the focal-field estimates are not direct three-dimensional PIC results.%
         % ===== END FIGURE 6 CAPTION =====
     }
     \label{fig:figure6}

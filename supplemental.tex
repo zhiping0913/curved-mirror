@@ -17,17 +17,24 @@
 \section{Effect of plasma expansion}
 \label{sec:plasma-expansion}
 Here, we explore the effect of plasma expansion on the reflected field intensity and high-harmonic generation (HHG) efficiency.
-For the thick targets, we vary the preplasma scale length L.
-For the ultrathin foils, we vary the distribution thickness D while keeping the product N×D constant corresponding to (ND/a0=0.3) for each a0. We assume the profile is rectangle. 
+
+For the thick targets, we vary the preplasma scale length L. We assume the profile is exponential. The peak density of the plasma slab is choosen with the optimized density for each a0: N=125 for a0=50 and N=66.6667 for a0=20. 
+
+We can find that under optimized N, the existence of preplasma will not be beneficial for the reflected high harmonic generation. The reflected peak enhancement and HHG efficiency do not improve with L. When L increase beyond a certain point (0.05$\lambda_0$), the reflected intensity and HHG efficiency may even decrease. 
+
+For the ultrathin foils, we vary the distribution thickness D and peak electron density N while keeping the product N×D constant corresponding to (ND/a0=0.3) for each a0. We assume the profile is rectangle. 
+
 We can find that reflected field intensity and HHG efficiency are not sensitive to the size of the target over a very large range of D smaller than 0.2 (160nm). The efficiency and intensity enhancement factor begin to drop then with the increasing of D (or, when N is small). We think this might be the result of relativistic transparency. When D goes larger, the peak electron density N goes smaller and cannot hold such an intense laser and the light begins to pass through the ultrathin target instead of being reflected. Therefore there will be less HHG in the reflection side.
+
 In the main text, we conduct all the ultrathin foil simulation with N=350, which is at the left side of these 2 figures. We can find that N=350 is at the insensitivity region. In reality we have pre-pulse and can make the target expand (D increases and N decreases). The insensitivity over D can make high-harmonic generation a robust process.
 
+The efficiency and intensity enhancement will drop with the expanding of the target after it expands beyond a certain length. Such behavior occurs both in thick plasma slabs and in ultrathin foils. This means that in real experiments, an intense laser with high contract and less pre pulse is required to maintain optimal high-harmonic generation.
 
 
 \begin{figure}[!htbp]
     \centering
     \includegraphics[width=0.98\linewidth]{figure/supplemental_L_scan/results/thick_target_L_scan_S1.pdf}
-    \caption{One-dimensional reflection from thick targets (left column) and ultrathin foils (right column). The upper row shows the peak-flux gain $G_{\mathrm{1D}}^2$ and the lower row the high-harmonic energy efficiency $\eta_{\mathrm{HH}}$ in the harmonic band $9.5\leq |k|/k_{0,M}\leq200.5$, displayed as a fraction on a logarithmic scale. The thick-target curves vary $L$ at $a_0=20$, $N=66.6667$ and at $a_0=50$, $N=125$, with $(D+L)/\lambda_0=3$. The ultrathin-foil curves vary $D$ at fixed $ND/a_0=0.30$ and $L=0$: $D=6/N$ for $a_0=20$ and $D=30/N$ for $a_0=100$, with $D$ normalized to $\lambda_0$. Colors identify $a_0$ across all panels; no $a_0=100$ thick-target or $a_0=50$ ultrathin-foil curve is included. Enlarged black-edged markers in the right column denote direct $N=350$ samples, at $D/\lambda_0=6/350$ and $30/350$. The original peak selectors, $\max S_x$ for thick targets and $\max|S_x|$ for ultrathin foils, are retained with normalization $a_0^2 S_{c,M}$. Symbols mark discrete samples; connecting lines are guides to the eye.}
+    \caption{One-dimensional reflection from thick targets (left column) and ultrathin foils (right column). The upper row shows the peak-flux gain $G_{\mathrm{1D}}^2$ and the lower row the high-harmonic energy efficiency $\eta_{\mathrm{HH}}$ in the harmonic band $9.5\leq |k|/k_{0,M}\leq200.5$. The thick-target curves vary $L$ at $a_0=20$, $N=66.6667$ and at $a_0=50$, $N=125$. The ultrathin-foil curves vary $D$ at fixed $ND/a_0=0.30$ and $L=0$. Enlarged black-edged markers in the right column denote direct $N=350$ samples.}
     \label{fig:S1}
 \end{figure}
 
@@ -40,14 +47,14 @@ In the main text, we conduct all the ultrathin foil simulation with N=350, which
 \section{Detailed simulation parameters}
 \label{sec:simulation-parameters}
 % Replace the following placeholder with your paragraphs.
-\textit{[Text to be added.]}
+In this section, we provide detailed simulation parameters for both the one-dimensional and two-dimensional simulations discussed in the main text and supplemental figures. The parameters include laser configuration (normalized vector potential $a_0=E/E_c$, radius of waist $w_i$), target configuration (normalized electron density $N=N_e/N_c$, normalized thickness $D=\text{thickness}/\lambda_0$, preplasma scale length $L=\text{1/e density length}/\lambda_0$, radius of curvature $R/\lambda_0$, and ion type), and computational domain specifications (spatial extent [ $x_{\min},x_{\max}$ ] $\times$ [ $y_{\min},y_{\max}$ ], resolution $\lambda_0/dx$\\$\times\lambda_0/dy$, and the number of micro-particles). Additionally, we report the averged computational cost in terms of CPU hours for each simulation run.
 
 \begingroup
 \fontsize{9}{11}\selectfont
 \setlength{\tabcolsep}{1.5pt}
 \renewcommand{\arraystretch}{1.08}
 \begin{longtable}{@{}l*{14}{c}@{}}
-\caption{Parameters and computational costs of the one- and two-dimensional simulations. Particle numbers are mean initially loaded macroparticle counts from output logs.}\label{tab:S1}\\
+\caption{Parameters and computational costs of the one- and two-dimensional simulations. }\label{tab:S1}\\
 \toprule
 Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_i/\lambda_0$ & \shortstack{$[x_{\min},x_{\max}]$\\$\times[y_{\min},y_{\max}]$\\(in $\lambda_0$)} & \shortstack{$\lambda_0/dx$\\$\times\lambda_0/dy$} & Ion & \shortstack{Mean particles\\(electron, ion)} & \shortstack{Results\\shown in} & \shortstack{Mean\\CPU h} \\
 \midrule
@@ -178,10 +185,13 @@ Name & Runs & Dim. & $a_0$ & $N$ & $D+L$ & $L$ & $R/\lambda_0$ & $w_i/\lambda_0$
 \noindent\begin{minipage}{\linewidth}
 \footnotesize
 \textit{Notes.}
-$N=n_e/n_c$; $D,L$ are normalized to $\lambda_0$.
-$[a:b]$ is an inclusive equally spaced sequence with the listed number of runs; $1/[a:b]$ and $e^{[a:b]}$ apply the reciprocal and exponential elementwise. Endpoints are rounded. Rectangle scans keep $ND/a_0=0.30$.
-Counts are deduplicated (219 one-dimensional plus 23 two-dimensional simulations); $L=0$ and $N=350$ baselines are counted only in their original scans. Figure ranges may show subsets of each group; Figure~2 is a schematic.
-Domains and loaded macroparticle counts are row means. Mean CPU hours are allocated cores times elapsed hours. Heavy $\mathrm{H}^{+}$ has mass $1836\times10^4m_e$. Waist is not applicable to 1D.
+$[a:b]$ is an inclusive equally spaced sequence (from $a$ to $b$, inclusive) with the listed number of runs; 
+
+Counts are deduplicated (219 one-dimensional plus 23 two-dimensional simulations); 
+
+Mean CPU hours are allocated cores times elapsed hours; 
+
+Heavy $\mathrm{H}^{+}$ has mass $m_i=1836\times10^4m_e$. 
 \end{minipage}
 \end{landscape}
 \restoregeometry
