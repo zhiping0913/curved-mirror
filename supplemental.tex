@@ -199,4 +199,217 @@ The efficiency and intensity enhancement will drop with the expanding of the tar
     \label{fig:S1}
 \end{figure}
 
+% ===== BEGIN CANDIDATE MATERIALS SECTION 2026-12-10 =====
+\clearpage
+\section{Candidate experimental target materials}
+\label{sec:candidate-target-materials}
+The thick-target calculations use the representative electron densities
+$N=n_e/n_c=66.67$, $125$, $200$, and $833.33$ for
+$a_0=20$, $50$, $100$, and $250$, respectively.
+We estimate which material compositions can provide comparable electron densities
+and separately consider their preparation as homogeneous, optically smooth curved targets.
+Here $\lambda_0=800\,\mathrm{nm}$ and
+$n_c=\varepsilon_0m_e\omega_0^2/e^2=1.742\times10^{21}\,\mathrm{cm^{-3}}$.
+The incident field and intensity are $E_{\mathrm{las}}=a_0E_c$ and
+$I=a_0^2S_c$, where $E_c=m_e\omega_0c/e$ and
+$S_c=c\varepsilon_0E_c^2/2=2.138\times10^{18}\,\mathrm{W/cm^2}$.
+
+\subsection{BSI estimate and material electron density}
+We use barrier-suppression ionization (BSI) to estimate the charge states under
+these intense few-cycle pulses. The threshold for the transition from charge
+$q-1$ to charge $q$ is
+\renewcommand{\theequation}{S\arabic{equation}}
+\begin{equation}
+ I=\frac{c\varepsilon_0}{2}E_{\mathrm{las}}^2
+ \geq I_{\mathrm{BSI},q}
+ =\frac{c\varepsilon_0^3\pi^2}{2e^6}\frac{W_{\mathrm{ion},q}^4}{q^2},
+ \qquad
+ E_{\mathrm{BSI},q}=\frac{\pi\varepsilon_0W_{\mathrm{ion},q}^2}{qe^3}.
+ \label{eq:supp-bsi}
+\end{equation}
+Here $q$ is the ionic charge after removal of the electron, rather than a fixed
+nuclear charge for every stage, and $W_{\mathrm{ion},q}$ is expressed in joules.
+The stage-resolved energies are taken from the EPOCH table
+\cite{epoch:ionisation-table}, with the tabulated electronvolts converted to joules.
+Starting from the neutral atom, the stages are evaluated successively using
+the incident peak field. For a compound with $\nu_s$ atoms of species $s$ per
+formula unit, the electron count and density are
+\begin{equation}
+ Q(a_0)=\sum_s\nu_s q_s(a_0),\qquad
+ n_e(a_0)=N_A\frac{\rho}{M}Q(a_0),\qquad
+ N(a_0)=\frac{N_A\rho Q(a_0)}{Mn_c}.
+ \label{eq:supp-material-density}
+\end{equation}
+With $\rho$ in $\mathrm{g/cm^3}$ and molar mass $M$ in $\mathrm{g/mol}$,
+$n_e$ is obtained in $\mathrm{cm^{-3}}$.
+For a polymer, $M$ and $Q$ refer to the formula unit specified in the table,
+not the whole chain. The count includes all electrons removed in the BSI estimate,
+not just the chemical valence electrons.
+
+Table~\ref{tab:material-candidates} lists alternative approximate density matches.
+For dense materials, the cited mass densities are reference values, not loose-powder
+packing densities. For porous materials, the entries marked by a dagger are
+\emph{required effective densities} calculated from Eq.~\eqref{eq:supp-material-density};
+they are design targets rather than measurements of fabricated mirrors.
+Material-grade density and molar-mass inputs are given explicitly so the estimates
+can be updated for a measured sample.
+
+\clearpage
+\begingroup
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.35cm}rrrr>{\raggedright\arraybackslash}p{2.15cm}@{}}
+\caption{Candidate compositions grouped by the incident amplitude and the
+reference density used in the simulations. $Q$ is the number of ionized electrons
+per listed atom or formula unit. A dagger identifies a calculated porous-material
+density, not a demonstrated uniform optical target. Numerical results use
+unrounded inputs; values shown are rounded.}\label{tab:material-candidates}\\
+\toprule
+Material & $Q$ & \shortstack{$\rho$\\(g/cm$^3$)} & \shortstack{$M$\\(g/mol)} & $N$ & Source \\
+\midrule
+\endfirsthead
+\caption[]{Candidate target materials (continued).}\\
+\toprule
+Material & $Q$ & \shortstack{$\rho$\\(g/cm$^3$)} & \shortstack{$M$\\(g/mol)} & $N$ & Source \\
+\midrule
+\endhead
+\midrule\multicolumn{6}{r}{\footnotesize Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{6}{l}{\textbf{$a_0=20$, simulation $N=66.67$}}\\
+Lithium (Li) & 3 & 0.534 & 6.941 & 79.79 & \cite{web:nist-materials} \\
+Porous polystyrene (C$_8$H$_8$)$^{\dagger}$ & 56 & 0.35865 & 104.150 & 66.67 & \cite{web:ps,doi:10.1063/1.5009689} \\
+Porous carbon (C)$^{\dagger}$ & 6 & 0.38602 & 12.011 & 66.67 & \cite{web:nist-materials,doi:10.1063/1.5009689} \\
+\addlinespace[5pt]
+\multicolumn{6}{l}{\textbf{$a_0=50$, simulation $N=125.00$}}\\
+Lithium borohydride (LiBH$_4$) & 12 & 0.666 & 21.780 & 126.86 & \cite{web:LiBH4} \\
+Lithium hydride (LiH) & 4 & 0.780 & 7.948 & 135.71 & \cite{doi:10.1063/1.3099316} \\
+Porous polystyrene (C$_8$H$_8$)$^{\dagger}$ & 56 & 0.67246 & 104.150 & 125.00 & \cite{web:ps,doi:10.1063/1.5009689} \\
+Porous polyethylene (CH$_2$)$^{\dagger}$ & 8 & 0.63396 & 14.027 & 125.00 & \cite{web:pe,doi:10.1063/1.5009689} \\
+Porous carbon (C)$^{\dagger}$ & 6 & 0.72379 & 12.011 & 125.00 & \cite{web:nist-materials,doi:10.1063/1.5009689} \\
+\addlinespace[5pt]
+\multicolumn{6}{l}{\textbf{$a_0=100$, simulation $N=200.00$}}\\
+Polystyrene (C$_8$H$_8$) & 56 & 1.060 & 104.150 & 197.04 & \cite{web:ps} \\
+Polyethylene (CH$_2$) & 8 & 0.890 & 14.027 & 175.48 & \cite{web:pe} \\
+PMMA (C$_5$H$_8$O$_2$) & 54 & 1.190 & 100.115 & 221.90 & \cite{web:pmma} \\
+Porous carbon (C)$^{\dagger}$ & 6 & 1.15807 & 12.011 & 200.00 & \cite{web:nist-materials,doi:10.1063/1.5009689} \\
+\addlinespace[5pt]
+\multicolumn{6}{l}{\textbf{$a_0=250$, simulation $N=833.33$}}\\
+Titanium nitride (TiN) & 29 & 5.240 & 61.870 & 849.11 & \cite{web:TiN} \\
+Titanium (Ti) & 22 & 4.540 & 47.880 & 721.17 & \cite{web:nist-materials} \\
+Germanium (Ge) & 30 & 5.323 & 72.610 & 760.31 & \cite{web:nist-materials} \\
+Vanadium (V) & 23 & 6.110 & 50.941 & 953.70 & \cite{web:nist-materials} \\
+Zirconium (Zr) & 38 & 6.506 & 91.224 & 936.92 & \cite{web:nist-materials} \\
+\end{longtable}
+\endgroup
+\noindent\footnotesize
+\textit{Charge-state conventions.}
+Li, B, H, C, N and O are fully stripped in the listed cases.
+Thus $Q=12$ for LiBH$_4$, $4$ for LiH, $56$ for a C$_8$H$_8$ unit,
+$8$ for a CH$_2$ unit, and $54$ for a C$_5$H$_8$O$_2$ unit.
+At $a_0=250$, the BSI estimate gives Ti$^{22+}$, Ge$^{30+}$,
+V$^{23+}$ and Zr$^{38+}$; TiN therefore has $Q=22+7=29$.
+The density shown for polyethylene is the particular reference value in
+Ref.~\cite{web:pe}; it is not a universal value for all polyethylene grades.
+\normalsize
+
+\subsection{\texorpdfstring{Candidates near $N=125$}{Candidates near N=125}}
+LiBH$_4$ provides a close nominal match at $a_0=50$.
+Using $\rho=0.666\,\mathrm{g/cm^3}$ and $M=21.78\,\mathrm{g/mol}$
+\cite{web:LiBH4}, the BSI states Li$^{3+}$, B$^{5+}$ and H$^+$ give
+$Q=3+5+4=12$, $n_e=2.210\times10^{23}\,\mathrm{cm^{-3}}$ and $N=126.86$.
+The last-ionization BSI thresholds for Li, B and H correspond to
+$a_0\simeq0.216$, $1.001$ and $0.008$, respectively, all far below 50.
+This supports the fully ionized electron count in the present peak-field estimate.
+The $1.48\%$ difference from $N=125$ is a nominal composition-and-density comparison,
+not a demonstrated experimental density tolerance.
+
+LiH is another density-matched candidate, with $N=135.71$ ($8.57\%$ above $125$) from
+$\rho=0.78\,\mathrm{g/cm^3}$, $M\simeq7.948\,\mathrm{g/mol}$ and $Q=4$.
+Solid LiH targets at this density have been used in laser-driven shock-compression
+and x-ray Thomson-scattering experiments \cite{doi:10.1063/1.3099316}.
+That precedent establishes a bulk laser target, but not an $a_0=50$ relativistic-HHG
+mirror; the reported samples also had impurities and a surface oxide layer.
+Both LiBH$_4$ and LiH should therefore be regarded as density-matched candidates
+whose preparation as the required curved optical surface remains to be validated.
+
+\subsection{Preparation of homogeneous, optically smooth curved targets}
+\paragraph{Lithium and hydrides.}
+Lithium is a low-density bulk candidate for the $a_0=20$ case.
+Its softness and surface reactivity make shape retention and surface-condition
+control important. For LiBH$_4$ and LiH, moisture sensitivity, sample purity,
+compaction or residual porosity, contamination, roughness and curvature must be
+measured. Nominal crystal density must not be assigned directly to an uncharacterized
+pressed powder. No demonstrated LiBH$_4$ relativistic-HHG mirror is established
+by the property data used here.
+
+\paragraph{Dense polymers.}
+Polystyrene, polyethylene and PMMA provide alternatives near the $a_0=100$ density.
+Molding or precision machining is a plausible route to a prescribed macroscopic
+curvature, with polymer-specific shrinkage and surface finish requiring verification.
+Diamond turning of PMMA has been studied in the context of contact-lens manufacture
+\cite{doi:10.1088/1742-6596/2313/1/012030}; this supports a fabrication route,
+not an automatic guarantee of the target thickness, density uniformity or HHG performance
+required here. The surface quality of polyethylene and polystyrene must be assessed
+independently rather than inferred from PMMA.
+
+\paragraph{Porous polymer and carbon targets.}
+Changing the effective density supplies the design values in
+Table~\ref{tab:material-candidates}. Precision machining and in-situ molding
+of porous laser targets are established approaches, subject to sufficient mechanical
+strength \cite{doi:10.1063/1.5009689}.
+However, a smooth macroscopic outline does not ensure a homogeneous interaction
+layer: pore scale, density uniformity and roughness relative to the intended curved
+surface all require characterization. The reported $0.4$--$1.0\,\mathrm{g/cm^3}$
+gradient-material example in that review does not establish a uniform mirror at any
+prescribed density in this interval. Pre-expansion would also alter the density
+profile and cannot simply be identified with an initially sharp interface.
+
+\paragraph{Germanium, TiN and dense metals.}
+Germanium has a concrete optical-surface fabrication precedent: laser-assisted
+diamond turning produced an aspheric Ge lens with reported roughness
+$S_a=0.909\,\mathrm{nm}$ \cite{doi:10.1007/s00170-024-13600-0}.
+Adapting such a process to the present curvature, thickness and laser interaction
+remains a separate task. For TiN, one possible route is a sufficiently thick layer
+on a pre-shaped smooth support; stoichiometry, film density, thickness, stress and
+surface roughness would need to be verified, rather than treating a powder-density
+value as proof of a uniform mirror. For Ti, V and Zr, the corresponding checks are
+precision shaping and polishing, density uniformity and the condition of the
+native surface layer. These are fabrication assessments, not demonstrations of
+relativistic-HHG performance for all the tabulated materials.
+
+\clearpage
+\subsection{Ion dynamics and pulse duration}
+Equal electron density does not imply equal ion dynamics.
+The few-cycle pulse used here has a FWHM of $8\,\mathrm{fs}$;
+its short interaction interval motivates the heavy-H$^+$ approximation for
+isolating the electron-driven response. In this model, the heavy species represents
+an approximately stationary ionic background, with
+$m_i=1836\times10^4m_e$.
+A short pulse is expected to limit ion displacement, but the pulse duration alone
+does not establish that replacing every real material by heavy H$^+$ has negligible
+influence on the results. In particular, extensions to longer pulses require
+simulations with the appropriate ion masses, charge states and composition.
+
+\begingroup
+\small
+\raggedright
+\begin{thebibliography}{99}
+\bibitem{epoch:ionisation-table}\href{https://github.com/epochpic/epoch/blob/f294c484f76dff0777d5cc0d50b38506a2b049ff/epoch3d/src/physics_packages/TABLES/ionisation_energies.table}{\nolinkurl{https://github.com/epochpic/epoch/blob/f294c484f76dff0777d5cc0d50b38506a2b049ff/epoch3d/src/physics_packages/TABLES/ionisation_energies.table}}
+\bibitem{web:nist-materials}\href{https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html}{\nolinkurl{https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html}}
+\bibitem{web:ps}\href{https://pdg.lbl.gov/2024/AtomicNuclearProperties/HTML/polystyrene.html}{\nolinkurl{https://pdg.lbl.gov/2024/AtomicNuclearProperties/HTML/polystyrene.html}}
+\bibitem{doi:10.1063/1.5009689}\href{https://doi.org/10.1063/1.5009689}{\nolinkurl{10.1063/1.5009689}}
+\bibitem{web:LiBH4}\href{https://www.sigmaaldrich.com/US/en/product/aldrich/222356}{\nolinkurl{https://www.sigmaaldrich.com/US/en/product/aldrich/222356}}
+\bibitem{doi:10.1063/1.3099316}\href{https://doi.org/10.1063/1.3099316}{\nolinkurl{10.1063/1.3099316}}
+\bibitem{web:pe}\href{https://pdg.lbl.gov/2024/AtomicNuclearProperties/HTML/polyethylene.html}{\nolinkurl{https://pdg.lbl.gov/2024/AtomicNuclearProperties/HTML/polyethylene.html}}
+\bibitem{web:pmma}\href{https://pdg.lbl.gov/2023/AtomicNuclearProperties/HTML/polymethylmethacrylate_acrylic.html}{\nolinkurl{https://pdg.lbl.gov/2023/AtomicNuclearProperties/HTML/polymethylmethacrylate_acrylic.html}}
+\bibitem{web:TiN}\href{https://www.sigmaaldrich.com/US/en/product/aldrich/595063}{\nolinkurl{https://www.sigmaaldrich.com/US/en/product/aldrich/595063}}
+\bibitem{doi:10.1088/1742-6596/2313/1/012030}\href{https://doi.org/10.1088/1742-6596/2313/1/012030}{\nolinkurl{10.1088/1742-6596/2313/1/012030}}
+\bibitem{doi:10.1007/s00170-024-13600-0}\href{https://doi.org/10.1007/s00170-024-13600-0}{\nolinkurl{10.1007/s00170-024-13600-0}}
+\end{thebibliography}
+\endgroup
+% ===== END CANDIDATE MATERIALS SECTION 2026-12-10 =====
+
 \end{document}
