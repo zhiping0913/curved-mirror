@@ -168,19 +168,17 @@ The harmonic with order larger than 20 becomes out of phase. This might be becau
 
 \section{estimated 3D focusing intensity}
 
-\figref{5}. shows Field amplitude enhancement at the reflection focus under different target curvature.
+With the averaged amplitude emhancement \(G_{2D}\) from the comparisoon between the 2D PIC and propagation result and the 1D result, we can estimate the actual field intensity in 3D grometry. The relationship of the field amplitude enhancement between 3D grometry and 2D grometry is \(G_{3D}={G_{2D}}^2\). The factorized enhancement is shown in the top row in \figref{5}. 
 
-1D temporal enhancement (obtained from 1D PIC simulation) from the interaction with ultrathin foils almost keeps the same (around 3) under a very large range of \(a_0\). (Also shown in figure \figref{1})
+We can find that 1D temporal enhancement \(G_{1D}\) almost keeps the same under a very large range of \(a_0\). (Also shown in figure \figref{1})
 
-2D focusing enhancement (obtained from 2D PIC simulation and the comparison with 1D temporal enhancement) indicates that
+3D focusing enhancement \(G_{3D}\) shows that
 
 For small \(w_i\) (e.g. \(1\lambda_0\)), there is little enhancement from focusing (both paraxial approximation result and 2D PIC simulation result show this). The \(w_i\) is so small that the incident beam cannot feel the curvature of the target and the target can be regarded as flat in the small region of interaction.
 
-For large \(w_i\), there is significant enhancement from focusing. The larger the target curvature (smaller target radius of curvature), the larger the enhancement. The enhancement from PIC simulation with HHG is also much larger than the result from paraxial approximation where only the reflection and propagation of a gaussian beam is considered.
+For large \(w_i\), there is significant enhancement from focusing. The 2D focusing enhancement from PIC simulations are also much larger than the result from paraxial approximation where only the reflection and propagation of a gaussian beam is considered. This is beacuse high harmonics with shorter wavelength can be focused more tightly than the fundamental. The propagation profile for each harmonic can also be found in figure S2 in the supplemental material.
 
-The cases with small \(a_0\) and large \(w_i\) win from the enhancement from focusing, at the same time they also have further focal distance and lower divergent angle.
-
-With the enhancement from 2D focusing, we can estimate the 3D focus intensity.
+We then apply \(G_{3D}\) in the estimation of the actual focal intensity in 3D beam grometry. The results are shown in the middle row of \figref{5}. 
 
 The focal intensity significantly increases with incident strength under flat targets without focusing (blue). Under such cases the 1D temporal enhancement dominates and high \(a_0\) wins.
 
@@ -194,12 +192,12 @@ Paraxial approximation can be used to estimate the focal distance of a curved fo
 
 The denting of the target by laser pressure might make the curved foil more curved and might cause the actual focal position nearer than paraxial approximation.
 
-Although the absolute intensity at the focus still increases with the incident laser intensity, the pre-designed curvature can help the cases with lower \(a_0\) catch up with the cases of high \(a_0\), with a further focal distance.
+Although the absolute intensity at the focus still increases with the incident laser intensity, the pre-designed curvature can help the cases with lower \(a_0\) and large \(w_i\) win from the enhancement from focusing and catch up with the cases of high \(a_0\), and provide further focal distance and lower divergent angle.
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/thick_ultrathin_comparison/results/thick_ultrathin_six_panel.pdf}
-    \caption{Reflection and focusing enhancement for thick targets (left column) and ultrathin foils (right column) as the incident amplitude $a_0$ and beam waist $w_i$ are varied. Top row: amplitude-gain decomposition at $|R|/\lambda_0=200$, showing the one-dimensional reflection gain $G_{\mathrm{1D}}$, the harmonic-amplitude-weighted two-dimensional focusing gain $G_{\mathrm{2D,foc}}$ (orders $1$--$20$), its squared estimate for focusing in two transverse dimensions, and the combined estimate $G_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$. The purple dashed curve is the fundamental-frequency paraxial reference obtained from Eq.~\eqref{eq:paraxial-gain} with $R_i=R_{\mathrm{eff}}$ and the incident beam width $w_i$. Middle row: estimated three-dimensional focal field amplitude, using $E_{\mathrm{2D,peak}}G_{\mathrm{2D,foc}}$ and $a_0E_cG_{\mathrm{1D}}G_{\mathrm{2D,foc}}^2$; the shaded region spans these two estimates, and the black dashed line is the one-dimensional peak reference. The right axis gives the corresponding plane-wave-equivalent intensity, $I_{\mathrm{eq}}=S_c(E/E_c)^2$, not a directly simulated three-dimensional intensity. Bottom row: peak position $x_{\mathrm{peak}}$ along the reflected propagation axis, with dashed paraxial focal-position references obtained by substituting the same $R_i=R_{\mathrm{eff}}$ and incident width $w_i$ into Eq.~\eqref{eq:paraxial-focus}. The middle and bottom right panels compare a flat foil and $|R|/\lambda_0=500$, $200$, and $125$. Peak positions retain the respective full-field and centerline extraction conventions for thick and ultrathin targets. The shaded range is a model bracket, not a statistical confidence interval.}
+    \caption{Reflection and focusing enhancement for thick targets (left column) and ultrathin foils (right column) as the incident amplitude $a_0$ (with corresponding beam waist $w_i$). Top row: amplitude-gain decomposition at $|R|/\lambda_0=200$, showing the one-dimensional reflection gain $G_{\mathrm{1D}}$, the harmonic-amplitude-weighted two-dimensional focusing gain $G_{\mathrm{2D}}$, its squared estimate for focusing in two transverse dimensions \(G_{3D}={G_{2D}}^2\), and the combined amplitude enhancement estimation $G_{\mathrm{1D}}G_{\mathrm{2D}}^2$. The purple dashed curve is the fundamental-frequency paraxial reference obtained from Eq.~\eqref{eq:paraxial-gain} with $R_i=R_{\mathrm{eff}}$ and the incident beam width $w_i$. Middle row: estimated three-dimensional focal field amplitude, using $|E_{\mathrm{2D,peak}}| G_{\mathrm{2D}}$ and $a_0E_cG_{\mathrm{1D}}G_{\mathrm{2D}}^2$; the shaded region spaning these two methods can be regarded as the error bar of the estimations, and the black dashed line is the one-dimensional peak reference. Bottom row: peak position $x_{\mathrm{peak}}$ along the reflected propagation axis, with dashed paraxial focal-position references obtained by substituting the same $R_i=R_{\mathrm{eff}}$ and incident width $w_i$ into Eq.~\eqref{eq:paraxial-focus}. The middle and bottom right panels compare a flat foil and $|R|/\lambda_0=500$, $200$, and $125$.}
     \label{fig:figure5}
 \end{figure}
 
