@@ -205,42 +205,17 @@ Although the absolute intensity at the focus still increases with the incident l
 
 \section{outlook for the potential of curved plasma mirror as the last focusing element for the future high power laser}
 
-We can also find on \figref{1} that the max temporal compression enhancement for \(a_0=20\) is still quite below the enhancement for higher \(a_0\), while the enhancement for \(a_0=50\) is almost no different with that of even higher \(a_0\) like 250. Therefore, we propose, instead of directly focusing high power laser on target, we should use a curved plasma mirror as the last focusing element. keep the intensity on the curved plasma mirror at \(a_0=50\) and then make the beam as wide as possible to make best use of the enhancement from focusing. Then we perform a series of 2D simulations with fixed \(a_0=50\) and various \(w_i\) (various peak incident power \(P_i=\frac{\pi}{2}a_0^2w_i^2S_c\)) to see the potential of the field intensity at the reflection focus. All these targets are curved  with \(|R|/\lambda_0=200\). These simulations cover the peak incident power from J-KAREN-P class (1PW) to SULF class (10PW). The results are shown in \figref{6}.
+We can also find on \figref{1} that the max temporal compression enhancement for \(a_0=20\) is still quite below the enhancement for higher \(a_0\), while the enhancement for \(a_0=50\) is almost no different with that of even higher \(a_0\) like 250. Therefore, we propose, instead of directly focusing high power laser on target, we should use a curved plasma mirror as the last focusing element. keep the intensity on the curved plasma mirror at \(a_0=50\) and then make the beam as wide as possible to make best use of the enhancement from focusing. Then we perform a series of 2D simulations with fixed \(a_0=50\) and various \(w_i\) (and various peak incident power \(P_i=\frac{\pi}{2}a_0^2w_i^2S_c\)) to see the field intensity at the reflection focus. All these targets are curved  with \(|R|/\lambda_0=200\). These simulations cover the peak incident power from J-KAREN-P class (1PW) to SULF class (10PW) \cite{doi:10.1017/hpl.2022.17} \cite{doi:10.1017/hpl.2019.36}. The results are shown in \figref{6}.
 
-We can find that with the increase of \(w_i\) (and the increase of the incident peak power), we can have significant increase at the focused intensity from the reflection of a curved plasma mirror.
+We can find that with the increase of the total incident peak power, we can have significant increase at the focused intensity from the reflection of a curved plasma mirror. The maximum intensity focused by the most optimized off-axis parabola mirror under the same input power serves as a reference for the achievable intensity (suppose the beam is focused to the diffraction limit with half width $w_0=\lambda_0/2$). As we can see, the focused intensity from the curved plasma mirror can be approximately one order of magnitude higher, indicating the potential of curved plasma mirrors in high-power laser applications. Taking in to consideration of the fact that it is challenging to fabricate and align an ideal off-axis parabolic mirror for extremely high-power lasers (The size of the mirror would be enormous).
 
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.95\linewidth]{figure/a50_w0_scan/intensity_focus_width_20261210/a50_intensity_focus_width.pdf}
     \caption{%
         % ===== FIGURE 6 CAPTION =====
-        Focal-field estimates and focal geometry at $a_0=50$ and
-        $|R|/\lambda_0=200$, versus incident radius $w_i$ (bottom axis)
-        and circular-Gaussian peak power $P_i$ (top axis).
-        Top: the two green curves give the two focal-field estimates,
-        with a shaded model bracket; the black dashed curve is the
-        one-dimensional reference. The left axis gives the field amplitude
-        in units of $E_c$, and the right axis its plane-wave-equivalent
-        intensity $I$. The orange curve is the equal-weight log--log fit
-        $\overline I=(I_A+I_B)/2\propto P_i^{\beta}$, with $\beta=0.881$,
-        using only $w_i/\lambda_0=2.5$, $5$, and $12.5$; the $w_i/\lambda_0=1$
-        point remains displayed but is excluded from the fit.
-        The purple dash-dotted curve is an ideal lossless off-axis parabolic
-        mirror reference at the same $P_i$, with prescribed Gaussian
-        $1/e^2$-intensity full width $\lambda_0$ and radius
-        $w_{\mathrm{OAP}}=\lambda_0/2$, so that
-        $a_{\mathrm{OAP}}w_{\mathrm{OAP}}=a_0w_i$.
-        Bottom: solid curves show the $S_x$ peak position $x_{\mathrm{peak}}$
-        (blue, left axis) and transverse full width (orange, right axis)
-        in the saved focal snapshots. The width is measured between the
-        nearest crossings of $S_{x,\mathrm{peak}}/e^2$ on either side of
-        the transverse peak at $x=x_{\mathrm{peak}}$.
-        Dashed curves show the fundamental-frequency paraxial references
-        $z_0$ from Eq.~\eqref{eq:paraxial-focus} and $2w_0$ from
-        Eq.~\eqref{eq:paraxial-waist}, using $R_i=R_{\mathrm{eff}}=R\cos45^\circ/2$
-        and the same $w_i$.
-        The green bracket is not a statistical confidence interval,
-        and the focal-field estimates are not direct three-dimensional PIC results.%
+        Focal-field estimates and focal geometry at $a_0=50$ and $|R|/\lambda_0=200$, versus incident radius $w_i$ (bottom axis) and corresponding total incident peak power $P_i$ (top axis). Top: the green curve gives the estimated 3D focusing intensity; the black dashed curve is the one-dimensional result reference; The orange curve is the log--log fit of the averaged estimated intensity, with $\beta=0.881$; The purple dash-dotted curve is an ideal off-axis parabolic mirror reference for the peak intensity at the same $P_i$, for beams with a Gaussian profile under full width $2 w_{\mathrm{OAP}}=\lambda_0$. 
+        Bottom: solid curves show the $S_x$ peak position $x_{\mathrm{peak}}$(blue, left axis) and transverse full width ($1/e^2$ width) (orange, right axis). Dashed curves show the fundamental-frequency paraxial references $z_0$ from Eq.~\eqref{eq:paraxial-focus} and $2w_0$ from Eq.~\eqref{eq:paraxial-waist}, using $R_i=R_{\mathrm{eff}}=R\cos45^\circ/2$ and the same $w_i$.
         % ===== END FIGURE 6 CAPTION =====
     }
     \label{fig:figure6}
@@ -280,5 +255,6 @@ Under such configuration, we can generate intensity larger than \(10^{25}\,\math
 \bibitem{doi:10.1103/PhysRevLett.123.105001}\href{https://doi.org/10.1103/PhysRevLett.123.105001}{\nolinkurl{10.1103/PhysRevLett.123.105001}}
 \bibitem{doi:10.1017/hpl.2019.36}\href{https://doi.org/10.1017/hpl.2019.36}{\nolinkurl{10.1017/hpl.2019.36}}
 \bibitem{doi:10.1038/s41586-026-10400-2}\href{https://doi.org/10.1038/s41586-026-10400-2}{\nolinkurl{10.1038/s41586-026-10400-2}}
+\bibitem{doi:10.1017/hpl.2022.17}\href{https://doi.org/10.1017/hpl.2022.17}{\nolinkurl{10.1017/hpl.2022.17}}
 \end{thebibliography}
 \end{document}
